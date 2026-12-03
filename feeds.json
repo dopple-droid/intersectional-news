@@ -1,0 +1,362 @@
+{
+  "description": "Source list for the Intersectional UK global news and crisis hub. Headlines, short snippets and links back to the original publisher only — never full article text.",
+  "source_checked_on": "2026-12-03",
+  "feed_count": 67,
+  "feeds": [
+    {
+      "name": "UN News - Peace and Security",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/peace-and-security/feed/rss.xml",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "Al Jazeera",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "BBC World",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "France24 World",
+      "url": "https://www.france24.com/en/rss",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "Africanews",
+      "url": "https://www.africanews.com/feed/rss",
+      "category": "Conflict, Wars & Crises",
+      "region": "Africa"
+    },
+    {
+      "name": "Middle East Eye",
+      "url": "https://www.middleeasteye.net/rss",
+      "category": "Conflict, Wars & Crises",
+      "region": "Middle East",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "name": "ReliefWeb Updates",
+      "url": "https://reliefweb.int/updates/rss.xml",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "DW World",
+      "url": "https://rss.dw.com/rdf/rss-en-world",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "NPR World",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "BBC Africa",
+      "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml",
+      "category": "Conflict, Wars & Crises",
+      "region": "Africa"
+    },
+    {
+      "name": "BBC Middle East",
+      "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml",
+      "category": "Conflict, Wars & Crises",
+      "region": "Middle East"
+    },
+    {
+      "name": "BBC Europe",
+      "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml",
+      "category": "Conflict, Wars & Crises",
+      "region": "Europe"
+    },
+    {
+      "name": "ICRC News",
+      "url": "https://www.icrc.org/en/rss/news",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "UN News - All",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "Sky News World",
+      "url": "https://feeds.skynews.com/feeds/rss/world.xml",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "Global Voices",
+      "url": "https://globalvoices.org/feed/",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "Democracy Now",
+      "url": "https://www.democracynow.org/democracynow.rss",
+      "category": "Conflict, Wars & Crises",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "name": "Mada Masr",
+      "url": "https://www.madamasr.com/en/feed/",
+      "category": "Conflict, Wars & Crises",
+      "region": "Middle East"
+    },
+    {
+      "name": "The Conversation Global",
+      "url": "https://theconversation.com/global/articles.atom",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "Times of Israel",
+      "url": "https://www.timesofisrael.com/feed/",
+      "category": "Conflict, Wars & Crises",
+      "region": "Middle East",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "name": "allAfrica",
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+      "category": "Conflict, Wars & Crises",
+      "region": "Africa"
+    },
+    {
+      "name": "Channel 4 News World",
+      "url": "https://www.channel4.com/news/category/world/feed",
+      "category": "Conflict, Wars & Crises"
+    },
+    {
+      "name": "UN News - Humanitarian Aid",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/humanitarian-aid/feed/rss.xml",
+      "category": "Humanitarian, Famine & Health"
+    },
+    {
+      "name": "UN News - Health",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/health/feed/rss.xml",
+      "category": "Humanitarian, Famine & Health"
+    },
+    {
+      "name": "MSF UK",
+      "url": "https://www.msf.org.uk/rss.xml",
+      "category": "Humanitarian, Famine & Health"
+    },
+    {
+      "name": "Oxfam International",
+      "url": "https://www.oxfam.org/en/rss.xml",
+      "category": "Humanitarian, Famine & Health"
+    },
+    {
+      "name": "MSF International",
+      "url": "https://www.msf.org/rss/all",
+      "category": "Humanitarian, Famine & Health"
+    },
+    {
+      "name": "Action Against Hunger",
+      "url": "https://www.actionagainsthunger.org/feed/",
+      "category": "Humanitarian, Famine & Health"
+    },
+    {
+      "name": "Amnesty International",
+      "url": "https://www.amnesty.org/en/latest/feed/",
+      "category": "Human Rights, Protests & Civil Liberties"
+    },
+    {
+      "name": "Human Rights Watch",
+      "url": "https://www.hrw.org/rss",
+      "category": "Human Rights, Protests & Civil Liberties"
+    },
+    {
+      "name": "UN News - Human Rights",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/human-rights/feed/rss.xml",
+      "category": "Human Rights, Protests & Civil Liberties"
+    },
+    {
+      "name": "EFF Deeplinks",
+      "url": "https://www.eff.org/rss/updates.xml",
+      "category": "Human Rights, Protests & Civil Liberties"
+    },
+    {
+      "name": "Article 19",
+      "url": "https://www.article19.org/feed/",
+      "category": "Human Rights, Protests & Civil Liberties"
+    },
+    {
+      "name": "openDemocracy",
+      "url": "https://www.opendemocracy.net/feed",
+      "category": "Human Rights, Protests & Civil Liberties"
+    },
+    {
+      "name": "Freedom House",
+      "url": "https://freedomhouse.org/rss.xml",
+      "category": "Human Rights, Protests & Civil Liberties"
+    },
+    {
+      "name": "Big Brother Watch",
+      "url": "https://bigbrotherwatch.org.uk/feed/",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "region": "UK"
+    },
+    {
+      "name": "Statewatch",
+      "url": "https://www.statewatch.org/rss/",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "region": "Europe"
+    },
+    {
+      "name": "Truthout",
+      "url": "https://truthout.org/feed/",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "name": "Committee to Protect Journalists",
+      "url": "https://cpj.org/feed/",
+      "category": "Human Rights, Protests & Civil Liberties"
+    },
+    {
+      "name": "PinkNews",
+      "url": "https://www.thepinknews.com/feed/",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous"
+    },
+    {
+      "name": "ILGA-Europe",
+      "url": "https://www.ilga-europe.org/feed/",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "region": "Europe"
+    },
+    {
+      "name": "UN Women",
+      "url": "https://www.unwomen.org/en/rss-feeds/news",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous"
+    },
+    {
+      "name": "UN News - Women",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/women/feed/rss.xml",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous"
+    },
+    {
+      "name": "Disability Scoop",
+      "url": "https://www.disabilityscoop.com/feed/",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous"
+    },
+    {
+      "name": "Disability News Service",
+      "url": "https://www.disabilitynewsservice.com/feed/",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "region": "UK"
+    },
+    {
+      "name": "Cultural Survival",
+      "url": "https://www.culturalsurvival.org/rss.xml",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous"
+    },
+    {
+      "name": "The 19th",
+      "url": "https://19thnews.org/feed/",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous"
+    },
+    {
+      "name": "Advocate",
+      "url": "https://www.advocate.com/rss.xml",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous"
+    },
+    {
+      "name": "Them",
+      "url": "https://www.them.us/feed/rss",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous"
+    },
+    {
+      "name": "ICT (Indigenous news)",
+      "url": "https://ictnews.org/feed",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "region": "Americas"
+    },
+    {
+      "name": "Disability Rights UK",
+      "url": "https://www.disabilityrightsuk.org/rss.xml",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "region": "UK"
+    },
+    {
+      "name": "Black Agenda Report",
+      "url": "https://blackagendareport.com/rss.xml",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "name": "Ms. Magazine",
+      "url": "https://msmagazine.com/feed/",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous"
+    },
+    {
+      "name": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/feed/",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "Climate Home News",
+      "url": "https://www.climatechangenews.com/feed/",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "UN News - Economic Development",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/economic-development/feed/rss.xml",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "UN News - Migrants & Refugees",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/migrants-and-refugees/feed/rss.xml",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "Mongabay",
+      "url": "https://news.mongabay.com/feed/",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "Inside Climate News",
+      "url": "https://insideclimatenews.org/feed/",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "Our World in Data",
+      "url": "https://ourworldindata.org/atom.xml",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "Migration Policy Institute",
+      "url": "https://www.migrationpolicy.org/rss.xml",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "Grist",
+      "url": "https://grist.org/feed/",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "DeSmog",
+      "url": "https://www.desmog.com/feed/",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "Tax Justice Network",
+      "url": "https://taxjustice.net/feed/",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "Jubilee Debt",
+      "url": "https://debtjustice.org.uk/feed",
+      "category": "Migration, Climate Justice & Global Economy",
+      "region": "UK"
+    },
+    {
+      "name": "UN News - Climate",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml",
+      "category": "Migration, Climate Justice & Global Economy"
+    },
+    {
+      "name": "Yale E360",
+      "url": "https://e360.yale.edu/feed.xml",
+      "category": "Migration, Climate Justice & Global Economy"
+    }
+  ]
+}

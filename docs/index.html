@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Global News &amp; Crisis Hub — Intersectional UK</title>
+  <meta name="description" content="Live headlines from public international sources on conflict, humanitarian crises, human rights, intersectionality, migration, climate and the global economy. A free resource from Intersectional UK." />
+  <link rel="canonical" href="https://news.intersectional.co.uk/" />
+  <meta name="theme-color" content="#F7F6F3" />
+  <meta property="og:title" content="Global News &amp; Crisis Hub — Intersectional UK" />
+  <meta property="og:description" content="Live headlines from public international sources, grouped by topic and region. Each story links back to the original publisher." />
+  <meta property="og:url" content="https://news.intersectional.co.uk/" />
+  <meta property="og:type" content="website" />
+  <style>
+    html, body { margin: 0; background: #F7F6F3; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      color: #2C2C2C;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .ix-site-header {
+      border-bottom: 1px solid #E6E4DF;
+      background: #FFFFFF;
+    }
+    .ix-site-header-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 0.85rem 1.15rem;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+    .ix-brand {
+      color: #1A1A1A;
+      font-weight: 650;
+      letter-spacing: 0.01em;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .ix-brand:hover { color: #FF5C56; }
+    .ix-back {
+      color: #5C5C5C;
+      font-size: 0.82rem;
+      text-decoration: none;
+    }
+    .ix-back:hover {
+      color: #FF5C56;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .ix-brand:focus-visible,
+    .ix-back:focus-visible,
+    .ix-site-footer a:focus-visible {
+      outline: 2px solid #FF5C56;
+      outline-offset: 2px;
+    }
+    main { flex: 1 0 auto; }
+    .ix-site-footer {
+      border-top: 1px solid #E6E4DF;
+      background: #FFFFFF;
+      color: #5C5C5C;
+      font-size: 0.8rem;
+      line-height: 1.5;
+    }
+    .ix-site-footer-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 1rem 1.15rem 1.25rem;
+    }
+    .ix-site-footer a { color: #5C5C5C; }
+    .ix-site-footer a:hover { color: #FF5C56; }
+#ix-news-hub {
+  --ix-coral: #FF5C56;
+  --ix-coral-soft: #FFF1F0;
+  --ix-ink: #1A1A1A;
+  --ix-body: #2C2C2C;
+  --ix-muted: #5C5C5C;
+  --ix-line: #E6E4DF;
+  --ix-paper: #F7F6F3;
+  --ix-card: #FFFFFF;
+  --ix-focus: #FF5C56;
+  --ix-radius: 10px;
+  --ix-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ix-serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  box-sizing: border-box;
+  color: var(--ix-body);
+  background: var(--ix-paper);
+  font-family: var(--ix-sans);
+  font-size: 1rem;
+  line-height: 1.5;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 1.5rem 1.15rem 2.5rem;
+  -webkit-font-smoothing: antialiased;
+}
+#ix-news-hub *, #ix-news-hub *::before, #ix-news-hub *::after { box-sizing: inherit; }
+#ix-news-hub h1.ix-title {
+  font-family: var(--ix-serif);
+  font-weight: 600;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  line-height: 1.2;
+  color: var(--ix-ink);
+  letter-spacing: -0.02em;
+  margin: 0 0 0.35rem;
+}
+#ix-news-hub .ix-lede {
+  margin: 0 0 1.25rem;
+  color: var(--ix-muted);
+  font-size: 0.95rem;
+}
+#ix-news-hub .ix-updated {
+  margin: 0 0 1.4rem;
+  color: var(--ix-muted);
+  font-size: 0.82rem;
+}
+#ix-news-hub .ix-controls {
+  display: grid;
+  gap: 0.9rem;
+  margin-bottom: 1.25rem;
+}
+#ix-news-hub .ix-search { width: 100%; }
+#ix-news-hub .ix-search label,
+#ix-news-hub .ix-field-label {
+  display: block;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ix-muted);
+  margin-bottom: 0.4rem;
+}
+#ix-news-hub .ix-search input,
+#ix-news-hub .ix-region-select {
+  width: 100%;
+  border: 1px solid var(--ix-line);
+  background: var(--ix-card);
+  color: var(--ix-ink);
+  border-radius: 8px;
+  padding: 0.7rem 0.85rem;
+  font: inherit;
+  font-size: 0.95rem;
+}
+#ix-news-hub .ix-search input:focus,
+#ix-news-hub .ix-region-select:focus,
+#ix-news-hub .ix-pill:focus-visible,
+#ix-news-hub .ix-reset:focus-visible,
+#ix-news-hub a:focus-visible {
+  outline: 2px solid var(--ix-focus);
+  outline-offset: 2px;
+}
+#ix-news-hub .ix-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+#ix-news-hub .ix-pill {
+  appearance: none;
+  border: 1px solid var(--ix-line);
+  background: var(--ix-card);
+  color: var(--ix-body);
+  border-radius: 999px;
+  padding: 0.38rem 0.8rem;
+  font: inherit;
+  font-size: 0.82rem;
+  line-height: 1.3;
+  cursor: pointer;
+}
+#ix-news-hub .ix-pill[aria-pressed="true"] {
+  background: var(--ix-coral);
+  border-color: var(--ix-coral);
+  color: #fff;
+}
+#ix-news-hub .ix-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.6rem 1rem;
+  margin: 0.4rem 0 0.9rem;
+  color: var(--ix-muted);
+  font-size: 0.88rem;
+}
+#ix-news-hub .ix-reset {
+  appearance: none;
+  border: 0;
+  background: none;
+  color: var(--ix-coral);
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+#ix-news-hub .ix-reset[hidden] { display: none; }
+#ix-news-hub .ix-status {
+  margin: 0.5rem 0 1rem;
+  color: var(--ix-muted);
+  font-size: 0.95rem;
+}
+#ix-news-hub .ix-status.ix-error { color: #9B1C1C; }
+#ix-news-hub .ix-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+#ix-news-hub .ix-card {
+  background: var(--ix-card);
+  border: 1px solid var(--ix-line);
+  border-left: 3px solid var(--ix-coral);
+  border-radius: var(--ix-radius);
+  padding: 1rem 1.05rem 0.95rem;
+}
+#ix-news-hub .ix-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.55rem;
+  color: var(--ix-muted);
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 0.4rem;
+}
+#ix-news-hub .ix-headline {
+  font-family: var(--ix-serif);
+  font-size: 1.15rem;
+  line-height: 1.3;
+  margin: 0 0 0.4rem;
+  font-weight: 600;
+  color: var(--ix-ink);
+}
+#ix-news-hub .ix-headline a {
+  color: inherit;
+  text-decoration: none;
+}
+#ix-news-hub .ix-headline a:hover { color: var(--ix-coral); }
+#ix-news-hub .ix-snippet {
+  margin: 0 0 0.75rem;
+  color: var(--ix-body);
+  font-size: 0.95rem;
+}
+#ix-news-hub .ix-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem 1rem;
+  font-size: 0.82rem;
+}
+#ix-news-hub .ix-source {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  color: var(--ix-ink);
+  font-weight: 600;
+}
+#ix-news-hub .ix-badge {
+  display: inline-block;
+  border: 1px solid #F0C4C2;
+  background: var(--ix-coral-soft);
+  color: #8A2E2B;
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+}
+#ix-news-hub .ix-read {
+  color: var(--ix-coral);
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+}
+#ix-news-hub .ix-read:hover { text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 640px) {
+  .ix-site-header-inner,
+  .ix-site-footer-inner { padding-left: 0.9rem; padding-right: 0.9rem; }
+  #ix-news-hub { padding: 1.15rem 0.9rem 2rem; }
+  #ix-news-hub .ix-headline { font-size: 1.08rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #ix-news-hub * { transition: none !important; }
+}
+  </style>
+</head>
+<body>
+  <header class="ix-site-header">
+    <div class="ix-site-header-inner">
+      <a class="ix-brand" href="https://intersectional.co.uk">Intersectional UK</a>
+      <a class="ix-back" href="https://intersectional.co.uk">Back to shop</a>
+    </div>
+  </header>
+  <main>
+<section id="ix-news-hub" aria-labelledby="ix-news-hub-title">
+  <h1 class="ix-title" id="ix-news-hub-title">Global News &amp; Crisis Hub</h1>
+  <p class="ix-lede">Headlines from public international sources, grouped by topic and region. Each story links back to the original publisher.</p>
+  <p class="ix-updated" id="ix-updated"></p>
+  <div class="ix-controls">
+    <div class="ix-search">
+      <label for="ix-search">Search stories</label>
+      <input id="ix-search" type="search" placeholder="Search by keyword, source or topic" autocomplete="off" />
+    </div>
+    <div>
+      <div class="ix-field-label" id="ix-topic-label">Topic</div>
+      <div class="ix-pills" id="ix-category-pills" role="group" aria-labelledby="ix-topic-label"></div>
+    </div>
+    <div>
+      <label class="ix-field-label" for="ix-region">Region</label>
+      <select id="ix-region" class="ix-region-select">
+        <option value="All" selected>All regions</option>
+        <option value="UK">UK</option>
+        <option value="Europe">Europe</option>
+        <option value="Middle East">Middle East</option>
+        <option value="Africa">Africa</option>
+        <option value="Americas">Americas</option>
+        <option value="Asia-Pacific">Asia-Pacific</option>
+        <option value="Global">Global</option>
+      </select>
+    </div>
+  </div>
+  <div class="ix-toolbar">
+    <div id="ix-count" aria-live="polite"></div>
+    <button type="button" class="ix-reset" id="ix-reset" hidden>Clear filters</button>
+  </div>
+  <p class="ix-status" id="ix-status" hidden></p>
+  <ol class="ix-list" id="ix-list"></ol>
+</section>
+  </main>
+  <footer class="ix-site-footer">
+    <div class="ix-site-footer-inner">
+      A free public resource from <a href="https://intersectional.co.uk">Intersectional UK</a>. Headlines only — each story links back to the original publisher.
+    </div>
+  </footer>
+<script>
+(function () {
+  const FEED_URL = "./feed.json";
+
+  const TZ = "Europe/London";
+  const CATEGORIES = [
+    "Conflict, Wars & Crises",
+    "Humanitarian, Famine & Health",
+    "Human Rights, Protests & Civil Liberties",
+    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+    "Migration, Climate Justice & Global Economy"
+  ];
+  const SHORT_CAT = {
+    "Conflict, Wars & Crises": "Conflict & crises",
+    "Humanitarian, Famine & Health": "Humanitarian & health",
+    "Human Rights, Protests & Civil Liberties": "Human rights",
+    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": "Intersectionality",
+    "Migration, Climate Justice & Global Economy": "Migration, climate & economy"
+  };
+
+  const pillsEl = document.getElementById("ix-category-pills");
+  const regionEl = document.getElementById("ix-region");
+  const searchEl = document.getElementById("ix-search");
+  const listEl = document.getElementById("ix-list");
+  const countEl = document.getElementById("ix-count");
+  const updatedEl = document.getElementById("ix-updated");
+  const statusEl = document.getElementById("ix-status");
+  const resetEl = document.getElementById("ix-reset");
+
+  let items = [];
+  let category = "All";
+  let region = "All";
+  let query = "";
+
+  function escapeHtml(value) {
+    return String(value == null ? "" : value)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function formatWhen(iso) {
+    const dt = new Date(iso);
+    if (Number.isNaN(dt.getTime())) return { relative: "", absolute: "" };
+    const absolute = new Intl.DateTimeFormat("en-GB", {
+      timeZone: TZ,
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false,
+      timeZoneName: "short"
+    }).format(dt);
+    const diff = Date.now() - dt.getTime();
+    const mins = Math.round(diff / 60000);
+    let relative;
+    if (mins < 1) relative = "Just now";
+    else if (mins < 60) relative = mins + " minute" + (mins === 1 ? "" : "s") + " ago";
+    else if (mins < 60 * 24) {
+      const hours = Math.round(mins / 60);
+      relative = hours + " hour" + (hours === 1 ? "" : "s") + " ago";
+    } else if (mins < 60 * 24 * 7) {
+      const days = Math.round(mins / (60 * 24));
+      relative = days + " day" + (days === 1 ? "" : "s") + " ago";
+    } else {
+      relative = new Intl.DateTimeFormat("en-GB", {
+        timeZone: TZ,
+        day: "numeric",
+        month: "short",
+        year: "numeric"
+      }).format(dt);
+    }
+    return { relative, absolute };
+  }
+
+  function filtersActive() {
+    return category !== "All" || region !== "All" || query.trim() !== "";
+  }
+
+  function filtered() {
+    const q = query.trim().toLowerCase();
+    return items.filter(function (item) {
+      if (category !== "All" && item.category !== category) return false;
+      if (region !== "All" && !(item.regions || []).includes(region)) return false;
+      if (!q) return true;
+      const hay = [item.title, item.snippet, item.source, item.category].join(" ").toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+  }
+
+  function renderPills() {
+    const all = ["All"].concat(CATEGORIES);
+    pillsEl.innerHTML = all.map(function (name) {
+      const label = name === "All" ? "All topics" : (SHORT_CAT[name] || name);
+      const pressed = name === category ? "true" : "false";
+      return '<button type="button" class="ix-pill" data-category="' + escapeHtml(name) +
+        '" aria-pressed="' + pressed + '">' + escapeHtml(label) + "</button>";
+    }).join("");
+  }
+
+  function render() {
+    const rows = filtered();
+    resetEl.hidden = !filtersActive();
+    const noun = rows.length === 1 ? "story" : "stories";
+    countEl.textContent = rows.length + " " + noun;
+    if (!rows.length) {
+      listEl.innerHTML = "";
+      listEl.hidden = true;
+      statusEl.hidden = false;
+      statusEl.className = "ix-status";
+      statusEl.textContent = items.length ? "No stories match these filters." : "No stories to show yet.";
+      return;
+    }
+    statusEl.hidden = true;
+    listEl.hidden = false;
+    listEl.innerHTML = rows.map(function (item) {
+      const when = formatWhen(item.published_at);
+      const regions = (item.regions || []).join(", ");
+      const badge = item.editorial_label
+        ? ' <span class="ix-badge" title="This source has a distinct editorial perspective. Headlines are shown for awareness; please read the original article.">' +
+          escapeHtml(item.editorial_label) + "</span>"
+        : "";
+      const cat = SHORT_CAT[item.category] || item.category;
+      return (
+        '<li class="ix-card">' +
+          '<div class="ix-meta">' +
+            '<time datetime="' + escapeHtml(item.published_at) + '" title="' + escapeHtml(when.absolute) + '">' +
+              escapeHtml(when.relative) + (when.absolute ? " · " + escapeHtml(when.absolute) : "") +
+            "</time>" +
+            '<span aria-hidden="true">·</span>' +
+            "<span>" + escapeHtml(cat) + "</span>" +
+            (regions ? '<span aria-hidden="true">·</span><span>' + escapeHtml(regions) + "</span>" : "") +
+          "</div>" +
+          '<h2 class="ix-headline"><a href="' + escapeHtml(item.url) +
+            '" target="_blank" rel="noopener noreferrer">' + escapeHtml(item.title) + "</a></h2>" +
+          (item.snippet ? '<p class="ix-snippet">' + escapeHtml(item.snippet) + "</p>" : "") +
+          '<div class="ix-foot">' +
+            '<div class="ix-source">' + escapeHtml(item.source) + badge + "</div>" +
+            '<a class="ix-read" href="' + escapeHtml(item.url) +
+              '" target="_blank" rel="noopener noreferrer">Read at source<span aria-hidden="true"> ↗</span></a>' +
+          "</div>" +
+        "</li>"
+      );
+    }).join("");
+  }
+
+  function setStatus(message, isError) {
+    statusEl.hidden = !message;
+    statusEl.className = "ix-status" + (isError ? " ix-error" : "");
+    statusEl.textContent = message || "";
+  }
+
+  pillsEl.addEventListener("click", function (event) {
+    const btn = event.target.closest("[data-category]");
+    if (!btn) return;
+    category = btn.getAttribute("data-category") || "All";
+    renderPills();
+    render();
+  });
+  regionEl.addEventListener("change", function () {
+    region = regionEl.value;
+    render();
+  });
+  let searchTimer;
+  searchEl.addEventListener("input", function () {
+    window.clearTimeout(searchTimer);
+    searchTimer = window.setTimeout(function () {
+      query = searchEl.value;
+      render();
+    }, 120);
+  });
+  resetEl.addEventListener("click", function () {
+    category = "All";
+    region = "All";
+    query = "";
+    searchEl.value = "";
+    regionEl.value = "All";
+    renderPills();
+    render();
+  });
+
+  renderPills();
+  setStatus("Loading stories…", false);
+
+  fetch(FEED_URL, { credentials: "omit" })
+    .then(function (response) {
+      if (!response.ok) throw new Error("Could not load the feed (" + response.status + ").");
+      return response.json();
+    })
+    .then(function (data) {
+      items = Array.isArray(data.items) ? data.items : [];
+      if (data.generated_at) {
+        const when = formatWhen(data.generated_at);
+        updatedEl.textContent = "Updated " + (when.absolute || data.generated_at) + " (UK time).";
+      }
+      render();
+    })
+    .catch(function (err) {
+      setStatus(err.message || "Could not load the news hub feed.", true);
+      countEl.textContent = "";
+    });
+
+})();
+</script>
+</body>
+</html>
