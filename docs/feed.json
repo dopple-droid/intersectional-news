@@ -1,7 +1,926 @@
 {
-  "generated_at": "2026-12-05T01:58:27Z",
+  "generated_at": "2026-12-05T10:26:46Z",
   "item_count": 400,
   "items": [
+    {
+      "id": "ea389895672990dd",
+      "title": "At least 62 killed in riots over Papua independence movement in Indonesia",
+      "snippet": "Deadly clashes broke out this week in Indonesia, linked to an independence movement in the country's Papua region. Police said Friday that at least 62 people were killed over two days of violence…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T10:07:17Z",
+      "url": "https://www.france24.com/en/at-least-62-killed-in-riots-over-papua-independence-movement-in-indonesia"
+    },
+    {
+      "id": "0941d398effe8e4b",
+      "title": "Paris museums celebrate French Impressionist Monet 100 years after his death",
+      "snippet": "Saturday marks a century since the death of renowned French Impressionist Claude Monet. Museums across the French capital are marking the centenary with exhibitions celebrating the painter. At the…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-05T10:01:52Z",
+      "url": "https://www.france24.com/en/france/20261205-paris-museums-celebrate-french-impressionist-monet-100-years-after-his-death"
+    },
+    {
+      "id": "8dd8abacb2ba9e29",
+      "title": "Federal Agency Pauses Controversial Dam Project on the Edge of Zion National Park",
+      "snippet": "ZION NATIONAL PARK, Utah—On the east fork of the Virgin River, just outside this renowned national park, two water conservancy districts have long advocated for the construction of a dam and…",
+      "source": "Inside Climate News",
+      "category": "Migration, Climate Justice & Global Economy",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T10:00:00Z",
+      "url": "https://insideclimatenews.org/news/05122026/utah-cove-reservoir-dam-project-paused"
+    },
+    {
+      "id": "c06fc2c60241f69f",
+      "title": "Humans Once Rallied to Save Ospreys From DDT—but Fresh Challenges Loom",
+      "snippet": "From our collaborating partner “Living on Earth,” public radio’s environmental news magazine, an interview by Jenni Doering with author David Gessner. Humans have created many messes on this planet…",
+      "source": "Inside Climate News",
+      "category": "Migration, Climate Justice & Global Economy",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T09:55:00Z",
+      "url": "https://insideclimatenews.org/news/05122026/osprey-population-challenges"
+    },
+    {
+      "id": "a35a1abe0105c725",
+      "title": "Sandpapergate did not sway Bancroft selection, says Australia’s McDonald",
+      "snippet": "Cameron Bancroft, who was central in the Sandpapergate scandal, has a chance of a first Test for Australia since 2019.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T09:47:03Z",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/bancroft-sandpapergate-australia-first-test-new-zealand-perth-mcdonald?traffic_source=rss"
+    },
+    {
+      "id": "8947c94edae91570",
+      "title": "Fans celebrate fallen music star Jose Chameleone at concert in Kampala",
+      "snippet": "On the night he was supposed to perform his farewell concert, Ugandan music legend Jose Chameleone lay in a coffin on stage on Friday",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-05T09:32:44Z",
+      "url": "http://www.africanews.com/2026/12/05/fans-celebrate-fallen-music-star-jose-chameleone-at-concert-in-kampala"
+    },
+    {
+      "id": "baeb77af1abd77f3",
+      "title": "Chelsea vs Liverpool LIVE: Premier League",
+      "snippet": "Follow updates with live build-up and team news coverage before our text commentary stream as Cole Palmer headlines.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK"
+      ],
+      "published_at": "2026-12-05T09:32:43Z",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/5/chelsea-vs-liverpool-live-premier-league?traffic_source=rss"
+    },
+    {
+      "id": "7cf02f1674f1b9d2",
+      "title": "‘Bombs and gifts’: The Israeli drones turning Gaza’s desperation into a weapon",
+      "snippet": "‘Bombs and gifts’: The Israeli drones turning Gaza’s desperation into a weapon Submitted by Maha Hussaini on Fri, 12/04/2026 - 14:25 In a campaign of ‘psychological warfare’, Israeli quadcopters are…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-05T09:32:43Z",
+      "url": "https://www.middleeasteye.net/news/bombs-and-gifts-israeli-drones-turning-gazas-desperation-weapon",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "75bb07c2056d3a27",
+      "title": "‘Enough with the siege’: Gaza’s residents battle floodwaters and disease",
+      "snippet": "Twelve displacement camps flood overnight as storms batter Gaza, and WHO warns flooding is driving meningitis outbreak.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-05T09:27:29Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/enough-with-the-siege-gazas-residents-battle-flooding-disease?traffic_source=rss"
+    },
+    {
+      "id": "a1c03b4f8588dcdf",
+      "title": "IRGC claims seizure of US unmanned vessel as questions mount over F-16 crash",
+      "snippet": "IRGC claims seizure of US unmanned vessel as questions mount over F-16 crash The IRGC Navy said it had seized an American unmanned vessel overnight during an intelligence and military operation…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T09:17:27Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-claims-seizure-us-unmanned-vessel-questions-mount-over-f-16-crash",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "3cf423f68057ff00",
+      "title": "Starstruck in Cannes: FRANCE 24’s two decades at the world’s top film festival",
+      "snippet": "FRANCE 24’s first 20 years at the Cannes Film Festival opened with a maiden Palme d’Or for Romania’s Cristian Mungiu in 2007 and wrapped up with his second earlier this year. In between, the French…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-05T09:03:04Z",
+      "url": "https://www.france24.com/en/culture/20261205-starstruck-in-cannes-france-24-two-decades-covering-world-top-film-festival"
+    },
+    {
+      "id": "6957d78e91182745",
+      "title": "In Yemen’s besieged Taiz, war forces children to learn from home",
+      "snippet": "More than half a million students face disruption to their education as war forces schools in Taiz to close.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-05T08:57:59Z",
+      "url": "https://www.aljazeera.com/features/2026/12/5/in-yemens-besieged-taiz-war-forces-children-to-learn-from-home?traffic_source=rss"
+    },
+    {
+      "id": "2bb1e9542460f020",
+      "title": "Gold Miners for Reform, MoD 🤝Private Equity",
+      "snippet": "openDemocracy Weekly Newsletter 28 November 2026",
+      "source": "openDemocracy",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T08:55:09Z",
+      "url": "https://www.opendemocracy.net/gold-miners-for-reform-mod-private-equity"
+    },
+    {
+      "id": "28892201eed73eb4",
+      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
+      "snippet": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T08:54:40Z",
+      "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po"
+    },
+    {
+      "id": "a016fa80b3cac414",
+      "title": "World may face 'unprecedented danger' over 'exponential technological change', MI6 chief warns",
+      "snippet": "British spies are tracking \"potentially catastrophic risks\" involving artificial intelligence and chemical, biological or autonomous weapons, the head of MI6 has warned.",
+      "source": "Sky News World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK"
+      ],
+      "published_at": "2026-12-05T08:48:00Z",
+      "url": "https://news.sky.com/story/british-spies-tracking-catastrophic-risks-involving-ai-and-chemical-weapons-mi6-chief-warns-13620184"
+    },
+    {
+      "id": "3f9d7fb8df029ad6",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "snippet": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T08:40:39Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o"
+    },
+    {
+      "id": "65923d2cc7e4c456",
+      "title": "Highway tunnel fire in China kills 26",
+      "snippet": "Twenty-six people have died after a truck caught fire and trapped vehicles in a tunnel in south-eastern China, state media has reported.",
+      "source": "Sky News World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T08:34:00Z",
+      "url": "https://news.sky.com/story/highway-tunnel-fire-in-china-kills-26-13620181"
+    },
+    {
+      "id": "49c03c2d0e4e7600",
+      "title": "Olise fires Bayern back to Bundesliga summit with 1-0 win against Paderborn",
+      "snippet": "Bayern Munich shrug off absence of Harry Kane at top of long injury list as Michael Olise nets in 1-0 home win.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T08:31:15Z",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/olise-fires-bayern-back-to-bundesliga-summit-with-1-0-win-against-paderborn?traffic_source=rss"
+    },
+    {
+      "id": "731627415c4f5366",
+      "title": "Baloch separatists take hostages from Reko Diq copper mine in Pakistan",
+      "snippet": ": At least 30 miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T08:27:25Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss"
+    },
+    {
+      "id": "8059ee89369f31f1",
+      "title": "Ten-man PSG beat Toulouse to win 10th straight Ligue 1 game",
+      "snippet": "Paris Saint-Germain shrug off Senny Mayulu red card to win 2-0 at Toulouse, extending their Ligue 1 lead to nine points.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-05T08:17:15Z",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/ten-man-psg-beat-toulouse-to-win-10th-straight-ligue-1-game?traffic_source=rss"
+    },
+    {
+      "id": "3bddb446672037bf",
+      "title": "Serbia has changed; now democracy must take root",
+      "snippet": "“We need an independent judiciary, effective oversight bodies, genuinely free media, a parliament that holds the government accountable, and electoral institutions that guarantee fair competition.”",
+      "source": "Global Voices",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-05T08:16:47Z",
+      "url": "https://globalvoices.org/2026/12/05/serbia-has-changed-now-democracy-must-take-root"
+    },
+    {
+      "id": "48e25d20b412d492",
+      "title": "Sweden: Nobel Week Lights festival transforms Stockholm with 19 installations",
+      "snippet": "Stockholm's most iconic landmarks are being transformed into a spectacular open-air art gallery ahead of the Nobel Prize ceremony. Nineteen light installations celebrate the award's 125th…",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Africa"
+      ],
+      "published_at": "2026-12-05T08:15:10Z",
+      "url": "http://www.africanews.com/2026/12/05/sweden-nobel-week-lights-festival-transforms-stockholm-with-19-installations"
+    },
+    {
+      "id": "ee055e2dd834a970",
+      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+      "snippet": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T08:10:36Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+    },
+    {
+      "id": "1f274a5564a7217d",
+      "title": "Gambians vote for next president with incumbent seeking a third term",
+      "snippet": "President Adama Barrow is favored to win a third term despite stalled democratic reforms and a lack of jobs that has pushed young Gambians to risk dangerous sea crossings to Europe",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Africa"
+      ],
+      "published_at": "2026-12-05T08:06:55Z",
+      "url": "http://www.africanews.com/2026/12/05/gambians-vote-for-next-president-with-incumbent-seeking-a-third-term"
+    },
+    {
+      "id": "90862a4ca1999a69",
+      "title": "What China’s state media asks a football tournament to prove",
+      "snippet": "The Atush Cup draws on the Uyghur region’s deep love of football. Its official coverage tells us whose stories Chinese authorities want the public to see.",
+      "source": "Global Voices",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T08:03:46Z",
+      "url": "https://globalvoices.org/2026/12/05/what-chinas-state-media-asks-a-football-tournament-to-prove"
+    },
+    {
+      "id": "3b29fa0c67abc368",
+      "title": "The Gambia votes for new president with incumbent Barrow leading in polls",
+      "snippet": "President Barrow says he plans to revive push to introduce term limits should he win a third mandate.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T08:01:58Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/gambia-votes-for-new-president-as-incumbent-barrow-leads-in-polls?traffic_source=rss"
+    },
+    {
+      "id": "87f9913e97a84964",
+      "title": "Morning recap",
+      "snippet": "Morning recap Good Morning Middle East Eye readers, If you are just joining us, here are key developments from across the region and beyond: *A US F-16 fighter jet crashed near the Strait of Hormuz…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T07:55:22Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-176",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "27b6fc7459bdb00a",
+      "title": "Iran military says US F-16 that crashed near Hormuz downed by friendly fire",
+      "snippet": "Iran military says US F-16 that crashed near Hormuz downed by friendly fire Iran's military command said Saturday that a US F-16 fighter jet lost near the country was downed by friendly fire and…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T07:42:54Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-military-says-us-f-16-crashed-near-hormuz-downed-friendly-fire",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "938c9769db1a5e01",
+      "title": "🔴 US fighter jet downed over the Strait of Hormuz, uncertainty around cause",
+      "snippet": "",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T07:38:10Z",
+      "url": "http://france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    },
+    {
+      "id": "bfc156ab3f754222",
+      "title": "Czech Republic: Devils and Grim Reapers join St Nicholas in ancient tradition",
+      "snippet": "Devils and Grim Reapers joined St Nicholas in the eastern Czech village of Lidečko. The centuries-old pre-Christmas tradition is believed to have its roots in pagan rituals.",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Africa"
+      ],
+      "published_at": "2026-12-05T07:34:55Z",
+      "url": "http://www.africanews.com/2026/12/05/czech-republic-devils-and-grim-reapers-join-st-nicholas-in-ancient-tradition"
+    },
+    {
+      "id": "92323995ab98d5bc",
+      "title": "Live: US fighter jet downed over the Strait of Hormuz",
+      "snippet": "Iran's Mehr news agency on Saturday retracted its claim that Iran had downed a US fighter jet over the Strait of Hormuz. An official said an earlier operational error had misidentified the incident…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T07:34:54Z",
+      "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    },
+    {
+      "id": "b89f0cf2d2d1012b",
+      "title": "Trump names Mike Waltz as White House press secretary",
+      "snippet": "President Donald Trump has announced that Mike Waltz will be the next White House press secretary.",
+      "source": "Sky News World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T07:32:00Z",
+      "url": "https://news.sky.com/story/donald-trump-names-mike-waltz-as-white-house-press-secretary-13620169"
+    },
+    {
+      "id": "99abb4c6dcdf5fa3",
+      "title": "Massive fire engulfs St. Louis warehouse in US",
+      "snippet": "Massive fire engulfs St. Louis warehouse in US",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T07:31:48Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/massive-fire-engulfs-st-louis-warehouse-in-us?traffic_source=rss"
+    },
+    {
+      "id": "c00dddf211698b79",
+      "title": "Saudi Civil Defence issues all-clear in Farasan after danger alert",
+      "snippet": "Saudi Civil Defence issues all-clear in Farasan after danger alert The General Directorate of Saudi Civil Defence has issued an all-clear for Farasan governorate, minutes after an alert warned…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-05T07:30:11Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-civil-defence-issues-all-clear-farasan-after-danger-alert",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "f6a1b03428d1dcc9",
+      "title": "Jensen Huang said 'I don't know' more than 100 times in closed-door testimony",
+      "snippet": "Nvidia CEO Jensen Huang said he did not recall or know more than 200 times during a closed-door interview with two US congressional committees, a transcript has revealed.",
+      "source": "Sky News World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T07:21:00Z",
+      "url": "https://news.sky.com/story/jensen-huang-said-i-dont-know-more-than-100-times-in-closed-door-us-government-interview-13620164"
+    },
+    {
+      "id": "f71ba9ad3f6ba9d2",
+      "title": "Trump names UN envoy Mike Waltz as White House press secretary",
+      "snippet": "Waltz is expected to start on January 1 as the third White House press secretary of Trump’s second term.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T06:59:57Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
+    },
+    {
+      "id": "0cc368dfed0d2d12",
+      "title": "Wembanyama shines again as Spurs down Mavericks to reach NBA Cup semifinals",
+      "snippet": "French basketball star Victor Wembanyama guided San Antonio to the semifinals, but LeBron James and 76ers crashed out.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-05T06:59:50Z",
+      "url": "https://www.aljazeera.com/sports/2026/12/5/wembanyama-san-antonio-spurs-lebron-philadelphia-76ers-nba-cup-quarterfinals?traffic_source=rss"
+    },
+    {
+      "id": "5be331ecdca19c78",
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "snippet": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T06:57:02Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o"
+    },
+    {
+      "id": "8c16c41c8f21087f",
+      "title": "Meet the face behind a viral AI chatbot",
+      "snippet": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T06:56:25Z",
+      "url": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o"
+    },
+    {
+      "id": "5fa834e2307f76aa",
+      "title": "Loot of Palestinian property feared as Israel clears Gaza rubble, report says",
+      "snippet": "Loot of Palestinian property feared as Israel clears Gaza rubble, report says A Geneva-based human rights group has called for an urgent international investigation into suspected Israeli looting of…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "published_at": "2026-12-05T06:49:05Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/loot-palestinian-property-feared-israel-clears-gaza-rubble-report-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "33dac5edbf31fb7f",
+      "title": "Gambians to vote with marbles for the next president as Barrow seeks third term",
+      "snippet": "Incumbent President Adama Barrow is favoured to win another term as Gambians cast ballots on Saturday using the country’s distinctive marble-and-drum system. With final results expected on Sunday…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T06:34:09Z",
+      "url": "https://www.france24.com/en/africa/20261205-gambians-to-vote-with-marbles-as-barrow-seeks-third-term"
+    },
+    {
+      "id": "6f81279d2be65ba6",
+      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
+      "snippet": "Mike Waltz, the former national security adviser, has been named as new White House spokesperson. The US president called it \"one of the most prestigious positions, anywhere in the World.\"",
+      "source": "DW World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T06:25:00Z",
+      "url": "https://www.dw.com/en/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/a-80147589?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+      "id": "7081bd57cbe639a0",
+      "title": "The peril of affordability politics",
+      "snippet": "Lowering living costs and fighting climate change should go hand in hand, not come at each other’s expense.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T06:16:32Z",
+      "url": "https://www.aljazeera.com/opinions/2026/12/5/the-peril-of-affordability-politics?traffic_source=rss"
+    },
+    {
+      "id": "e8eb33a3450e77be",
+      "title": "At least 30 hostages taken at Canadian-run mine in Pakistan",
+      "snippet": "Around 30 workers, including at least two Australians, have been taken hostage, authorities said Saturday, in what has been described as a militant attack on a Canadian-run copper and gold project…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas",
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T06:12:11Z",
+      "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+    },
+    {
+      "id": "7eb4d0b49414ea44",
+      "title": "Why Europe is struggling to contain the rise of the far right",
+      "snippet": "Spain’s election exposes the dangers of mainstream parties accommodating the far right and adopting its positions.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-05T06:08:25Z",
+      "url": "https://www.aljazeera.com/opinions/2026/12/5/why-europe-is-struggling-to-contain-the-rise-of-the-far-right?traffic_source=rss"
+    },
+    {
+      "id": "cfdb9dfba1d42a4f",
+      "title": "Israeli army shells Quneitra outskirts, targets Raqqad Valley in Syria",
+      "snippet": "Israeli army shells Quneitra outskirts, targets Raqqad Valley in Syria The Israeli army has shelled the outskirts of the Syrian town of Jubata al-Khashab in the Quneitra region, Syrian media…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-05T06:06:41Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-shells-outskirts-quneitra-fires-mortar-raqqad-valley-syria",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "a75fac9053e21941",
+      "title": "Highway tunnel fire in China kills 26, state media reports",
+      "snippet": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T06:05:38Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o"
+    },
+    {
+      "id": "5e38eacbfc3fac8f",
+      "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+      "snippet": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T06:02:51Z",
+      "url": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo"
+    },
+    {
+      "id": "8df610d2c3e361d9",
+      "title": "Trump appoints UN Ambassador Mike Waltz as White House press secretary",
+      "snippet": "US President Donald Trump has named UN Ambassador Mike Waltz as his next press secretary, returning the former national security adviser to the administration’s inner circle despite the security…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T06:00:46Z",
+      "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    },
+    {
+      "id": "1462386cd0acd59c",
+      "title": "Houthi drone fired towards Riyadh intercepted over Riyadh, coalition says",
+      "snippet": "Houthi drone fired towards Riyadh intercepted over Riyadh, coalition says The Saudi-led coalition force says its air defences have intercepted and destroyed a drone fired by Houthis towards Saudi…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-05T05:34:17Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-drone-fired-towards-riyadh-intercepted-over-riyadh-coalition-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "e7e9e9570f51958d",
+      "title": "Two people killed and at least 11 wounded in Russian missile attack on Kyiv",
+      "snippet": "The latest Russian missile attack comes after days of deadly strikes on the Ukrainian capital.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-05T05:28:55Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+    },
+    {
+      "id": "ee6c1f8bedfc0861",
+      "title": "Centcom says pilot of crashed F-16 jet ejected near Oman coast",
+      "snippet": "Centcom says pilot of crashed F-16 jet ejected near Oman coast The United States Central Command (Centcom) said its forces successfully rescued a US Air Force F-16 pilot on 4 December, following an…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T05:27:54Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-pilot-crashed-f-16-jet-ejected-near-oman-coast",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "d8cbfbbd7b271726",
+      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+      "snippet": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T05:25:10Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo"
+    },
+    {
+      "id": "a6d44ac88df44968",
+      "title": "'Naturalised Emirati to succeed Guterres?': Algerian daily calls Nusseibeh's UN bid 'height of cynicism'",
+      "snippet": "'Naturalised Emirati to succeed Guterres?': Algerian daily calls Nusseibeh's UN bid 'height of cynicism' Submitted by MEE staff on Sat, 12/05/2026 - 04:33 An opinion piece in El Khabar questions…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Africa"
+      ],
+      "published_at": "2026-12-05T05:04:06Z",
+      "url": "https://www.middleeasteye.net/news/naturalised-emirati-succeed-guterres-algerian-daily-slams-nusseibehs-un-bid-height-cynicism",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "7e3101749e58340f",
+      "title": "Trump mocks California county, renames forest after John Wayne",
+      "snippet": "US President Donald Trump signed executive orders to rename California landmarks after John Wayne.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T05:03:35Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-mocks-california-county-renames-forest-after-john-wayne?traffic_source=rss"
+    },
+    {
+      "id": "ac87df363d4c97bc",
+      "title": "Truck driver arrested in China after traffic tunnel fire kills 26 people",
+      "snippet": "Truck catches fire in Fujian province, and flames spread to other vehicles, according to state media.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T04:42:38Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26?traffic_source=rss"
+    },
+    {
+      "id": "706f0e6dabcad221",
+      "title": "Trump claims Cuba will soon be 'free' - as plane drops leaflets over Havana",
+      "snippet": "Donald Trump has said that Cuba will soon be \"free\", as a plane flew over Havana dropping leaflets calling for \"independence of the Cuban people\".",
+      "source": "Sky News World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T04:35:00Z",
+      "url": "https://news.sky.com/story/trump-claims-cuba-will-soon-be-free-as-plane-drops-leaflets-over-havana-13620153"
+    },
+    {
+      "id": "6d10cbda48c84b08",
+      "title": "Man in hospital after being shot by ICE officer in Texas",
+      "snippet": "Incident in San Antonio is latest in string of shootings across US as agents carry out Trump's mass deportation drive.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T04:33:57Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas?traffic_source=rss"
+    },
+    {
+      "id": "5f9ac3edff860dd3",
+      "title": "Trump says US F-16 pilot rescued after crash near Strait of Hormuz",
+      "snippet": "US President Trump confirmed an F-16 pilot was safely rescued after the fighter jet crashed off the coast of Oman.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T04:16:28Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
+    },
+    {
+      "id": "4428bd2f3d55520c",
+      "title": "Pakistan: Militants storm mining project and take foreign hostages",
+      "snippet": "At least two Australians are among the hostages seized at a mining project in Pakistan, while two other captives appear to be South African.",
+      "source": "DW World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa",
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T04:04:00Z",
+      "url": "https://www.dw.com/en/pakistan-militants-storm-mining-project-and-take-foreign-hostages/a-80147501?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+      "id": "0bb84037de3a585a",
+      "title": "In closed-door testimony, Nvidia’s Hung said ‘I don’t know’ 122 times",
+      "snippet": "Transcript shows Jensen Huang had a 'wilful blindness', according to the chair of the House Foreign Affairs Committee.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T03:48:59Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
+    },
+    {
+      "id": "0eaa37481e549f9d",
+      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
+      "snippet": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T03:48:08Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
+    },
+    {
+      "id": "649c86a4c4c82e4b",
+      "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+      "snippet": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T03:44:06Z",
+      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno"
+    },
+    {
+      "id": "782e9fc88a3d3a75",
+      "title": "Saudi-led coalition says Houthi missile fired towards Riyadh intercepted",
+      "snippet": "Saudi-led coalition says Houthi missile fired towards Riyadh intercepted Saudi Arabia's air defences intercepted and destroyed a drone launched by the Houthi militia towards the Riyadh area…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-05T03:20:20Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-led-coalition-says-houthi-missile-fired-towards-riyadh-0",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "19db551c46dfc218",
+      "title": "At least 5 killed as fighters take hostages at Pakistani copper-gold mine",
+      "snippet": "The separatist Balochistan Liberation Front (BLF) has claimed responsibility for the attack.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T03:10:28Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
+    },
+    {
+      "id": "b65331eebd74aaad",
+      "title": "Lula says 'happy to be elected but even happier that Trump, Netanyahu lost'",
+      "snippet": "Lula says 'happy to be elected but even happier that Trump, Netanyahu lost' Brazilian President Luiz Inacio Lula da Silva has said he was \"very happy\" about the defeat of his US counterpart Donald…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T03:06:22Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lula-says-happy-be-elected-even-happier-trump-netanyahu-lost",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "61c44041e7e65b6e",
+      "title": "Pilot films anti-government leaflet drop stunt over Cuban capital",
+      "snippet": "Cuba has condemned an airspace violation after a plane dropped leaflets calling for political freedoms over Havana.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T03:04:37Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/pilot-films-anti-government-leaflet-drop-stunt-over-cuban-capital?traffic_source=rss"
+    },
+    {
+      "id": "73cea8b14c56a5e5",
+      "title": "Navajo Nation unofficial recount results show Crystalyne Curley remains winner",
+      "snippet": "Crystalyne Curley and Chris Deschene remain in the lead according to unofficial recount results The post Navajo Nation unofficial recount results show Crystalyne Curley remains winner appeared first…",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T02:48:44Z",
+      "url": "https://ictnews.org/politics/election-2026/navajo-nation-unofficial-recount-results-show-crystalyne-curley-remains-winner"
+    },
+    {
+      "id": "796e04829e50daf4",
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "snippet": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T02:34:15Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
+    },
+    {
+      "id": "f1731e98b2335706",
+      "title": "ICC hears testimony linking ex-Philippines president to death squads",
+      "snippet": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T02:27:54Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss"
+    },
+    {
+      "id": "fb3ec6fff656bee6",
+      "title": "'Raging fury': Francesca Albanese assaulted by 'US national' at Mexico airport",
+      "snippet": "'Raging fury': Francesca Albanese assaulted by 'US national' at Mexico airport A man believed to be a US national assaulted UN Special Rapporteur on human rights in the occupied Palestinian…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T02:25:01Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/raging-fury-francesca-albanese-assaulted-us-national-mexico-airport",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "e59c4b251468b334",
+      "title": "Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’",
+      "snippet": "Iran says the US fighter jet was downed by friendly fire from another F-16.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-05T02:14:48Z",
+      "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss"
+    },
+    {
+      "id": "02c6c4826afc7265",
+      "title": "The biggest revelations of Jensen Huang's week in Washington",
+      "snippet": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T02:08:26Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo"
+    },
+    {
+      "id": "c0dcd4ffc0295a51",
+      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
+      "snippet": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-05T02:00:24Z",
+      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
+    },
     {
       "id": "70334936bbde6b4a",
       "title": "UKMTO says tanker hit by unknown projectile off UAE coast, crew injured",
@@ -14,6 +933,18 @@
       "published_at": "2026-12-05T01:52:14Z",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-uae-coast-crew-injured",
       "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "6db5e4a68adf6b2d",
+      "title": "'It's unfair': South Africans voted for change and some are not happy the ANC is back",
+      "snippet": "Despite getting the most votes in the economic heartland of Gauteng, the DA has been locked out of power by the ANC.",
+      "source": "BBC Africa",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-05T01:42:21Z",
+      "url": "https://www.bbc.co.uk/news/articles/c893rn6153qdo"
     },
     {
       "id": "6cc117018257ddc3",
@@ -29,6 +960,18 @@
       "editorial_label": "Editorial perspective"
     },
     {
+      "id": "7c6e299596d450cb",
+      "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+      "snippet": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-05T01:32:28Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o"
+    },
+    {
       "id": "e8f488db86ba91a5",
       "title": "Second US judge blocks Trump's plan to build giant arch",
       "snippet": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
@@ -39,18 +982,6 @@
       ],
       "published_at": "2026-12-05T01:32:05Z",
       "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do"
-    },
-    {
-      "id": "c0dcd4ffc0295a51",
-      "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-      "snippet": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-05T01:26:01Z",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o"
     },
     {
       "id": "071bd5633ad2a0e8",
@@ -118,6 +1049,18 @@
       "editorial_label": "Editorial perspective"
     },
     {
+      "id": "b4c8c4fb1cb0f520",
+      "title": "The air in our city is now so toxic, we limit our three-year-old's time outside",
+      "snippet": "Even for those who can afford what money can buy to protect them, Delhi's air has rewritten the terms of everyday life.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-05T00:11:33Z",
+      "url": "https://www.bbc.co.uk/news/articles/crgqxlq810glo"
+    },
+    {
       "id": "e1527259155c88b2",
       "title": "Negotiations Over Illinois Data Center Regulations Stall",
       "snippet": "Illinois lawmakers failed to pass legislation to regulate hyperscale data centers this week after negotiations stalled during the state’s veto session. The main bill in question, dubbed the POWER…",
@@ -182,8 +1125,8 @@
     },
     {
       "id": "bc0b811618faaf13",
-      "title": "Iran war live: US Air Force F-16 crashes near Strait of Hormuz",
-      "snippet": "A US F-16 war jet crashes near the Strait of Hormuz, with the pilot rescued and the cause currently under investigation.",
+      "title": "Iran war live: Tehran claims another US F-16 downed US jet near Hormuz",
+      "snippet": "Iran's military command says data from its air defence systems shows another US F-16 shot down US jet near Hormuz.",
       "source": "Al Jazeera",
       "category": "Conflict, Wars & Crises",
       "regions": [
@@ -218,28 +1161,16 @@
       "url": "https://www.dw.com/en/russia-what-really-happened-at-the-nuclear-research-center-blast/a-80146970?maca=en-rss-en-world-4025-rdf"
     },
     {
-      "id": "a9b7ef72687a59ab",
-      "title": "Palestinian dies of medical neglect in Israeli prison, rights groups say",
-      "snippet": "Bassem Omeir is one of 93 Palestinians known to have died in Israeli custody since the start of Israel’s war on Gaza.",
-      "source": "Al Jazeera",
+      "id": "7d7aca4dbbada3ab",
+      "title": "Ghana: Ghana Launches $18.8 Million Reward Programme to Boost Domestic Rice Production, Food Security and Jobs",
+      "snippet": "[African Development Bank (AfDB)] The Government of Ghana, in partnership with the African Development Bank Group, has officially launched the Ghana component of the Regional West Africa Resilient…",
+      "source": "allAfrica",
       "category": "Conflict, Wars & Crises",
       "regions": [
-        "Middle East"
+        "Africa"
       ],
-      "published_at": "2026-12-04T23:47:16Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say?traffic_source=rss"
-    },
-    {
-      "id": "b58c1f7fa41dabfe",
-      "title": "Afghan Taliban accuses Pakistan of letting ISIL drug fields flourish",
-      "snippet": "Afghanistan’s Foreign Minister has accused Pakistan of harbouring ISIL fighters and allowing their lucrative opium crops",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-04T23:45:38Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/afghan-taliban-accuses-pakistan-of-letting-isil-drug-fields-flourish?traffic_source=rss"
+      "published_at": "2026-12-04T23:45:21Z",
+      "url": "https://allafrica.com/stories/202612040629.html"
     },
     {
       "id": "149774eb547b279f",
@@ -341,16 +1272,16 @@
       "url": "https://www.advocate.com/newsletter/advocate-nl-12-4-26"
     },
     {
-      "id": "e57b83996cab1462",
-      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-      "snippet": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
-      "source": "Al Jazeera",
+      "id": "aa8df1cb32523496",
+      "title": "Why are Cubans scavenging for goods on a beach?",
+      "snippet": "The BBC's Will Grant explains what washed up and why - and how locals in the country's northwestern coast are responding.",
+      "source": "BBC World",
       "category": "Conflict, Wars & Crises",
       "regions": [
-        "Africa"
+        "Global"
       ],
-      "published_at": "2026-12-04T23:02:12Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss"
+      "published_at": "2026-12-04T23:00:13Z",
+      "url": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro"
     },
     {
       "id": "b57d4c75e47552ed",
@@ -365,31 +1296,6 @@
       ],
       "published_at": "2026-12-04T22:36:44Z",
       "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261204-return-of-the-mac-ron-handling-the-kremlin-a-new-reign-in-spain-beijing-s-dictator-diplomacy"
-    },
-    {
-      "id": "123d5d20893cbd6c",
-      "title": "Yemeni government forces strike Houthi positions in and around Taiz",
-      "snippet": "Yemeni government forces strike Houthi positions in and around Taiz Fighting between Yemen's government forces and the Houthis continued on Friday. Government forces said they hit Houthi fighters in…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-04T22:34:04Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-strike-houthi-positions-and-around-taiz",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "0eaa37481e549f9d",
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "snippet": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T22:26:29Z",
-      "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o"
     },
     {
       "id": "e7030bac1fbde123",
@@ -416,20 +1322,6 @@
       "url": "https://reliefweb.int/report/myanmar/malaysia-must-stop-sending-people-back-danger-myanmar-says-msf"
     },
     {
-      "id": "88a4befa8fdf1593",
-      "title": "Head of Canadian human rights museum resigns after pressure from pro-Israel groups",
-      "snippet": "Head of Canadian human rights museum resigns after pressure from pro-Israel groups Isha Khan, who has been the chief executive officer of the Canadian Museum for Human Rights since 2020, is now…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-04T22:13:22Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/head-canadian-human-rights-museum-resigns-after-pressure-pro-israel",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "9cf8588006423860",
       "title": "Abiy Ahmed set to become president after lawmakers back major constitutional change",
       "snippet": "First, Ethiopian lawmakers change the country's 1995 constitution - moving from a parliamentary system to presidential one - permitting PM Abiy Ahmed to remain in power as the country's first…",
@@ -454,131 +1346,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo"
     },
     {
-      "id": "a617be6022a1ffb7",
-      "title": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza",
-      "snippet": "Qatar's emir and Trump discuss regional diplomacy, maritime security and Gaza Qatar's Emir Sheikh Tamim bin Hamad Al Thani and the US President Donald Trump discussed diplomatic efforts to reduce…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-04T21:55:52Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatars-emir-and-trump-discuss-regional-diplomacy-maritime-security-and",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "de4d111af761b327",
-      "title": "Activists arrested outside UN after demanding US sign treaty on nuclear weapons",
-      "snippet": "Activists arrested outside UN after demanding US sign treaty on nuclear weapons Submitted by Mounira Elsamra on Fri, 12/04/2026 - 21:14 The nine nuclear-armed countries, including the US and Israel…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-04T21:53:15Z",
-      "url": "https://www.middleeasteye.net/news/activists-arrested-outside-un-after-demanding-us-sign-treaty-nuclear-weapons",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "b745f8d642a74d8f",
-      "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-      "snippet": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-04T21:50:58Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss"
-    },
-    {
-      "id": "f4692a3a49a781ec",
-      "title": "Ex-Trump adviser John Bolton sentenced to six months in prison",
-      "snippet": "Former National Security Adviser John Bolton was sentenced to six months in prison after he pleaded guilty.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T21:35:44Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
-    },
-    {
-      "id": "94a733dcfbc26f90",
-      "title": "Daughter of Uzbekistan’s president elected governing party leader",
-      "snippet": "Party says Saida Mirziyoyeva 'unanimously' elected by delegates but does not mention if there were other candidates.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-04T21:33:05Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/daughter-of-uzbekistans-president-elected-governing-party-leader?traffic_source=rss"
-    },
-    {
-      "id": "997052347d7f35dc",
-      "title": "BBC boss warns of 'real jeopardy' for UK media as licence fee decision looms",
-      "snippet": "There has been a backlash against extending the TV licence to cover streaming services.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-04T21:32:30Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o"
-    },
-    {
-      "id": "29dde6be0ed6e0e3",
-      "title": "Mystery planes over Havana: What happened and why is Cuba concerned?",
-      "snippet": "Witnesses describe small planes over Havana distributing demands for liberties as Cuban leadership condemns the action.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T21:31:42Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mystery-planes-over-havana-what-happened-and-why-is-cuba-concerned?traffic_source=rss"
-    },
-    {
-      "id": "48c7cb1e80518509",
-      "title": "Lewis Hamilton urges urgent international flood relief effort in Gaza",
-      "snippet": "Formula One champion Lewis Hamilton urges urgent humanitarian action in Gaza amid flooding and harsh winter conditions.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-04T21:30:18Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/lewis-hamilton-urges-urgent-international-flood-relief-effort-in-gaza?traffic_source=rss"
-    },
-    {
-      "id": "691d7741b1a6b9b0",
-      "title": "Nearly 30 million Americans are without health insurance in 2026: CDC",
-      "snippet": "CDC data show a decline in health insurance coverage as expiring subsidies, rising costs put insurance out of reach.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T21:27:47Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc?traffic_source=rss"
-    },
-    {
-      "id": "a1a4eb32a83f921d",
-      "title": "Lebanese army chief meets Hezbollah lawmaker amid fourth day of tense protests",
-      "snippet": "Lebanese army chief meets Hezbollah lawmaker amid fourth day of tense protests Hundreds of Hezbollah supporters clashed with security forces in Beirut on Friday, the fourth straight day of protests…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-04T21:26:26Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/lebanese-army-chief-meets-hezbollah-lawmaker-amid-fourth-day-tense",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "96d1dd37a9eb19ba",
       "title": "Plane drops mashed potatoes and 'independence' leaflets over Havana",
       "snippet": "A small plane painted with a heart and a peace symbol flew over Havana on Friday, dropping packets of instant mashed potatoes and leaflets calling for the \"independence\" of Cubans, prompting…",
@@ -589,102 +1356,6 @@
       ],
       "published_at": "2026-12-04T21:16:54Z",
       "url": "https://www.france24.com/en/americas/20261204-plane-drops-mashed-potatoes-and-independence-leaflets-over-havana"
-    },
-    {
-      "id": "ccc5a56007d8a0a8",
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "snippet": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T21:14:42Z",
-      "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o"
-    },
-    {
-      "id": "796e04829e50daf4",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "snippet": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T21:13:36Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do"
-    },
-    {
-      "id": "edd0ed72b42ef94a",
-      "title": "Colombia arrests three linked to bombing attacks on media outlets",
-      "snippet": "Authorities say they foiled six planned attacks as violence resurges a decade after a historic peace deal.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T21:12:19Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets?traffic_source=rss"
-    },
-    {
-      "id": "6105800fc89ee327",
-      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
-      "snippet": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-04T21:05:05Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban?traffic_source=rss"
-    },
-    {
-      "id": "a6727c9b97e2970e",
-      "title": "Is Hezbollah losing its ability to get what it wants in Lebanon?",
-      "snippet": "The government’s willingness to challenge Hezbollah is growing, but enforcing its decisions remains a test.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-04T21:04:24Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/is-hezbollah-losing-its-ability-to-get-what-it-wants-in-lebanon?traffic_source=rss"
-    },
-    {
-      "id": "0121577ef38bb5eb",
-      "title": "Trump joins TSMC groundbreaking for Arizona chip campus",
-      "snippet": "TSMC announces $100bn investment boost, expanding Arizona operations to counter AI-driven semiconductor demand surges.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T21:02:42Z",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus?traffic_source=rss"
-    },
-    {
-      "id": "95e8a9d5008f2ed6",
-      "title": "As the number of billionaires rises, how are they spending their wealth?",
-      "snippet": "A survey of billionaires finds growing interest in stocks and less appetite for art",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-04T21:00:56Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/as-the-number-of-billionaires-rises-how-are-they-spending-their-wealth?traffic_source=rss"
-    },
-    {
-      "id": "7090d900bb2cd947",
-      "title": "Marbles, bells and metal drums: How The Gambia votes",
-      "snippet": "How The Gambia’s 65-year-old voting system uses metal drums, marbles, bicycle bells and sawdust to cast ballots.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-04T21:00:04Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/marbles-bells-and-metal-drums-how-the-gambia-votes?traffic_source=rss"
     },
     {
       "id": "de95bc0e25d0a830",
@@ -795,43 +1466,6 @@
       "url": "https://www.advocate.com/politics/national/judge-allows-kennedy-center-renovation"
     },
     {
-      "id": "7636789003164cfe",
-      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
-      "snippet": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-04T20:33:25Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss"
-    },
-    {
-      "id": "3323102fce877d3f",
-      "title": "UN experts say Israel's impunity fuels violence against Palestinian women and girls",
-      "snippet": "UN experts say Israel's impunity fuels violence against Palestinian women and girls UN experts on Friday condemned violence against Palestinian women and girls as part of Israel's \"genocidal…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-04T20:30:03Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-experts-say-israels-impunity-fuels-violence-against-palestinian-women",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "87808622f629673e",
-      "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
-      "snippet": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T20:29:29Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss"
-    },
-    {
       "id": "de5401120ca2143c",
       "title": "Ex-Trump adviser John Bolton sentenced to six months in prison over classified diaries",
       "snippet": "John Bolton, Donald Trump's former national security adviser turned vocal critic, was sentenced on Friday to six months in federal prison for illegally keeping classified diary entries he used to…",
@@ -842,30 +1476,6 @@
       ],
       "published_at": "2026-12-04T20:27:04Z",
       "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries"
-    },
-    {
-      "id": "d30e5139f87c9012",
-      "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
-      "snippet": "Intense negotiations to form a coalition government continue.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-04T20:21:51Z",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss"
-    },
-    {
-      "id": "67b3c31bcb073901",
-      "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
-      "snippet": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-04T20:19:52Z",
-      "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss"
     },
     {
       "id": "02edaf5b991a0b2f",
@@ -915,19 +1525,6 @@
       ],
       "published_at": "2026-12-04T20:06:47Z",
       "url": "https://globalvoices.org/2026/12/04/online-and-offline-violence-are-two-sides-of-the-same-coin-for-lgbtq-people-in-egypt"
-    },
-    {
-      "id": "5ab2ba28f48d2979",
-      "title": "Iran seeks collective cooperation as it hosts ECO summit months into war",
-      "snippet": "Senior officials from 10 nations convene in Tehran amid conflict, sanctions, inflation and a naval blockade by the US.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-04T20:05:19Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/iran-seeks-collective-cooperation-as-it-hosts-eco-summit-months-into-war?traffic_source=rss"
     },
     {
       "id": "0a0aa59443629908",
@@ -1002,31 +1599,6 @@
       ],
       "published_at": "2026-12-04T19:37:55Z",
       "url": "http://www.africanews.com/2026/12/04/tunisia-pollution-dispute-could-bring-french-company-to-court"
-    },
-    {
-      "id": "b15fea129c85ab62",
-      "title": "Pakistani female squash star: ‘Turn your deafness into a strength’",
-      "snippet": "Pakistan’s top-ranked female squash player Sana Bahadar says a hearing and speech impairment haven’t kept her back.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-04T19:34:49Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/pakistani-female-squash-star-turn-your-deafness-into-a?traffic_source=rss"
-    },
-    {
-      "id": "9268c6ce20797651",
-      "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
-      "snippet": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-04T19:28:06Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss"
     },
     {
       "id": "6e7cb89ae999b908",
@@ -1116,19 +1688,6 @@
       "url": "http://www.africanews.com/2026/12/04/rajoelina-faces-international-warrant-over-planes-sent-to-iran"
     },
     {
-      "id": "071528d61a85a4d9",
-      "title": "Operation in southern Syria ends after six 'suspects' are 'eliminated': Israeli military",
-      "snippet": "Operation in southern Syria ends after six 'suspects' are 'eliminated': Israeli military The Israeli military has said an operation in its self-declared “security zone” in southern Syria has ended…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-04T18:57:58Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/operation-southern-syria-ends-after-six-suspects-eliminated-israeli",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "e772c16939b37c4c",
       "title": "U.S. Supreme Court to hear parents’ challenge to a trans youth shelter law their children never used",
       "snippet": "When a teenager who has left home finds a bed at a licensed shelter in Washington state, the person who calls the parents can usually tell them firsthand where their child is and how they are doing…",
@@ -1139,32 +1698,6 @@
       ],
       "published_at": "2026-12-04T18:57:28Z",
       "url": "https://www.advocate.com/politics/national/scotus-transgender-shelter-washington"
-    },
-    {
-      "id": "95417ca1a638e9af",
-      "title": "US judge says Kennedy Center can close in bump for Trump",
-      "snippet": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T18:53:21Z",
-      "url": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss"
-    },
-    {
-      "id": "cac58ae669af9abf",
-      "title": "UAE used Somaliland's Berbera port to supply RSF with hundreds of military vehicles: Report",
-      "snippet": "UAE used Somaliland's Berbera port to supply RSF with hundreds of military vehicles: Report Submitted by MEE staff on Fri, 12/04/2026 - 17:59 Delivery to Sudan's RSF entered Africa via Berbera and…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "published_at": "2026-12-04T18:52:17Z",
-      "url": "https://www.middleeasteye.net/news/uae-used-somalilands-berbera-port-supply-rsf-hundreds-military-vehicles-report",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "66caca8e3ca46c9b",
@@ -1217,20 +1750,6 @@
       "url": "http://www.africanews.com/2026/12/04/burkina-faso-withdraws-from-global-extractive-transparency-initiative"
     },
     {
-      "id": "65f305537797893d",
-      "title": "US hits second Iranian sea drone this week attempting to mine Hormuz",
-      "snippet": "US hits second Iranian sea drone this week attempting to mine Hormuz The US military on Friday said its forces struck an Iranian sea drone attempting to lay mines in the Strait of Hormuz for the…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-04T18:21:19Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-hits-second-iranian-sea-drone-week-attempting-mine-hormuz",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "ba199b5380689e7a",
       "title": "Five killed in explosion at Russian nuclear centre, officials say",
       "snippet": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
@@ -1241,19 +1760,6 @@
       ],
       "published_at": "2026-12-04T18:19:52Z",
       "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo"
-    },
-    {
-      "id": "00e65e07daadc260",
-      "title": "Israeli fire kills Palestinian girl and injures others in Gaza amid winter floods",
-      "snippet": "Israeli fire kills Palestinian girl and injures others in Gaza amid winter floods A Palestinian girl was killed by Israeli gunfire near central Gaza’s Deir al-Balah on Friday, Wafa news agency and Al…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-04T18:11:15Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-kills-palestinian-girl-and-injures-others-gaza-amid-winter",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "701dfbccf100906b",
@@ -1355,18 +1861,16 @@
       "url": "https://www.advocate.com/politics/national/jesus-osete-trump-federal-judge"
     },
     {
-      "id": "2b84c4d11a729e8a",
-      "title": "Pakistan's Sharif and Iran's Pezeshkian hold talks in Tehran",
-      "snippet": "Pakistan's Sharif and Iran's Pezeshkian hold talks in Tehran Pakistan's Prime Minister Shehbaz Sharif and Iranian President Masoud Pezeshkian met for talks in Tehran on Friday, during ongoing efforts…",
-      "source": "Middle East Eye",
+      "id": "3566943887a5fafd",
+      "title": "Chris Hemsworth charged at by man at Avengers event",
+      "snippet": "Australian police have charged a 27-year-old with causing public nuisance.",
+      "source": "BBC World",
       "category": "Conflict, Wars & Crises",
       "regions": [
-        "Middle East",
         "Asia-Pacific"
       ],
-      "published_at": "2026-12-04T17:10:04Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/pakistans-sharif-and-irans-pezeshkian-hold-talks-tehran",
-      "editorial_label": "Editorial perspective"
+      "published_at": "2026-12-04T17:17:58Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo"
     },
     {
       "id": "3ea24a99b354209b",
@@ -1391,20 +1895,6 @@
       ],
       "published_at": "2026-12-04T16:58:58Z",
       "url": "https://www.france24.com/en/tv-shows/arts24/20261204-bowie-madonna-jagger-photographer-rankin-shares-the-stories-behind-his-star-portraits"
-    },
-    {
-      "id": "2905f9226704a04e",
-      "title": "UK defence secretary must urgently retract dubious statements on Palestine activists",
-      "snippet": "UK defence secretary must urgently retract dubious statements on Palestine activists Submitted by Peter Oborne on Fri, 12/04/2026 - 15:53 There is no evidence to support the contention that antiwar…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Middle East"
-      ],
-      "published_at": "2026-12-04T16:56:43Z",
-      "url": "https://www.middleeasteye.net/opinion/uk-defence-secretary-must-urgently-retract-dubious-statements-palestine-activists",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "52d37473cad62a77",
@@ -1927,31 +2417,6 @@
       "url": "https://www.amnesty.org/en/latest/campaigns/2026/12/assembly-state-parties-hague-3-december-2026-agnes-callamard"
     },
     {
-      "id": "490c040e2c701a69",
-      "title": "France returns remains of indigenous South Americans who died in 'human zoo'",
-      "snippet": "France has handed back the remains of six indigenous people to French Guiana. The six had died in Paris in 1892 after being put on display in a \"human zoo.\" Their descendants have asked for a formal…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Americas"
-      ],
-      "published_at": "2026-12-04T15:30:36Z",
-      "url": "https://www.france24.com/en/video/20261204-france-returns-remains-of-indigenous-south-americans-who-died-in-human-zoo"
-    },
-    {
-      "id": "fd9ea36cca81922b",
-      "title": "Anger in Morocco as UNESCO adds Algeria's zellige to heritage list",
-      "snippet": "UNESCO on Thursday added Algeria's zellige mosaic art to its intangible heritage list, handing Algiers a symbolic victory in its long-running cultural tug-of-war with regional rival Morocco. Zellige…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-04T15:27:05Z",
-      "url": "https://www.france24.com/en/video/20261204-anger-in-morocco-as-unesco-adds-algeria-s-zellige-to-heritage-list"
-    },
-    {
       "id": "04a69d22d0ab2b6e",
       "title": "Global: Kosovo’s ratification of the Ljubljana-The Hague Convention important step towards better prosecuting crimes under international law",
       "snippet": "Reacting to yesterday’s adoption by Kosovo’s Assembly of the law ratifying the Ljubljana-The Hague Convention, Carolyn Horn, Programme Director for Law and Policy at Amnesty said: “By ratifying this…",
@@ -1988,18 +2453,6 @@
       "url": "https://reliefweb.int/report/venezuela-bolivarian-republic/venezuela-bolivarian-republic-earthquake-response-situation-report-33-1-30-november-2026"
     },
     {
-      "id": "31ff060a2061ddc0",
-      "title": "World's largest sculpture of the sun finds home in London university",
-      "snippet": "An artwork depicting the sun has gone on display in London, being touted as the largest of its kind. Measuring nine metres in diameter, the “Helios” installation hangs inside the east campus of…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-04T15:14:05Z",
-      "url": "https://www.france24.com/en/video/20261204-world-s-largest-sculpture-of-the-sun-finds-home-in-london-university"
-    },
-    {
       "id": "ea07bb1f83291868",
       "title": "IEA: ‘Largest energy shock in history’ is ‘turbocharging’ electrification",
       "snippet": "The ongoing Hormuz crisis has triggered the “largest energy shock in history”, according to the International Energy Agency (IEA). Dr… The post IEA: ‘Largest energy shock in history’ is…",
@@ -2010,19 +2463,6 @@
       ],
       "published_at": "2026-12-04T15:13:18Z",
       "url": "https://www.carbonbrief.org/iea-largest-energy-shock-in-history-is-turbocharging-electrification"
-    },
-    {
-      "id": "06996787a3dadef0",
-      "title": "Why is Russia digging in over 'fake' Burnham-Macron call transcript?",
-      "snippet": "An extraordinary diplomatic row between Russia, France and the United Kingdom deepened Friday, as Moscow dug in on assertions that the transcript of a purported call between the French and British…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "published_at": "2026-12-04T15:10:59Z",
-      "url": "https://www.france24.com/en/video/20261204-why-is-russia-digging-in-over-fake-burnham-macron-call-transcript"
     },
     {
       "id": "44dee129e2f3c810",
@@ -2049,18 +2489,6 @@
       "url": "https://reliefweb.int/report/yemen/wfp-yemen-country-brief-november-2026"
     },
     {
-      "id": "a5bc9bc5a74e9a4e",
-      "title": "French local official 'worried' a racist terror attack could happen in his city",
-      "snippet": "A march in tribute to Pengo Bossio Wangi, who was killed in a racist terror attack on October 23 in Trappes, took place in Paris on Friday. Led by family members and supporters, thousands marched…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-04T15:00:49Z",
-      "url": "https://www.france24.com/en/french-local-official-worried-a-racist-terror-attack-could-happen-in-his-city"
-    },
-    {
       "id": "e25d217909eff986",
       "title": "Sex Lives of College Girls’ Gavin Leatherwood joins queer Netflix series Enigma Variations",
       "snippet": "The Sex Lives of College Girls star Gavin Leatherwood is the latest actor to join the cast of Netflix‘s upcoming queer drama, Enigma Variations. The series is a queer romance drama based on the 2017…",
@@ -2085,18 +2513,6 @@
       "url": "https://news.sky.com/story/three-iraqi-nationals-arrested-in-uk-as-part-of-major-international-people-smuggling-investigation-13619980"
     },
     {
-      "id": "3fa9712719eb430b",
-      "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-      "snippet": "Economists had expected the economy to add 90,000 in the month.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T14:59:42Z",
-      "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo"
-    },
-    {
       "id": "fac625ac8d92afb6",
       "title": "Robert Pattinson ‘nearly quit acting’ for furniture design but nobody bought his custom couches",
       "snippet": "The actor said he had six couches made to sell when roles dried up, but abandoned the idea when none found a buyer. The post Robert Pattinson ‘nearly quit acting’ for furniture design but nobody…",
@@ -2109,18 +2525,6 @@
       "url": "https://www.thepinknews.com/2026/12/04/robert-pattinson-custom-couches"
     },
     {
-      "id": "6d63d3099861bf24",
-      "title": "Romania's 20 years in the EU: An unfinished European journey (part 2)",
-      "snippet": "In this edition of Europe Rendezvous, Armen Georgian travels to Romania, a vital eastern flank member state of the EU and NATO, as the country prepares to mark two decades in the European Union. In…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-04T14:57:46Z",
-      "url": "https://www.france24.com/en/tv-shows/europe-rendezvous/20261204-romania-s-20-years-in-the-eu-an-unfinished-european-journey-part-2"
-    },
-    {
       "id": "c6b8dd0e1c5be5f2",
       "title": "South Sudan: Humanitarian Access Snapshot (November 2026)",
       "snippet": "Country: South Sudan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. In November 2026, humanitarian access remained constrained by insecurity…",
@@ -2131,18 +2535,6 @@
       ],
       "published_at": "2026-12-04T14:56:17Z",
       "url": "https://reliefweb.int/report/south-sudan/south-sudan-humanitarian-access-snapshot-november-2026"
-    },
-    {
-      "id": "dae4b1e4bf681023",
-      "title": "Backlash grows in the US over Amazon delivery drones",
-      "snippet": "Amazon has been making drone deliveries in the US since 2025 and aims to significantly expand the service by the end of 2026. Other companies are following suit, with more than a million commercial…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T14:56:14Z",
-      "url": "https://www.france24.com/en/tv-shows/the-observers/20261204-backlash-grows-us-amazon-delivery-drones"
     },
     {
       "id": "3236cf065048a67e",
@@ -2167,30 +2559,6 @@
       ],
       "published_at": "2026-12-04T14:52:54Z",
       "url": "https://reliefweb.int/report/somalia/radio-ergo-weekly-feedback-report-issued-3-dec-2026"
-    },
-    {
-      "id": "01e62397e796f3c4",
-      "title": "French presidential hopefuls to set out visions for AI at Paris summit",
-      "snippet": "It is the second and final day of the Adopt AI Summit in Paris, bringing together over 20,000 attendees, 2,000 CEOs, and political leaders with the aim of promoting AI across sectors like healthcare…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-04T14:52:52Z",
-      "url": "https://www.france24.com/en/video/20261204-french-presidential-hopefuls-to-set-out-visions-for-ai-at-paris-summit"
-    },
-    {
-      "id": "f92d8ad9d2a0b6fd",
-      "title": "Two people and dog rescued from fast moving floodwaters in Arizona",
-      "snippet": "Video shows firefighters extending a ladder over the rushing floodwaters as the occupants of the vehicle escape through the sunroof.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-04T14:52:51Z",
-      "url": "https://www.bbc.co.uk/news/videos/c6lywzeeryxyo"
     },
     {
       "id": "43b0cfe88b583890",
@@ -2399,18 +2767,6 @@
       ],
       "published_at": "2026-12-04T13:33:09Z",
       "url": "https://reliefweb.int/report/world/mali-country-focus-report-country-origin-information-report-december-2026"
-    },
-    {
-      "id": "7cf5519e5b25700d",
-      "title": "Wall Street to launch all-night share trading",
-      "snippet": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T13:26:00Z",
-      "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o"
     },
     {
       "id": "1ffdd33b362713fc",
@@ -2742,6 +3098,18 @@
       "url": "https://msmagazine.com/2026/12/04/public-banking-money-creation-wealth-inequality-women-economy"
     },
     {
+      "id": "ab87a4c0ec1f921f",
+      "title": "‘We’re short of scale’: UN food agency seeks nearly $3 billion to help 80 million people produce their own food",
+      "snippet": "Azimah Sadiq, a farmer and mother of five in Jabal Habashi, in Yemen’s Taiz, says the support her family has received means they now “produce more food, earn more and can plant again every season”.",
+      "source": "UN News - Humanitarian Aid",
+      "category": "Humanitarian, Famine & Health",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-04T12:00:00Z",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168936"
+    },
+    {
       "id": "35cb4c5723135ab6",
       "title": "Gaza: Suspected meningitis cases quadruple",
       "snippet": "More than 570 suspected cases of meningitis have been reported in war-torn Gaza since mid-October, the World Health Organization (WHO) said on Friday, highlighting a worsening humanitarian situation…",
@@ -2947,6 +3315,30 @@
       "url": "https://allafrica.com/stories/202612040270.html"
     },
     {
+      "id": "47c814b7c5adb200",
+      "title": "Nigeria: 2027 Election - APC Not Popular in Lagos, They've Been Rejected - Apm Guber Candidate Adeoye",
+      "snippet": "[Vanguard] Allied Peoples Movement (APM) governorship candidate Laja Adeoye has said the All Progressives Congress (APC) has lost public support in Lagos, arguing that his party is gaining acceptance…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-04T10:37:20Z",
+      "url": "https://allafrica.com/stories/202612040269.html"
+    },
+    {
+      "id": "1fdd193c9e76c732",
+      "title": "Nigeria: Obi Alleges Intimidation As Kebbi Cancels Town Hall Venue",
+      "snippet": "[Vanguard] Peter Obi, the presidential candidate of the National Democratic Congress (NDC), has accused political opponents of intimidating his party during a town hall meeting in Kebbi State.",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-04T10:37:01Z",
+      "url": "https://allafrica.com/stories/202612040268.html"
+    },
+    {
       "id": "f0addd07b3c52102",
       "title": "New cultural row between Morocco and Algeria over UNESCO ceramic art listing",
       "snippet": "UNESCO on Thursday added Algeria's zellige mosaic art to its intangible heritage list, an artform Morocco claims as its cultural heritage.",
@@ -2984,30 +3376,6 @@
       "url": "https://www.hrw.org/news/2026/12/04/georgia-financial-measures-misused-to-silence-civil-society"
     },
     {
-      "id": "6efeec665f9a7db7",
-      "title": "Nigeria: B/Haram Kills 11, Burns Houses As Troops Neutralise 22 Terrorists in Borno",
-      "snippet": "[Daily Trust] Boko Haram terrorists have killed 11 people, burnt about 40 houses and destroyed food stores in fresh attacks on communities in Borno State.",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-04T10:25:19Z",
-      "url": "https://allafrica.com/stories/202612040252.html"
-    },
-    {
-      "id": "cf3cff77f0523158",
-      "title": "Malawi: 'We Have to Adapt' - Malawi Reviews Foreign Policy",
-      "snippet": "[Nyasa Times] Malawi's foreign policy is getting a rethink. The Ministry of Foreign Affairs and International Cooperation has started a review of the country's foreign policy and its implementation…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-04T10:24:40Z",
-      "url": "https://allafrica.com/stories/202612040251.html"
-    },
-    {
       "id": "b6968a94718397d6",
       "title": "Harry Potter director Chris Columbus says JK Rowling’s trans views have ‘tainted’ films",
       "snippet": "Director Chris Columbus said that while he’s “so proud” of his work on Harry Potter, JK Rowling’s impact on the franchise legacy “breaks [his] heart”. Ahead of his Hollywood Walk of Fame honouring…",
@@ -3018,18 +3386,6 @@
       ],
       "published_at": "2026-12-04T10:22:45Z",
       "url": "https://www.thepinknews.com/2026/12/04/harry-potter-director-chris-columbus-jk-rowling-trans"
-    },
-    {
-      "id": "2232adaa3895d7a6",
-      "title": "Mozambique: Almost 6,000 Displaced As Result of Terrorists' Attacks On 26 and 28 November",
-      "snippet": "[AIM] Maputo -- The UN International Organization for Migration (IOM) has announced that about 5,680 were people forced flee their homes to seek refuge in the regions of Montepuez and Namuno, in the…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-04T10:20:53Z",
-      "url": "https://allafrica.com/stories/202612040243.html"
     },
     {
       "id": "19bf505e7642b56b",
@@ -3242,32 +3598,6 @@
       "url": "https://www.dw.com/en/will-uae-diplomat-accused-of-denying-war-crimes-be-un-s-next-boss/a-80133156?maca=en-rss-en-world-4025-rdf"
     },
     {
-      "id": "950b7d8806294fee",
-      "title": "Argentina: Massive fire and explosions devastate chemical plant in Patagonia",
-      "snippet": "A massive blaze accompanied by explosions has torn through a chemical plant in Comodoro Rivadavia, in southern Argentina's Chubut province. Around 70 firefighters battled the blaze, which destroyed…",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2026-12-04T07:38:45Z",
-      "url": "http://www.africanews.com/2026/12/04/argentina-massive-fire-and-explosions-devastate-chemical-plant-in-patagonia"
-    },
-    {
-      "id": "3a18a30a4ce531e7",
-      "title": "Salvadoran forces in Haiti secure critical infrastructure from gangs",
-      "snippet": "The joint operation targeted the densely populated Carrefour, a coastal suburb of the capital that has been under gang control for more than two years.",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2026-12-04T07:35:53Z",
-      "url": "http://www.africanews.com/2026/12/04/salvadoran-forces-in-haiti-secure-critical-infrastructure-from-gangs"
-    },
-    {
       "id": "62210359ba7885db",
       "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
       "snippet": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's most…",
@@ -3291,18 +3621,6 @@
       ],
       "published_at": "2026-12-04T06:41:46Z",
       "url": "https://news.mongabay.com/2026/12/amid-rapid-decline-west-africas-vultures-deserve-protection"
-    },
-    {
-      "id": "e1088c16fa601ea5",
-      "title": "Gambians vote on Saturday in polls dominated by jobs and migration",
-      "snippet": "Incumbent President Adama Barrow is widely predicted to win a third term in office despite frustration over rising living costs and stalled democratic reforms.",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-04T06:36:42Z",
-      "url": "http://www.africanews.com/2026/12/04/gambians-vote-on-saturday-in-polls-dominated-by-jobs-and-migration"
     },
     {
       "id": "a46ebe4b599e5df6",
@@ -3342,18 +3660,6 @@
       "url": "https://www.hrw.org/news/2026/12/04/lebanon-un-peacekeeper-withdrawal-endangers-civilians"
     },
     {
-      "id": "96c1bacc177f63e0",
-      "title": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-      "snippet": "Australia's supermarket duopoly have come under increasing scrutiny over alleged price gouging and anti-competitive practices.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-04T05:10:30Z",
-      "url": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo"
-    },
-    {
       "id": "391bd7b7decffa01",
       "title": "International Cheetah Day spotlights cheetahs’ fight for survival across Africa and Asia",
       "snippet": "December 4 is International Cheetah Day, which aims to raise awareness of Earth’s fastest land animal. Mongabay reported on the conservation challenges that cheetahs face across their remaining range…",
@@ -3378,30 +3684,6 @@
       "url": "https://www.hrw.org/news/2026/12/04/cuba-new-crackdown-on-journalists"
     },
     {
-      "id": "73c997b0a59775e6",
-      "title": "Ex-husband and in-laws of Hong Kong model found guilty of murder",
-      "snippet": "The ex-husband and two former in-laws of a Hong Kong model have been found guilty of her murder.",
-      "source": "Sky News World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-04T04:40:00Z",
-      "url": "https://news.sky.com/story/ex-husband-and-in-laws-of-hong-kong-model-abby-choi-found-guilty-of-murder-13619792"
-    },
-    {
-      "id": "bb4abc4706bf6b76",
-      "title": "Jensen Huang's Capitol Hill roasting",
-      "snippet": "👉 Follow Trump100 on your podcast app 👈",
-      "source": "Sky News World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T04:36:00Z",
-      "url": "https://news.sky.com/story/jensen-huangs-capitol-hill-roasting-13619791"
-    },
-    {
       "id": "ca999d1416cc7ed3",
       "title": "California skipped tribal consultation on a climate rule. Its fix leaves some out",
       "snippet": "State regulators ended a power-line subsidy without consulting tribal governments. A proposed fix would restore it for future projects but not for tribes whose projects were already completed. The…",
@@ -3412,18 +3694,6 @@
       ],
       "published_at": "2026-12-04T03:00:00Z",
       "url": "https://ictnews.org/news/california-skipped-tribal-consultation-on-a-climate-rule-its-fix-leaves-some-out"
-    },
-    {
-      "id": "c883f2e3cec5b9c8",
-      "title": "Number of billionaires reaches record high, report says",
-      "snippet": "The number of billionaires around the world has reached a record high, with their collective wealth reaching nearly $20trn (£15.4trn), according to a new report.",
-      "source": "Sky News World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-04T03:00:00Z",
-      "url": "https://news.sky.com/story/number-of-billionaires-hits-record-high-as-their-collective-wealth-nears-20trn-report-says-13619789"
     },
     {
       "id": "15d4c45fc1ef90d1",
@@ -3448,30 +3718,6 @@
       ],
       "published_at": "2026-12-04T02:01:22Z",
       "url": "https://www.disabilityscoop.com/2026/12/04/apples-being-heumann-is-authors-1st-screenplay-it-has-oscar-buzz/32292"
-    },
-    {
-      "id": "d9227fb9c2b84d54",
-      "title": "Number of billionaires hits record high, banking giant says",
-      "snippet": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-04T01:51:56Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o"
-    },
-    {
-      "id": "5387e49fe13e2406",
-      "title": "Carney abandons 2030 climate target as his major projects bill advances",
-      "snippet": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T01:41:18Z",
-      "url": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo"
     },
     {
       "id": "23373507eee73d59",
@@ -3524,18 +3770,6 @@
       "url": "https://www.advocate.com/politics/states/washington-trans-sports-ban-injunction"
     },
     {
-      "id": "2e8b0e16fa878cf4",
-      "title": "New York City to ban fast e-bikes after fatal crashes",
-      "snippet": "New York City voted to ban the use of the fastest e-bikes on the market, after 19 people have died in the city so far this year in accidents involving electric bicycles.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-04T00:19:25Z",
-      "url": "https://www.bbc.co.uk/news/articles/c3rrgnj48p05o"
-    },
-    {
       "id": "095837abc768eff2",
       "title": "Socialist Defeat in Spain, Colonial Legacy, and Israeli Relations with the Victorious Opposition",
       "snippet": "Socialist Defeat in Spain, Colonial Legacy, and Israeli Relations with the Victorious Opposition Authors Black Agenda Radio with Margaret Kimberley bareditors Fri, 12/04/2026 - 05:36 Abayomi Azikiwe…",
@@ -3564,7 +3798,7 @@
     {
       "id": "43acbcc367143a5c",
       "title": "US fighter jet goes down over Strait of Hormuz",
-      "snippet": "A US fighter jet has gone down over the Strait of Hormuz.",
+      "snippet": "A US fighter jet has gone down over the Strait of Hormuz during a routine patrol.",
       "source": "Sky News World",
       "category": "Conflict, Wars & Crises",
       "regions": [
@@ -3626,31 +3860,6 @@
       "url": "https://news.mongabay.com/short-article/2026/12/trump-signs-controversial-baaja-legislation-to-speed-up-energy-permitting"
     },
     {
-      "id": "31140e4b8f3ee504",
-      "title": "Gaza: Thousands of families battle floodwaters as humanitarian crisis deepens",
-      "snippet": "Heavy rain, strong winds and flooding and flooding have damaged or inundated more than 2,800 shelters in Gaza. The United Nations is urging Israel to allow the immediate entry of emergency supplies…",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Africa"
-      ],
-      "published_at": "2026-12-03T23:14:05Z",
-      "url": "http://www.africanews.com/2026/12/04/gaza-thousands-of-families-battle-floodwaters-as-humanitarian-crisis-deepens"
-    },
-    {
-      "id": "a141a5538460d91f",
-      "title": "The Taliban didn't ban the use of women's names - but it's complicated",
-      "snippet": "A claim that women's names had been banned in hospitals in a northern province recently went viral.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-03T22:59:13Z",
-      "url": "https://www.bbc.co.uk/news/articles/ckdd1g9135d3o"
-    },
-    {
       "id": "bd4b7606e9169901",
       "title": "Carney concedes Canada will miss climate targets, shifts to investment-led plan",
       "snippet": "TORONTO (AP) — Canadian Prime Minister Mark Carney says that Canada will miss the climate targets set by his predecessor, Justin Trudeau, as he outlined a strategy favoring investments over bans and…",
@@ -3661,18 +3870,6 @@
       ],
       "published_at": "2026-12-03T22:58:33Z",
       "url": "https://news.mongabay.com/short-article/2026/12/carney-concedes-canada-will-miss-climate-targets-shifts-to-investment-led-plan"
-    },
-    {
-      "id": "a9cc76620ffdc5d6",
-      "title": "What we learned from Jensen Huang's tense Senate hearing",
-      "snippet": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-03T22:57:43Z",
-      "url": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o"
     },
     {
       "id": "456c6cf870257d1e",
@@ -4155,18 +4352,6 @@
       "published_at": "2026-12-03T18:54:19Z",
       "url": "https://truthout.org/articles/on-the-first-anniversary-of-operation-metro-surge-we-must-make-space-for-grief",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "f8eb2b55ebd4bfdb",
-      "title": "China seeks to regulate relationships between humans and robots",
-      "snippet": "The proposed rules aim to stop people falling in love with robots and curb \"excessive emotional companionship\".",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-03T18:53:03Z",
-      "url": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o"
     },
     {
       "id": "a8c7be57dd13755e",
@@ -4705,18 +4890,6 @@
       "url": "https://www.thepinknews.com/2026/12/03/harry-potter-trans-flag-jk-rowling"
     },
     {
-      "id": "9ccd2febe3ad2c22",
-      "title": "Nvidia's Jensen Huang tells Senate of 'leakages' in chip supply chain",
-      "snippet": "In his first public testimony about his affair with a suspected Chinese intelligence asset, Jensen Huang said that he did believe some restricted Nvidia chips reached China via supply chain…",
-      "source": "DW World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-03T14:57:00Z",
-      "url": "https://www.dw.com/en/nvidia-s-jensen-huang-tells-senate-of-leakages-in-chip-supply-chain/a-80131631?maca=en-rss-en-world-4025-rdf"
-    },
-    {
       "id": "f15a52e3825b10b9",
       "title": "Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding",
       "snippet": "The boy's family say he drowned in an agricultural pond, as heavy rains and strong winds lash Gaza for the second time in a month.",
@@ -4741,19 +4914,6 @@
       "url": "https://www.them.us/news/gingers-brooklyn-lesbian-bar-purchase"
     },
     {
-      "id": "2f6a9bd5298df32a",
-      "title": "What did North Korea's Kim get out of China state visit with Xi?",
-      "snippet": "A rare state-level visit for a North Korean leader to Beijing this week came as Pyongyang is balancing its ties between China and Russia, while building up valuable diplomatic capital.",
-      "source": "DW World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-03T14:39:00Z",
-      "url": "https://www.dw.com/en/what-did-north-korea-s-kim-get-out-of-china-state-visit-with-xi/a-80129915?maca=en-rss-en-world-4025-rdf"
-    },
-    {
       "id": "9a477b28c644a7a1",
       "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
       "snippet": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government assurances of…",
@@ -4764,165 +4924,6 @@
       ],
       "published_at": "2026-12-03T14:26:00Z",
       "url": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains"
-    },
-    {
-      "id": "9ef9cd0d8b0998ef",
-      "title": "Nigerian lawmakers seek audit of Chinese businesses over threat to local jobs",
-      "snippet": "Parliament also raised concern about the risk of counterfeit and substandard goods.",
-      "source": "BBC Africa",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-03T14:20:47Z",
-      "url": "https://www.bbc.co.uk/news/articles/c67021z2ndrjo"
-    },
-    {
-      "id": "cb886f1727b3076b",
-      "title": "Giraffe skulls reveal a surprising number of clues about their health and social life",
-      "snippet": "The health problems of giraffes are more varied and more common than previously documented.",
-      "source": "The Conversation Global",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-03T14:02:55Z",
-      "url": "https://theconversation.com/giraffe-skulls-reveal-a-surprising-number-of-clues-about-their-health-and-social-life-292719"
-    },
-    {
-      "id": "85aefbea59e084ac",
-      "title": "Ritchie Torres to lead Equality Caucus as record 19 LGBTQ+ lawmakers head to Congress",
-      "snippet": "New York Congressman Ritchie Torres will become the first Afro-Latino chair of the Congressional Equality Caucus in January, when Democrats take control of the House and a record 19 out LGBTQ +…",
-      "source": "Advocate",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-03T14:00:02Z",
-      "url": "https://www.advocate.com/politics/national/ritchie-torres-equality-caucus-chair"
-    },
-    {
-      "id": "6d34bbc87408f10e",
-      "title": "EU: Double Standard on Hazardous Pesticides",
-      "snippet": "Click to expand Image Farmers in Campo Mourao, Brazil, in the Central-West Region of Parana, applying herbicides and insecticides on corn plantations, April 6, 2022. © 2022 Sipa via AP Images (New…",
-      "source": "Human Rights Watch",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Europe",
-        "Americas"
-      ],
-      "published_at": "2026-12-03T14:00:00Z",
-      "url": "https://www.hrw.org/news/2026/12/03/eu-double-standard-on-hazardous-pesticides"
-    },
-    {
-      "id": "574471ebdc9f3f1f",
-      "title": "Could Hot Bricks Make Data Centers Cleaner?",
-      "snippet": "Data centers’ ravenous appetite for electricity could create an opportunity to showcase a new kind of battery that stores energy as heat rather than electricity, according to recent research. The…",
-      "source": "Inside Climate News",
-      "category": "Migration, Climate Justice & Global Economy",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-03T14:00:00Z",
-      "url": "https://insideclimatenews.org/news/03122026/inside-clean-energy-thermal-batteries-data-centers"
-    },
-    {
-      "id": "51103c8afe75a88d",
-      "title": "2027 Fetish of the Year revealed – and it’s not what you’d expect",
-      "snippet": "Can you smell that? “Farting” has been named 2027 Fetish of the Year after becoming the most searched for fetish globally. Whether it’s the sensation of it, the scent, shame or intimacy associated…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-03T14:00:00Z",
-      "url": "https://www.thepinknews.com/2026/12/03/2027-fetish-of-the-year-farting"
-    },
-    {
-      "id": "23d55e53c9d2081e",
-      "title": "Jeopardy! contestant uses Final Jeopardy message to protest Kansas bathroom law",
-      "snippet": "Abigail Swanson said she wanted Siobhán Kirchstein’s name to “stay in the news” after the KU custodian was warned over using the women’s toilet. The post Jeopardy! contestant uses Final Jeopardy…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-03T13:59:11Z",
-      "url": "https://www.thepinknews.com/2026/12/03/jeopardy-kansas-bathroom-law"
-    },
-    {
-      "id": "89925426db8e9dd7",
-      "title": "Botswana investigates deaths of over 40 elephants after water pump failure",
-      "snippet": "Botswana is home to the world's largest elephant population, with more than 130,000 animals.",
-      "source": "BBC Africa",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-03T13:56:25Z",
-      "url": "https://www.bbc.co.uk/news/articles/cmx2905gy18qo"
-    },
-    {
-      "id": "29c6d0ea6010d7c7",
-      "title": "Race to form new Israeli governing coalition hit by ultimatum",
-      "snippet": "Naftali Bennett says he will not join a government that relies on an Arab party's support and set tough conditions for ultra-Orthodox Jewish parties to join.",
-      "source": "BBC Middle East",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-03T13:51:18Z",
-      "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro"
-    },
-    {
-      "id": "cd09346a9df72780",
-      "title": "Yemen Is on \"Countdown to Horrific Catastrophe\" Amid Intensifying War, Hunger & Displacement",
-      "snippet": "Yemen’s humanitarian crisis is intensifying amid a surge in hostilities between Saudi-backed forces based in the southern part of the country and Ansar Allah, also known as the Houthis, who control…",
-      "source": "Democracy Now",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-03T13:48:54Z",
-      "url": "http://www.democracynow.org/2026/12/3/yemen_jan_egeland_humanitarian_crisis",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "0c70bd5b65931bfd",
-      "title": "Iraqi Kurdish security forces abduct, torture journalist in Erbil",
-      "snippet": "Sulaymaniyah, Iraq, December 3, 2026—The Committee to Protect Journalists condemns the abduction and reported torture of Iraqi Kurdish journalist Masoud Abdulkhaliq by Kurdish security forces in…",
-      "source": "Committee to Protect Journalists",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-03T13:46:59Z",
-      "url": "https://cpj.org/2026/12/iraqi-kurdish-security-forces-abduct-torture-journalist-in-erbil"
-    },
-    {
-      "id": "b4165484783b9e86",
-      "title": "America voting against Trump is not a move ‘to the left’",
-      "snippet": "Claiming the midterm election’s Democratic victories were a move ‘to the left’ implies that the two political parties’ positions are ideologically coherent and historically consistent. They’re not.",
-      "source": "The Conversation Global",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-03T13:39:25Z",
-      "url": "https://theconversation.com/america-voting-against-trump-is-not-a-move-to-the-left-297473"
-    },
-    {
-      "id": "ef45432abdfd4456",
-      "title": "A guide to Israel’s complex and often messy electoral system",
-      "snippet": "Will we see a return to the political turmoil of 2019 to 2022 when there were five elections in three years?",
-      "source": "The Conversation Global",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-03T13:22:57Z",
-      "url": "https://theconversation.com/a-guide-to-israels-complex-and-often-messy-electoral-system-298064"
     }
   ]
 }
