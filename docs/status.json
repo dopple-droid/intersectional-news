@@ -1,9 +1,24 @@
 {
-  "generated_at": "2026-12-06T17:38:27Z",
+  "generated_at": "2026-12-06T23:53:43Z",
   "feeds_total": 67,
-  "feeds_succeeded": 65,
-  "feeds_failed": 2,
+  "feeds_succeeded": 62,
+  "feeds_failed": 5,
   "failed_feeds": [
+    {
+      "name": "Big Brother Watch",
+      "url": "https://bigbrotherwatch.org.uk/feed/",
+      "error": "ParseError: mismatched tag: line 93, column 2"
+    },
+    {
+      "name": "ILGA-Europe",
+      "url": "https://www.ilga-europe.org/feed/",
+      "error": "ParseError: mismatched tag: line 93, column 2"
+    },
+    {
+      "name": "Statewatch",
+      "url": "https://www.statewatch.org/rss/",
+      "error": "ParseError: mismatched tag: line 93, column 2"
+    },
     {
       "name": "Times of Israel",
       "url": "https://www.timesofisrael.com/feed/",
@@ -15,31 +30,31 @@
       "error": "HTTP 403 Forbidden"
     }
   ],
-  "items_raw": 1521,
+  "items_raw": 1442,
   "items_dropped_duplicate_url": 81,
-  "items_dropped_duplicate_headline": 18,
-  "items_after_dedupe": 1422,
-  "items_dropped_source_cap": 326,
-  "items_after_source_cap": 1096,
-  "items_truncated_to_limit": 696,
+  "items_dropped_duplicate_headline": 21,
+  "items_after_dedupe": 1340,
+  "items_dropped_source_cap": 293,
+  "items_after_source_cap": 1047,
+  "items_truncated_to_limit": 647,
   "items_final": 400,
   "max_items": 400,
   "max_per_source": 25,
   "category_counts": {
-    "Conflict, Wars & Crises": 242,
-    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 69,
-    "Human Rights, Protests & Civil Liberties": 47,
+    "Conflict, Wars & Crises": 241,
+    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 68,
+    "Human Rights, Protests & Civil Liberties": 48,
     "Migration, Climate Justice & Global Economy": 35,
-    "Humanitarian, Famine & Health": 7
+    "Humanitarian, Famine & Health": 8
   },
   "region_counts": {
-    "Americas": 92,
-    "Africa": 85,
-    "Global": 84,
-    "Middle East": 74,
-    "Europe": 51,
-    "Asia-Pacific": 45,
-    "UK": 31
+    "Americas": 94,
+    "Global": 85,
+    "Africa": 84,
+    "Middle East": 77,
+    "Europe": 47,
+    "Asia-Pacific": 43,
+    "UK": 28
   },
   "source_counts": {
     "Africanews": 25,
@@ -47,10 +62,10 @@
     "BBC World": 25,
     "Truthout": 25,
     "allAfrica": 25,
-    "France24 World": 24,
+    "France24 World": 23,
     "ReliefWeb Updates": 20,
-    "Middle East Eye": 18,
     "Mongabay": 18,
+    "Middle East Eye": 16,
     "Advocate": 15,
     "PinkNews": 14,
     "DW World": 13,
@@ -62,19 +77,19 @@
     "Them": 8,
     "BBC Europe": 7,
     "Disability News Service": 7,
-    "Ms. Magazine": 7,
+    "Global Voices": 7,
+    "The Conversation Global": 7,
     "BBC Africa": 6,
-    "Global Voices": 6,
     "Human Rights Watch": 6,
-    "The Conversation Global": 6,
+    "Ms. Magazine": 6,
+    "Amnesty International": 5,
     "EFF Deeplinks": 5,
     "openDemocracy": 5,
-    "Amnesty International": 4,
+    "UN News - Health": 4,
     "Black Agenda Report": 3,
     "Democracy Now": 3,
     "Grist": 3,
     "ICRC News": 3,
-    "UN News - Health": 3,
     "BBC Middle East": 2,
     "Climate Home News": 2,
     "Disability Rights UK": 2,
@@ -92,5 +107,5 @@
     "UN News - Migrants & Refugees": 1,
     "Yale E360": 1
   },
-  "duration_seconds": 4.38
+  "duration_seconds": 3.57
 }
