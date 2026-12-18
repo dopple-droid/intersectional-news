@@ -1,7 +1,329 @@
 {
-  "generated_at": "2026-12-17T22:39:24Z",
+  "generated_at": "2026-12-18T01:55:39Z",
   "item_count": 400,
   "items": [
+    {
+      "id": "18a695fb61bdd471",
+      "title": "Canada suggests Iran link to Toronto shootings, offers few details",
+      "snippet": "Spy chief says attacks bear ‘hallmarks of Iranian tradecraft’ but stops short of directly blaming Tehran.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-18T01:28:51Z",
+      "url": "https://www.aljazeera.com/news/2026/12/18/canada-suggests-iran-link-to-toronto-shootings-offers-few-details?traffic_source=rss"
+    },
+    {
+      "id": "efef23f7a2940777",
+      "title": "Venezuela’s Maduro seeks dismissal of US charges, citing sovereign immunity",
+      "snippet": "The judge has yet to rule on immunity claims by Maduro and his wife, who face drug trafficking and torture charges.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-18T01:20:38Z",
+      "url": "https://www.aljazeera.com/news/2026/12/18/venezuelas-maduro-seeks-dismissal-of-us-charges-citing-sovereign-immunity?traffic_source=rss"
+    },
+    {
+      "id": "6b132e68ad697cdc",
+      "title": "Zelensky accuses Trump of 'taking Russia's side' after meeting EU chiefs",
+      "snippet": "Ukrainian President Volodymyr Zelensky said Thursday he hoped to end Russia's war next year, as European leaders rallied behind Kyiv following a public clash with Donald Trump. The US president…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Americas"
+      ],
+      "published_at": "2026-12-18T01:12:50Z",
+      "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs"
+    },
+    {
+      "id": "e8f8f9c80e5d030f",
+      "title": "Ecuador: Women searchers of missing persons face state abandonment",
+      "snippet": "Women leading the search for more than 50 people allegedly disappeared by the military under President Daniel Noboa’s administration in Ecuador face alarming abandonment by the authorities and…",
+      "source": "Amnesty International",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-18T01:11:00Z",
+      "url": "https://www.amnesty.org/en/latest/news/2026/12/ecuador-mujeres-buscadoras-de-personas-desaparecidas-se-enfrentan-a-abandono-estatal"
+    },
+    {
+      "id": "32ba06920a51fb6a",
+      "title": "Republicans defy Trump and override veto to release Epstein files",
+      "snippet": "Republican lawmakers have joined Democrats to override Trump's veto of a law forcing the release of more Epstein files.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-18T01:01:40Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss"
+    },
+    {
+      "id": "ac493f681ee84eaf",
+      "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
+      "snippet": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony…",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-18T00:42:48Z",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o"
+    },
+    {
+      "id": "93c423a4cd2c8d5f",
+      "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
+      "snippet": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-18T00:34:48Z",
+      "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o"
+    },
+    {
+      "id": "c913e4bdc46644b2",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "snippet": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-18T00:32:48Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o"
+    },
+    {
+      "id": "8f53b3ec6aa2623f",
+      "title": "Panel refers Andy Ogles to US Justice Department over ‘inflated’ funds",
+      "snippet": "The US House Ethics Committee has accused the outgoing Republican lawmaker of violating campaign finance law.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-18T00:21:30Z",
+      "url": "https://www.aljazeera.com/news/2026/12/18/panel-refers-andy-ogles-to-us-justice-department-over-inflated-funds?traffic_source=rss"
+    },
+    {
+      "id": "27229284e6774406",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "snippet": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "source": "BBC Africa",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T00:17:57Z",
+      "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo"
+    },
+    {
+      "id": "2766e05234a5056c",
+      "title": "Egypt signs agreement with Board of Peace, Gaza body for police training",
+      "snippet": "Nearly 400 Palestinians are expected to participate in a training programme in Egypt, The New York Times reports.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2026-12-18T00:07:56Z",
+      "url": "https://www.aljazeera.com/news/2026/12/18/egypt-signs-agreement-with-board-of-peace-gaza-body-for-police-training?traffic_source=rss"
+    },
+    {
+      "id": "52b21c7294e5f24e",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "snippet": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-18T00:02:50Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
+    },
+    {
+      "id": "3b7adc77c943949f",
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "snippet": "Iran strikes at least eight oil tankers in 24 hours, marking a record daily tally since the US-Israel war began.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-18T00:00:00Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss"
+    },
+    {
+      "id": "dfac54dfc10a0734",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "snippet": "Funds for Armenia, Somalia, Jamaica, Ivory Coast and Vanuatu meet less than 3 percent of demand, campaigners say.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2026-12-17T23:59:52Z",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+    },
+    {
+      "id": "dc30265060b8295b",
+      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+      "snippet": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T23:57:19Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
+    },
+    {
+      "id": "1200e2ebd5f4f70a",
+      "title": "Georgia Regulators Are Beginning to Push Back on Data Center Boom",
+      "snippet": "Georgia has become one of the country’s leading markets for data center development, and the industry’s growth shows little sign of slowing. But growing concerns over electricity costs and the…",
+      "source": "Inside Climate News",
+      "category": "Migration, Climate Justice & Global Economy",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-17T23:36:04Z",
+      "url": "https://insideclimatenews.org/news/17122026/georgia-regulators-consider-data-center-moratorium"
+    },
+    {
+      "id": "9adb88cae3d92801",
+      "title": "Pat Vegas of Redbone dies at 85",
+      "snippet": "The pioneering rock band member brought Indigenous music, style and dance to the mainstream The post Pat Vegas of Redbone dies at 85 appeared first on ICT .",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T23:35:51Z",
+      "url": "https://ictnews.org/obituaries/pat-vegas-of-redbone-dies-at-85"
+    },
+    {
+      "id": "2ff195514452ab10",
+      "title": "Canada’s Prime Minister Mark Carney urges preparedness for AI cyberattacks",
+      "snippet": "In an onstage interview, the Canadian leader warned it was possible to see 'urban centres and others being shut off'.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T23:28:08Z",
+      "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks?traffic_source=rss"
+    },
+    {
+      "id": "e223a2c59c34ad6a",
+      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+      "snippet": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas",
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-17T23:22:33Z",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
+    },
+    {
+      "id": "2b3a155a95ff7be0",
+      "title": "Building Canada Strong Act will become law",
+      "snippet": "Carney’s bill passes despite opposition for Indigenous, environmental groups and labor unions. The post Building Canada Strong Act will become law appeared first on ICT .",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T23:21:40Z",
+      "url": "https://ictnews.org/news/canada/building-canada-strong-act-will-become-law"
+    },
+    {
+      "id": "da699e232bd3a255",
+      "title": "Yemeni government forces attack Houthis west of Taiz",
+      "snippet": "Yemeni government forces attack Houthis west of Taiz Yemeni government forces' warplanes targeted Houthi sites in Sailat al-Kassara and around al-Midan Hill, areas west of Taiz, according to the Taiz…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-17T23:19:30Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-attack-houthis-west-taiz",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "86ffb81c63efa343",
+      "title": "UN vote on Lebanon peacekeeper proposal expected Friday, report says",
+      "snippet": "UN vote on Lebanon peacekeeper proposal expected Friday, report says The United Nations Security Council is expected to vote on Friday on a French-drafted proposal on the final withdrawal and…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Middle East"
+      ],
+      "published_at": "2026-12-17T23:07:05Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-vote-lebanon-peacekeeper-proposal-expected-friday-report-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "cfa35010f35583e1",
+      "title": "Nevada casinos, regulators bet on SCOTUS in Kalshi, Crypto.com case",
+      "snippet": "Federal appeals courts have weighed in, with the Sixth and Fourth Circuits joining the Ninth in ruling in favor of letting states and tribes enforce their gaming laws The post Nevada casinos…",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T23:00:00Z",
+      "url": "https://ictnews.org/news/nevada-casinos-regulators-bet-on-scotus-in-kalshi-crypto-com-case"
+    },
+    {
+      "id": "75eef53bd9edfaf6",
+      "title": "Members of Cuba’s government seek US help to leave country, official says",
+      "snippet": "Members of Cuba's government have approached Washington for help securing safe passage out of the country, a US official said Thursday, as President Donald Trump's administration reportedly weighs…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T22:46:56Z",
+      "url": "https://www.france24.com/en/americas/20261217-members-of-cuba-government-seek-us-help-to-leave-country-official-says"
+    },
+    {
+      "id": "3450f251c5c9522b",
+      "title": "Advocate NL 12/17/26",
+      "snippet": "Hello and Happy Thursday, folks!",
+      "source": "Advocate",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-17T22:46:21Z",
+      "url": "https://www.advocate.com/newsletter/advocate-nl-12-17-26"
+    },
+    {
+      "id": "4e1e4b04a5ec13d0",
+      "title": "Tunisians march against Saied on Arab Spring’s 16th anniversary",
+      "snippet": "Protests erupted in central Tunis over worsening living conditions and curbed freedoms under President Kais Saied.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-17T22:40:03Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_tunisians-march-against-saied-on-arab-spring-anni-171226?traffic_source=rss"
+    },
     {
       "id": "77d1b3da53c3f98b",
       "title": "China sought safe transit from Houthis for Red Sea oil shipments: Report",
@@ -29,6 +351,18 @@
       "url": "https://www.france24.com/en/americas/20261217-trump-backs-hypothetical-vance-rubio-joint-ticket-for-2028-presidential-election"
     },
     {
+      "id": "f4261a80829141c5",
+      "title": "Al Jazeera film on Hind Rajab’s killing makes Oscars shortlist",
+      "snippet": "A short film about Hind Rajab, a five-year-old girl Palestinian girl killed by Israeli forces in 2024.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-17T22:31:11Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/al-jazeera-film-on-hind-rajabs-killing-makes-oscars-shortlist?traffic_source=rss"
+    },
+    {
       "id": "d68f0b0f0aa358f4",
       "title": "Brazilian authorities arrest German citizen with more than 900 live ants at airport",
       "snippet": "On Dec. 15, 2026, Brazil’s Federal Police announced they arrested a German citizen attempting to board a flight from Brazil to Germany with 949 ant nests with queens of native species. The ant nests…",
@@ -52,18 +386,6 @@
       ],
       "published_at": "2026-12-17T22:24:15Z",
       "url": "https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation"
-    },
-    {
-      "id": "dc30265060b8295b",
-      "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
-      "snippet": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T22:21:37Z",
-      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo"
     },
     {
       "id": "c4e9e528913ee201",
@@ -166,6 +488,30 @@
       "editorial_label": "Editorial perspective"
     },
     {
+      "id": "64de9ddf26c998e3",
+      "title": "Honduras: Latin America and the Caribbean: El Niño - Southern Oscillation (ENSO) Regional Analysis - As of November 2026",
+      "snippet": "Countries: Honduras, Antigua and Barbuda, Barbados, Bolivia (Plurinational State of), Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Jamaica…",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T21:56:22Z",
+      "url": "https://reliefweb.int/report/honduras/latin-america-and-caribbean-el-nino-southern-oscillation-enso-regional-analysis-november-2026"
+    },
+    {
+      "id": "5b605687a4e6290e",
+      "title": "Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.",
+      "snippet": "Google announced that as part of an FTC settlement , it will let schools choose a version of its search tools without AI features. This is a big win for the growing movement of parents and educators…",
+      "source": "EFF Deeplinks",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-17T21:52:28Z",
+      "url": "https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search"
+    },
+    {
       "id": "e9f54a5dd115d7d6",
       "title": "Newsweek sues OpenAI, alleging copyright violations in training its models",
       "snippet": "OpenAI faces escalating legal challenges as Newsweek joins a wave of publishers filing copyright lawsuits.",
@@ -240,6 +586,18 @@
       "editorial_label": "Editorial perspective"
     },
     {
+      "id": "81e6d050ae7074bf",
+      "title": "Bangladesh: Epidemiological Highlights - Epi Week 45; 8-14 Nov 2026",
+      "snippet": "Countries: Bangladesh, Myanmar Source: World Health Organization Please refer to the attached file.",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-17T21:33:05Z",
+      "url": "https://reliefweb.int/report/bangladesh/bangladesh-epidemiological-highlights-epi-week-45-8-14-nov-2026"
+    },
+    {
       "id": "646e5d0ad67c32d6",
       "title": "A Black District Attorney and Asian Community Protest Denied Justice for Akai Gurley in NYPD Killing",
       "snippet": "A Black District Attorney and Asian Community Protest Denied Justice for Akai Gurley in NYPD Killing Authors Black Agenda Radio with Margaret Kimberley bareditors Fri, 12/18/2026 - 03:00 Despite…",
@@ -291,21 +649,8 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "e223a2c59c34ad6a",
-      "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
-      "snippet": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T21:20:29Z",
-      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o"
-    },
-    {
       "id": "8dbc3f669ebab5c7",
-      "title": "Israel approves new settler plans - but also orders illegal homes evacuation",
+      "title": "Israel approves new West Bank settler plans - but orders illegal homes evacuation",
       "snippet": "Israel has approved plans for thousands of settler homes in the occupied West Bank while also ordering the evacuation of illegal outposts in parts of the occupied territory.",
       "source": "Sky News World",
       "category": "Conflict, Wars & Crises",
@@ -517,6 +862,18 @@
       "url": "https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss"
     },
     {
+      "id": "329db64e1fedcc06",
+      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
+      "snippet": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T20:26:51Z",
+      "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss"
+    },
+    {
       "id": "3b187a91a622e6cd",
       "title": "India and the EU sign landmark free trade agreement",
       "snippet": "Deal will eventually affect billions of dollars in goods.",
@@ -528,18 +885,6 @@
       ],
       "published_at": "2026-12-17T20:26:51Z",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/17/india-and-the-eu-sign-landmark-free-trade-agreement?traffic_source=rss"
-    },
-    {
-      "id": "329db64e1fedcc06",
-      "title": "Congress overrides Trump’s Epstein files veto: What happens next?",
-      "snippet": "The US Senate and House have voted to override Trump's veto in a rare check on the White House's power.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T20:26:51Z",
-      "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss"
     },
     {
       "id": "308d45c6ef8d34cc",
@@ -839,19 +1184,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/17/israeli-settlers-attempt-to-burn-down-mosque-in-occupied-west-bank?traffic_source=rss"
     },
     {
-      "id": "f00687d0dd1e7973",
-      "title": "US House votes to approve Chinese car ban, sends to Trump",
-      "snippet": "The legislation allows the US to extend the ban on Chinese cars indefinitely on national security grounds.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T19:16:08Z",
-      "url": "https://www.aljazeera.com/economy/2026/12/17/us-house-votes-to-approve-chinese-car-ban-sends-to-trump?traffic_source=rss"
-    },
-    {
       "id": "b3c4ba2fed2bc8f5",
       "title": "Nearly half of the world’s critical minerals agreements are secret",
       "snippet": "Competition over critical minerals is becoming a “central feature of international relations” where many agreements between countries aren’t public, and lack concrete environmental safeguards, says a…",
@@ -988,30 +1320,6 @@
       "url": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk"
     },
     {
-      "id": "799db1da92491364",
-      "title": "‘We want life’: Tunisians rally against Saied on uprising anniversary",
-      "snippet": "Protesters denounce political repression, rising living costs and deteriorating public services.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T18:28:15Z",
-      "url": "https://www.aljazeera.com/news/2026/12/17/we-want-life-tunisians-rally-against-saied-on-uprising-anniversary?traffic_source=rss"
-    },
-    {
-      "id": "ac493f681ee84eaf",
-      "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
-      "snippet": "The president may want to be done with the Epstein files, but the Epstein files aren't done with him, writes the BBC's Anthony Zurcher.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T18:26:09Z",
-      "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o"
-    },
-    {
       "id": "650601843092e89b",
       "title": "Serbia | Explosion – Prva Iskra Explosives Factory, Baric - DG ECHO Daily Map | 17/12/2026",
       "snippet": "Country: Serbia Source: European Commission's Directorate-General for European Civil Protection and Humanitarian Aid Operations Please refer to the attached Map.",
@@ -1022,18 +1330,6 @@
       ],
       "published_at": "2026-12-17T18:17:24Z",
       "url": "https://reliefweb.int/map/serbia/serbia-explosion-prva-iskra-explosives-factory-baric-dg-echo-daily-map-17122026"
-    },
-    {
-      "id": "3f8ce03a83ae7694",
-      "title": "Qatar grant aims to ease Gaza’s fuel crisis",
-      "snippet": "Doha will fund 2.7 million litres of fuel for Gaza, which faces severe energy shortages impacting medical care.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T18:17:15Z",
-      "url": "https://www.aljazeera.com/news/2026/12/17/qatar-grant-aims-to-ease-gazas-fuel-crisis?traffic_source=rss"
     },
     {
       "id": "7b878f32b41c43e8",
@@ -1084,18 +1380,6 @@
       "url": "https://reliefweb.int/report/ethiopia/psea-reporting-flowchart-how-we-handle-your-concern-amharic"
     },
     {
-      "id": "68f145be4c337513",
-      "title": "Why did Donald Trump veto the Epstein files transparency bill?",
-      "snippet": "Donald Trump has vetoed a bill that would have forced his administration to release more Jeffrey Epstein files.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T18:09:44Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_why-did-donald-trump-veto-the-epstein-files-bill-171226?traffic_source=rss"
-    },
-    {
       "id": "7eedd9599c2b6f2b",
       "title": "Furious federal judge threatens contempt after Pentagon orders trans troops back to work in their ‘birth sex’",
       "snippet": "A federal judge on Thursday threatened the Trump administration with contempt of court if it forces transgender service members challenging the president’s military ban to return to duty as their sex…",
@@ -1106,18 +1390,6 @@
       ],
       "published_at": "2026-12-17T18:08:22Z",
       "url": "https://www.advocate.com/politics/national/talbott-emergency-hearing-ana-reyes"
-    },
-    {
-      "id": "c9bdc5eadc82da1b",
-      "title": "Dozens of Kataib Hezbollah fighters leave Iraq stronghold",
-      "snippet": "Iraq’s prime minister ordered disbandment of Iran-aligned brigades as government tries to centralise control.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T18:07:28Z",
-      "url": "https://www.aljazeera.com/news/2026/12/17/dozens-of-kataib-hezbollah-fighters-leave-iraq-stronghold?traffic_source=rss"
     },
     {
       "id": "217ba6958809853c",
@@ -1269,16 +1541,18 @@
       "url": "http://www.africanews.com/2026/12/17/gaza-displaced-families-struggle-to-keep-their-belongings-dry"
     },
     {
-      "id": "010770001882187b",
-      "title": "Strike on UN peacekeepers: Why are Israeli troops in Syria?",
-      "snippet": "An Israeli strike that killed four Nepalese UN peacekeepers in Syria is raising questions.",
-      "source": "Al Jazeera",
+      "id": "1a8383a06466dde8",
+      "title": "oPt: Remarks by the Assistant Secretary-General at the Security Council on the Middle East [as delivered] (17 December 2026)",
+      "snippet": "Country: occupied Palestinian territory Source: UN Department of Political and Peacebuilding Affairs New York, UN Khaled Khiari, Assistant Secretary-General for the Middle East, Europe, the Americas…",
+      "source": "ReliefWeb Updates",
       "category": "Conflict, Wars & Crises",
       "regions": [
-        "Middle East"
+        "Europe",
+        "Middle East",
+        "Americas"
       ],
-      "published_at": "2026-12-17T17:37:09Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/17-12-reported-hito-israel-kills-four-un-peacekeepers-in-syria?traffic_source=rss"
+      "published_at": "2026-12-17T17:33:07Z",
+      "url": "https://reliefweb.int/report/occupied-palestinian-territory/remarks-assistant-secretary-general-security-council-middle-east-delivered-17-december-2026"
     },
     {
       "id": "5521a4a892c3a9de",
@@ -1442,6 +1716,30 @@
       "url": "https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales"
     },
     {
+      "id": "3078cd9e29831980",
+      "title": "Colombia: Análisis de Protección | Norte de Santander (Diciembre de 2026)",
+      "snippet": "Country: Colombia Sources: Protection Cluster, UN High Commissioner for Refugees Please refer to the attached file. RESUMEN EJECUTIVO En 2026, Norte de Santander sigue enfrentando una crisis de…",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T17:03:09Z",
+      "url": "https://reliefweb.int/report/colombia/colombia-analisis-de-proteccion-norte-de-santander-diciembre-de-2026"
+    },
+    {
+      "id": "ac23c9ae3732ab6f",
+      "title": "World: Joint Statement by the Special Representative of the Secretary-General for Children and Armed Conflict and the Special Rapporteur on the rights of persons with disabilities (17 December 2026)",
+      "snippet": "Country: World Source: UN Office of the SRSG for Children and Armed Conflict Joint Statement by the Special Representative of the Secretary-General for Children and Armed Conflict and the Special…",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-17T17:03:06Z",
+      "url": "https://reliefweb.int/report/world/joint-statement-special-representative-secretary-general-children-and-armed-conflict-and-special-rapporteur-rights-persons-disabilities-17-december-2026"
+    },
+    {
       "id": "9247cc46a5f81e82",
       "title": "Mandela's warning and support from Keith Richards: UK files shed light on lead-up to Iraq war",
       "snippet": "Mandela's warning and support from Keith Richards: UK files shed light on lead-up to Iraq war Submitted by Daniel Tester on Thu, 12/17/2026 - 15:40 Newly declassified documents reveal that world…",
@@ -1493,30 +1791,6 @@
       "url": "https://www.them.us/entertainment/todrick-hall-midnight-criticism"
     },
     {
-      "id": "70d3da0da36ada4c",
-      "title": "ICC reveals arrest warrants for Venezuelan officials over alleged crimes",
-      "snippet": "Officials are accused of torture and sexual violence against former President Nicolas Maduro’s political opponents.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T16:51:48Z",
-      "url": "https://www.aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes?traffic_source=rss"
-    },
-    {
-      "id": "f4682d590ba58bcf",
-      "title": "Nigeria suffers nationwide blackout after grid collapses twice in 24 hours",
-      "snippet": "Ageing infrastructure and under investment are causing recurring blackouts in Nigeria's power grid, experts say.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-17T16:50:34Z",
-      "url": "https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss"
-    },
-    {
       "id": "fed2bf8f73c21a17",
       "title": "UK police accused of using Prevent to monitor mosques and charities",
       "snippet": "UK police accused of using Prevent to monitor mosques and charities A human rights organisation has launched a legal challenge against the UK government over claims that the police used the Prevent…",
@@ -1529,30 +1803,6 @@
       "published_at": "2026-12-17T16:48:29Z",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-police-accused-using-prevent-monitor-mosques-and-charities",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "caea8ba69d7c69f4",
-      "title": "Landslide in Peru’s Andean region kills at least 13",
-      "snippet": "Heavy rain linked to El Nino triggers deadly landslide in Peru, with four people missing and 194 displaced.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T16:43:08Z",
-      "url": "https://www.aljazeera.com/news/2026/12/17/landslide-in-perus-andean-region-kills-at-least-13?traffic_source=rss"
-    },
-    {
-      "id": "9299ace97d276a40",
-      "title": "Jerusalem Daily: Floodwaters reach Gaza field hospital",
-      "snippet": "Heavy rain floods a Gaza field hospital and submerges patients’ beds.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T16:42:17Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/jerusalem-daily-floodwaters-reach-gaza-field-hospital?traffic_source=rss"
     },
     {
       "id": "be369eb2d4e4a18c",
@@ -1591,6 +1841,30 @@
       ],
       "published_at": "2026-12-17T16:37:33Z",
       "url": "https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex"
+    },
+    {
+      "id": "aa33dcb7a5797d39",
+      "title": "Colombia Earthquake Response Situation Report #15 | 10 December 2026",
+      "snippet": "Country: Colombia Source: International Organization for Migration Please refer to the attached file. SITUATION OVERVIEW According to the consolidated information from the Single Registry of Disaster…",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T16:33:33Z",
+      "url": "https://reliefweb.int/report/colombia/colombia-earthquake-response-situation-report-15-10-december-2026"
+    },
+    {
+      "id": "db2fe42b57227977",
+      "title": "Respuesta al terremoto en Colombia Reporte de situación #15 | 10 de diciembre de 2026",
+      "snippet": "Country: Colombia Source: International Organization for Migration Please refer to the attached file. CONTEXTO GENERAL De acuerdo con la información consolidada del Registro Único de Damnificados –…",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T16:33:07Z",
+      "url": "https://reliefweb.int/report/colombia/respuesta-al-terremoto-en-colombia-reporte-de-situacion-15-10-de-diciembre-de-2026"
     },
     {
       "id": "20363e79af2529a8",
@@ -1704,6 +1978,58 @@
       ],
       "published_at": "2026-12-17T16:13:46Z",
       "url": "https://allafrica.com/stories/202612170568.html"
+    },
+    {
+      "id": "fbe33671488d2b8d",
+      "title": "ACNUR Uruguay: Hoja Informativa Estadística - Junio 2026",
+      "snippet": "Countries: Uruguay, World Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-17T16:04:07Z",
+      "url": "https://reliefweb.int/report/uruguay/acnur-uruguay-hoja-informativa-estadistica-junio-2026"
+    },
+    {
+      "id": "73286b02fae740cd",
+      "title": "ACNUR Paraguay: Hoja Informativa Estadística - Junio 2026",
+      "snippet": "Countries: Paraguay, Bolivia (Plurinational State of), Colombia, Cuba, Syrian Arab Republic, Venezuela (Bolivarian Republic of) Source: UN High Commissioner for Refugees Please refer to the attached…",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-17T16:03:44Z",
+      "url": "https://reliefweb.int/report/paraguay/acnur-paraguay-hoja-informativa-estadistica-junio-2026"
+    },
+    {
+      "id": "a9237090bfe1da50",
+      "title": "ACNUR Chile: Hoja Informativa Estadística Población Venezolana - Junio 2026",
+      "snippet": "Countries: Chile, Afghanistan, Colombia, Cuba, occupied Palestinian territory, Venezuela (Bolivarian Republic of) Source: UN High Commissioner for Refugees Please refer to the attached Infographic.",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas",
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-17T16:03:34Z",
+      "url": "https://reliefweb.int/report/chile/acnur-chile-hoja-informativa-estadistica-poblacion-venezolana-junio-2026"
+    },
+    {
+      "id": "8e4ecc67233aa416",
+      "title": "ACNUR Bolivia: Hoja Informativa Estadística - Junio 2026",
+      "snippet": "Countries: Bolivia (Plurinational State of), Colombia, Cuba, Peru, Syrian Arab Republic, Venezuela (Bolivarian Republic of) Source: UN High Commissioner for Refugees Please refer to the attached…",
+      "source": "ReliefWeb Updates",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-17T16:03:25Z",
+      "url": "https://reliefweb.int/report/bolivia-plurinational-state/acnur-bolivia-hoja-informativa-estadistica-junio-2026"
     },
     {
       "id": "1838746c29ce9299",
@@ -2021,18 +2347,6 @@
       "url": "https://www.thepinknews.com/2026/12/17/lacey-turner-strictly-exit-vito-coppola-2026"
     },
     {
-      "id": "96dce10274d66142",
-      "title": "Vincent Bolloré corruption trial: French billionaire's defence denies \"all allegations\"",
-      "snippet": "French billionaire Vincent Bolloré Thursday denied \"all the allegations\" against him in his first remarks on trial accused of bribing Togo's leader in exchange for port contracts. The 74-year-old…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-17T15:44:02Z",
-      "url": "https://www.france24.com/en/video/20261217-vincent-bollor%C3%A9-corruption-trial-french-billionaire-s-defence-denies-all-allegations"
-    },
-    {
       "id": "8f9cab76f97b5050",
       "title": "South Africa's Nortje derails England's solid start",
       "snippet": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first…",
@@ -2220,20 +2534,6 @@
       "url": "https://cpj.org/2026/12/sri-lanka-must-deliver-justice-for-lasantha-wickrematunge-as-murder-probe-reopens"
     },
     {
-      "id": "810e5093d364bdf7",
-      "title": "European Central Bank raises interest rates as Israeli-US war on Iran fuels inflation",
-      "snippet": "European Central Bank raises interest rates as Israeli-US war on Iran fuels inflation The European Central Bank (ECB) has raised interest rates as the economic fallout from the Israeli-US war on Iran…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-17T15:10:48Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/european-central-bank-raises-interest-rates-israeli-us-war-iran-fuels",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "3febc2b8da4847df",
       "title": "Walking Together: Indigenous Women Forging Paths Toward International Advocacy and Justice",
       "snippet": "Walking Together: Indigenous Women Forging Paths Toward International Advocacy and Justice tia.roberts Thu, 12/17/2026 - 10:10 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media…",
@@ -2321,19 +2621,6 @@
       "url": "https://www.thepinknews.com/2026/12/17/scotus-trans-pronouns-2026"
     },
     {
-      "id": "67295397f47c51d5",
-      "title": "Ukraine Cash Working Group, 2 December 2026 [Meeting Minutes] [EN/UK]",
-      "snippet": "Country: Ukraine Source: Ukraine Cash Working Group Please refer to the attached file.",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "published_at": "2026-12-17T14:49:21Z",
-      "url": "https://reliefweb.int/report/ukraine/ukraine-cash-working-group-2-december-2026-meeting-minutes-enuk"
-    },
-    {
       "id": "8a71c97a46fc617a",
       "title": "UCLA Students Defend Divestment Bylaws for $10 Million Student Council Budget",
       "snippet": "Administrators are attempting to remove bylaws related to divestment from companies with ties to the Israeli military.",
@@ -2382,19 +2669,6 @@
       ],
       "published_at": "2026-12-17T14:42:20Z",
       "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
-    },
-    {
-      "id": "9389de377b3db6ce",
-      "title": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law?",
-      "snippet": "Settlements and genocide: Will Eisenkot be any different from Netanyahu on international law? Submitted by Sondos Asem on Thu, 12/17/2026 - 10:15 New Israeli government inherits binding orders by the…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T14:39:46Z",
-      "url": "https://www.middleeasteye.net/news/settlements-occupation-genocide-eisenkot-different-netanyahu-international-law",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "3f192f045e87019e",
@@ -2458,66 +2732,6 @@
       "url": "http://www.africanews.com/2026/12/17/south-africas-ex-president-urges-black-majority-political-parties-to-unite"
     },
     {
-      "id": "c2d4a26490a6c174",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) (July–September 2026)",
-      "snippet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic.",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T14:13:50Z",
-      "url": "https://reliefweb.int/report/afghanistan/afghanistan-humanitarian-operational-presence-3w-july-september-2026"
-    },
-    {
-      "id": "e1d4984b89a110e2",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Eastern Region (July–September 2026)",
-      "snippet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T14:11:29Z",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-eastern-region-july-september-2026"
-    },
-    {
-      "id": "28dcfb36c2d5d6e6",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - North-eastern Region (July–September 2026)",
-      "snippet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T14:09:57Z",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-north-eastern-region-july-september-2026"
-    },
-    {
-      "id": "8c66aece05df2dc8",
-      "title": "WFP Kenya Country Brief, November 2026",
-      "snippet": "Country: Kenya Source: World Food Programme Please refer to the attached file. • Food concerns grew in November as persistently below average rainfall and rising living costs put more pressure on…",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-17T14:09:51Z",
-      "url": "https://reliefweb.int/report/kenya/wfp-kenya-country-brief-november-2026-0"
-    },
-    {
-      "id": "9cde6889b5b5b4d6",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Northern Region (July–September 2026)",
-      "snippet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T14:08:28Z",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-northern-region-july-september-2026"
-    },
-    {
       "id": "eb9b828e561b8c28",
       "title": "Changes to helpline services over the Christmas and New Year period",
       "snippet": "We would like to let you know about temporary changes to our helpline services over Christmas and New Year. Disabled Students Helpline: Closed from Monday 21 December 2026. Normal service resumes on…",
@@ -2528,30 +2742,6 @@
       ],
       "published_at": "2026-12-17T14:08:07Z",
       "url": "https://www.disabilityrightsuk.org/news/changes-helpline-services-over-christmas-and-new-year-period"
-    },
-    {
-      "id": "df2594543c451193",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Highlands (July–September 2026)",
-      "snippet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T14:07:09Z",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-highlands-july-september-2026"
-    },
-    {
-      "id": "ed562cb419f98491",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Central Region (July–September 2026)",
-      "snippet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T14:05:25Z",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-central-region-july-september-2026"
     },
     {
       "id": "2ee5b77e099423a3",
@@ -2566,30 +2756,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
     },
     {
-      "id": "ad9f13d2f551601b",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - South–eastern Region (July–September 2026)",
-      "snippet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T14:03:22Z",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-south-eastern-region-july-september-2026"
-    },
-    {
-      "id": "1c165042f96c7a7b",
-      "title": "oPt: Palestine, conflict - Global LTC - Telecoms Partners Teleconference #50 | Date: 10/12/2026 Time: 13:00 UTC [Meeting Minutes]",
-      "snippet": "Country: occupied Palestinian territory Sources: Emergency Telecommunications Cluster, International Organization for Migration, Logistics Cluster Please refer to the attached file. Situation update…",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T14:03:04Z",
-      "url": "https://reliefweb.int/report/occupied-palestinian-territory/palestine-conflict-global-ltc-telecoms-partners-teleconference-50-date-10122026-time-1300-utc-meeting-minutes"
-    },
-    {
       "id": "3f7beba4d7249a09",
       "title": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
       "snippet": "A recent paper published in Geoforum finds that the acceptance of oil extraction in Ecuador’s Yasuní National Park among some Indigenous communities is shaped by environmental pressures, unmet needs…",
@@ -2600,18 +2766,6 @@
       ],
       "published_at": "2026-12-17T14:02:28Z",
       "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni"
-    },
-    {
-      "id": "714649ba0b149600",
-      "title": "Afghanistan: Humanitarian Operational Presence (3W) - Southern Region (July–September 2026)",
-      "snippet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Map.",
-      "source": "ReliefWeb Updates",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T14:01:19Z",
-      "url": "https://reliefweb.int/map/afghanistan/afghanistan-humanitarian-operational-presence-3w-southern-region-july-september-2026"
     },
     {
       "id": "2e85a632de2c8e3e",
@@ -3494,8 +3648,8 @@
       "url": "https://www.npr.org/2026/12/17/nx-s1-6081325/four-states-ai-safety-lawsuit-new-mexico-attorney-general-raul-torrez"
     },
     {
-      "id": "39fc22df80017cb0",
-      "title": "Amid U.S. pressure, Cuba agrees to release over 700 prisoners",
+      "id": "8db76492da73858a",
+      "title": "Is Cuba next? Trump ramps up pressure on Havana",
       "snippet": "As U.S. pressure on Cuba intensifies and speculation grows about possible military action, Havana is making a diplomatic overture by agreeing to release more than 700 prisoners.",
       "source": "NPR World",
       "category": "Conflict, Wars & Crises",
@@ -3503,7 +3657,7 @@
         "Americas"
       ],
       "published_at": "2026-12-17T09:21:11Z",
-      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/amid-u-s-pressure-cuba-agrees-to-release-over-700-prisoners"
+      "url": "https://www.npr.org/2026/12/17/nx-s1-6081561/cuba-us-venezuela-castro-trump-rubio"
     },
     {
       "id": "fd8c3c1f64e0d794",
@@ -3945,18 +4099,6 @@
       "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no"
     },
     {
-      "id": "47e177e46a8dad5a",
-      "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
-      "snippet": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T01:42:43Z",
-      "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko"
-    },
-    {
       "id": "310c31f0a90e05da",
       "title": "Young Africans hired to play video games for Chinese players",
       "snippet": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
@@ -4065,6 +4207,18 @@
       ],
       "published_at": "2026-12-17T00:00:00Z",
       "url": "https://www.amnesty.org/en/documents/asa41/1762/2026/en"
+    },
+    {
+      "id": "3b74183ba20b54fc",
+      "title": "Cuba: End Reprisals Against Journalists",
+      "snippet": "Three CubaNet journalists face reprisals for their reporting. Vladimir Turró Páez says State Security officers pointed a gun at him and tried to force him to resign to his work as a journalist…",
+      "source": "Amnesty International",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-17T00:00:00Z",
+      "url": "https://www.amnesty.org/en/documents/amr25/1787/2026/en"
     },
     {
       "id": "c43977d068501b38",
@@ -4568,18 +4722,6 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "38364e3dc8007194",
-      "title": "Global: Growing number of UN States vote in favour of moratorium on the death penalty",
-      "snippet": "Following a landmark vote, 131 UN member states have voted in favour of a resolution calling for a moratorium on executions with a view to abolishing the death penalty. The vote took place at the…",
-      "source": "Amnesty International",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-16T18:38:05Z",
-      "url": "https://www.amnesty.org/en/latest/news/2026/12/global-growing-number-of-un-states-vote-in-favour-of-moratorium-on-the-death-penalty"
-    },
-    {
       "id": "74ab8160d254272f",
       "title": "$1.15 Trillion Pentagon Budget Without Restrictions on Iran War Fails in House",
       "snippet": "The Pentagon budget may not pass before year’s end, jeopardizing a 65-year streak for the typically bipartisan bill.",
@@ -4786,139 +4928,6 @@
       "published_at": "2026-12-16T16:23:13Z",
       "url": "https://truthout.org/articles/military-contractor-says-he-illegally-bankrolled-sen-brian-schatzs-campaign",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "7fbc337eefb0ea3c",
-      "title": "Germany: Immigration measures must not undermine press freedom",
-      "snippet": "ARTICLE 19 is deeply concerned about the prospect of Mexican journalist Ignacio Rosaslanda being denied a renewal of his residence permit in Germany and facing an entry ban to Germany and the…",
-      "source": "Article 19",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Europe",
-        "Americas"
-      ],
-      "published_at": "2026-12-16T16:19:10Z",
-      "url": "https://www.article19.org/resources/germany-immigration-measures-must-not-undermine-press-freedom"
-    },
-    {
-      "id": "f74b7f3c87c07ce0",
-      "title": "Alan Cumming Bares All in Very Revealing Photo for PETA",
-      "snippet": "This story originally appeared on Out . Alan Cumming clearly has nothing to hide when it comes to standing up for animals. The People for the Ethical Treatment of Animals organization, aka PETA…",
-      "source": "Them",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-16T16:16:46Z",
-      "url": "https://www.them.us/entertainment/celebrity/alan-cumming-peta"
-    },
-    {
-      "id": "448443497d1a9acb",
-      "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
-      "snippet": "Gadi Eisenkot says demonstrators in Jerusalem crossed a \"red line\" by attacking passers-by and motorists.",
-      "source": "BBC Middle East",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-16T16:02:12Z",
-      "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo"
-    },
-    {
-      "id": "ae4036795dfce5fb",
-      "title": "Red, White & Royal Blue writer made sequel ‘spicier’ after ‘Heated Rivalry effect’",
-      "snippet": "Casey McQuiston has revealed they decided to “just do whatever [they] want” when it came to Red, White & Royal Wedding‘s sex scenes, as they knew it would get an R-rating. The sequel to Red, White &…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-16T15:32:14Z",
-      "url": "https://www.thepinknews.com/2026/12/16/red-white-royal-blue-sequel-wedding-heated-rivalry"
-    },
-    {
-      "id": "682e8d4d2dd0810b",
-      "title": "Ariana Grande Is Funding a Christmas Miracle for Trans Youth This Holiday Season",
-      "snippet": "In the spirit of the holiday season, Ariana Grande’s charitable organization The Brighter Days Ahead Foundation (TBDAF) partnered with nonprofit organization Transanta — which helps individuals…",
-      "source": "Them",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-16T15:30:42Z",
-      "url": "https://www.them.us/entertainment/celebrity/ariana-grande-transanta"
-    },
-    {
-      "id": "a45a291875b35f1c",
-      "title": "Why We Believe Human Rights Should Last a Lifetime",
-      "snippet": "By Agnès Callamard, Amnesty International’s Secretary General Aging is universal, but older people’s rights and freedoms are often ignored, leading to large-scale discrimination and suffering. At…",
-      "source": "Amnesty International",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-16T15:19:40Z",
-      "url": "https://www.amnesty.org/en/latest/news/2026/12/why-we-believe-human-rights-should-last-a-lifetime"
-    },
-    {
-      "id": "2875cba0cb35482c",
-      "title": "Bob the Drag Queen explains his polycule: ‘I have two partners’ and ‘they call me a hinge’",
-      "snippet": "The Drag Race winner said his partners have dated other people before, and can do so again if they want. The post Bob the Drag Queen explains his polycule: ‘I have two partners’ and ‘they call me a…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-16T15:08:15Z",
-      "url": "https://www.thepinknews.com/2026/12/16/bob-drag-queen-polycule-2026"
-    },
-    {
-      "id": "e18eb55ca44acdf7",
-      "title": "A Toxic Avenger in Twilight",
-      "snippet": "This is the third installment of “Unrepentant,” a Public Health Watch investigation that examines Formosa Plastics’ record in Texas and the dangers associated with vinyl chloride, an ingredient in…",
-      "source": "DeSmog",
-      "category": "Migration, Climate Justice & Global Economy",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-16T14:33:51Z",
-      "url": "https://www.desmog.com/2026/12/16/a-toxic-avenger-in-twilight"
-    },
-    {
-      "id": "92524a0e8637da70",
-      "title": "Insects don’t have to be useful to be worth saving",
-      "snippet": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. In 2002, Belgian artist Jan Fabre found a use for some 1.4 million…",
-      "source": "Mongabay",
-      "category": "Migration, Climate Justice & Global Economy",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-16T14:32:20Z",
-      "url": "https://news.mongabay.com/short-article/2026/12/insects-dont-have-to-be-useful-to-be-worth-saving"
-    },
-    {
-      "id": "4080715d195659f6",
-      "title": "Iran: How war and poverty are militarizing classrooms",
-      "snippet": "As Iranian state TV airs weapons tutorials and firearms booths appear at pro-government rallies, parents and teachers warn that authorities are using schools and poverty to draw minors into…",
-      "source": "DW World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-16T14:31:00Z",
-      "url": "https://www.dw.com/en/iran-how-war-and-poverty-are-militarizing-classrooms/a-80239713?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-      "id": "0295a630feb91915",
-      "title": "US Department of Health finalises rule excluding gender dysphoria from disability protections",
-      "snippet": "The final Section 504 rule takes effect on 4 January and reverses a 2024 interpretation that explicitly included gender dysphoria. The post US Department of Health finalises rule excluding gender…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-16T14:27:40Z",
-      "url": "https://www.thepinknews.com/2026/12/16/hhs-gender-dysphoria-rule"
     }
   ]
 }
