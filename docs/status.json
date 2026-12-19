@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T18:04:39Z",
+  "generated_at": "2026-12-19T21:34:30Z",
   "feeds_total": 67,
   "feeds_succeeded": 64,
   "feeds_failed": 3,
@@ -20,13 +20,13 @@
       "error": "HTTP 403 Forbidden"
     }
   ],
-  "items_raw": 1481,
+  "items_raw": 1477,
   "items_dropped_duplicate_url": 72,
   "items_dropped_duplicate_headline": 13,
-  "items_after_dedupe": 1396,
+  "items_after_dedupe": 1392,
   "items_dropped_source_cap": 318,
-  "items_after_source_cap": 1078,
-  "items_truncated_to_limit": 678,
+  "items_after_source_cap": 1074,
+  "items_truncated_to_limit": 674,
   "items_final": 400,
   "max_items": 400,
   "max_per_source": 25,
@@ -38,13 +38,13 @@
     "Humanitarian, Famine & Health": 3
   },
   "region_counts": {
-    "Americas": 103,
-    "Global": 96,
-    "Africa": 90,
-    "Middle East": 64,
-    "Europe": 51,
-    "Asia-Pacific": 25,
-    "UK": 25
+    "Americas": 107,
+    "Africa": 91,
+    "Global": 90,
+    "Middle East": 63,
+    "Europe": 52,
+    "UK": 27,
+    "Asia-Pacific": 23
   },
   "source_counts": {
     "Africanews": 25,
@@ -56,9 +56,9 @@
     "France24 World": 24,
     "Middle East Eye": 20,
     "ReliefWeb Updates": 20,
-    "BBC World": 19,
     "Advocate": 17,
-    "DW World": 12,
+    "BBC World": 15,
+    "DW World": 13,
     "Human Rights Watch": 10,
     "Amnesty International": 9,
     "openDemocracy": 9,
@@ -66,20 +66,20 @@
     "BBC Africa": 7,
     "BBC Europe": 7,
     "NPR World": 7,
+    "Sky News World": 7,
     "Channel 4 News World": 6,
     "Inside Climate News": 6,
     "Ms. Magazine": 6,
-    "Sky News World": 6,
     "Disability News Service": 5,
+    "Global Voices": 5,
     "Democracy Now": 4,
-    "Global Voices": 4,
     "Them": 4,
+    "BBC Middle East": 3,
     "Black Agenda Report": 3,
     "Carbon Brief": 3,
     "EFF Deeplinks": 3,
     "Grist": 3,
     "ICRC News": 3,
-    "BBC Middle East": 2,
     "Disability Rights UK": 2,
     "Disability Scoop": 2,
     "The 19th": 2,
@@ -99,5 +99,5 @@
     "UN News - Peace and Security": 1,
     "Yale E360": 1
   },
-  "duration_seconds": 2.82
+  "duration_seconds": 3.8
 }
