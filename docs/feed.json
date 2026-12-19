@@ -1,11 +1,799 @@
 {
-  "generated_at": "2026-12-19T13:50:11Z",
+  "generated_at": "2026-12-19T18:04:39Z",
   "item_count": 400,
   "items": [
     {
+      "id": "348eeb8d7e43b9a6",
+      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
+      "snippet": "About 48m people lived in food-insecure households in the US, according to 2024 data from the US Department of Agriculture.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T17:52:54Z",
+      "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
+    },
+    {
+      "id": "1d7f864bc8b9ae8e",
+      "title": "Major UN Report Warns Land Degradation Is Threat to Food and Political Security",
+      "snippet": "Nearly 1.7 billion people live in areas where crop yields are already declining because of degraded soils.",
+      "source": "Truthout",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T17:33:12Z",
+      "url": "https://truthout.org/articles/major-un-report-warns-land-degradation-is-threat-to-food-and-political-security",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "c95e0b6a5420082f",
+      "title": "US orders deportation of Somali refugees without permanent residency",
+      "snippet": "The US Secretary of State Marco Rubio has announced that Somali refugees who have not yet been granted permanent residency will be deported.",
+      "source": "Channel 4 News World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2026-12-19T17:24:04Z",
+      "url": "https://www.channel4.com/news/us-orders-deportation-of-somali-refugees-without-permanent-residency"
+    },
+    {
+      "id": "be28c67c9e685fd0",
+      "title": "China cancels Dune 3 premiere after Dalai Lama controversy",
+      "snippet": "The premier and advanced screenings of the Timothy Chalamet movie 'Dune: Part Three' have been cancelled in China after a costume designer said one of his outfits was inspired by the Dalai Lama.",
+      "source": "Channel 4 News World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-19T17:23:53Z",
+      "url": "https://www.channel4.com/news/china-cancels-dune-3-premiere-after-dalai-lama-controversy"
+    },
+    {
+      "id": "107863f83488ace9",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "snippet": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "source": "BBC Europe",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T17:22:40Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
+    },
+    {
+      "id": "b117f0a8e69f5e3f",
+      "title": "Gas station explosion injures several and destroys cars in Nigeria",
+      "snippet": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-19T17:22:24Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss"
+    },
+    {
+      "id": "a37bd512ee04e07c",
+      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
+      "snippet": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T17:20:20Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
+    },
+    {
+      "id": "82eec8b8e6621f92",
+      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
+      "snippet": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T17:19:35Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
+    },
+    {
+      "id": "903975feab3f87c1",
+      "title": "Congress Can’t Claim to Act on “Affordability” Without Raising the Minimum Wage",
+      "snippet": "After the midterm “affordability elections,” a first step should be the lowest-hanging fruit: the federal minimum wage.",
+      "source": "Truthout",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T16:57:07Z",
+      "url": "https://truthout.org/articles/congress-cant-claim-to-act-on-affordability-without-raising-the-minimum-wage",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "88f1c8c0ea8b1033",
+      "title": "Sudan war still world's largest humanitarian crisis",
+      "snippet": "The war in Sudan looks to be no closer to any sort of peace deal. The humanitarian situation continues to devolve as foreign actors extend their damaging roles, backing one side or the other, in the…",
+      "source": "DW World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-19T16:49:00Z",
+      "url": "https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+      "id": "2e60650162eb86ee",
+      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
+      "snippet": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK",
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T16:46:55Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss"
+    },
+    {
+      "id": "fd9d4cf0f9ab7b73",
+      "title": "Trans Clubgoers Were Already Profiled. Facial Scanners Are Making It Worse.",
+      "snippet": "Private security companies are using facial scanners at LGBTQ+ nightclubs, and trans people are paying the price.",
+      "source": "Truthout",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T16:42:48Z",
+      "url": "https://truthout.org/articles/trans-clubgoers-were-already-profiled-facial-scanners-are-making-it-worse",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "864d2493d8c4bf80",
+      "title": "Ukrainian journalists risk conscription as tensions with government mount",
+      "snippet": "Ukraine's government speaks freely to foreign reporters about the conflict, but when faced with domestic scrutiny, its relations with Ukrainian journalists appear to be strained. Ukrainska Pravda…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T16:41:31Z",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261219-ukrainian-journalists-risk-conscription-as-tensions-with-government-mount"
+    },
+    {
+      "id": "f3868c39345e6eb3",
+      "title": "France deploys 70,000 police and imposes restrictions on cost of living",
+      "snippet": "Philipp Turle gives us his analysis.",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T16:37:54Z",
+      "url": "https://www.france24.com/en/france-deploys-70-000-police-and-imposes-restrictions-on-cost-of-living"
+    },
+    {
+      "id": "76e58dd9300a6bc0",
+      "title": "US says Somali refugees without permanent residence can be deported",
+      "snippet": "The US State Department said Friday that Somali refugees living in the United States who lack permanent resident status could be deported because they \"present serious adverse foreign policy…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2026-12-19T16:22:53Z",
+      "url": "https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"
+    },
+    {
+      "id": "05308c8c2a06fad7",
+      "title": "California Adopts US’s First Ban on Quartz Countertops Linked to Worker Deaths",
+      "snippet": "The move aims to stem cases of silicosis, an incurable lung disease that has killed dozens and sickened hundreds more.",
+      "source": "Truthout",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T16:04:57Z",
+      "url": "https://truthout.org/articles/california-adopts-uss-first-ban-on-quartz-countertops-linked-to-worker-deaths",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "634159ed4551ac39",
+      "title": "Epstein Survivors Aren’t Backing Down",
+      "snippet": "Late Wednesday night, shortly before the legislation was due to take effect, Trump vetoed the Epstein Files Transparency Act II, which seeks to force the Department of Justice to release more of the…",
+      "source": "Ms. Magazine",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T16:04:00Z",
+      "url": "https://msmagazine.com/2026/12/19/trump-epstein-files-survivors-veto-lawsuits"
+    },
+    {
+      "id": "b4e566b4bf8d7c2f",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "snippet": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+      "source": "BBC Europe",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T15:59:59Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo"
+    },
+    {
+      "id": "39f18c35d069bf21",
+      "title": "Emotional Root leads England before Ackerman ton",
+      "snippet": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+      "source": "BBC Africa",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK",
+        "Africa"
+      ],
+      "published_at": "2026-12-19T15:53:14Z",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o"
+    },
+    {
+      "id": "2216d25cb2c55370",
+      "title": "Two killed by Israeli strike on southern Lebanon as UN peacekeepers to exit",
+      "snippet": "The attack comes as UN peacekeepers prepare to leave southern Lebanon, where Israel continues to occupy territory.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T15:45:05Z",
+      "url": "https://www.aljazeera.com/news/2026/12/19/two-killed-by-israeli-strike-on-southern-lebanon-as-un-peacekeepers-to-exit?traffic_source=rss"
+    },
+    {
+      "id": "2c75cb94088e71be",
+      "title": "US considers sanctions on Unrwa ahead of Eisenkot visit, Israeli media reports",
+      "snippet": "US considers sanctions on Unrwa ahead of Eisenkot visit, Israeli media reports Submitted by MEE staff on Sat, 12/19/2026 - 12:37 The proposal could involve an attempt to challenge the UN's…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-19T15:44:10Z",
+      "url": "https://www.middleeasteye.net/news/trump-dismantle-unrwa-ahead-eisenkot-talks-israeli-media-reports",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "7db4b1c3a47109c1",
+      "title": "Chicago Med’s Marlyne Barrett accused husband of cheating before death, court papers show",
+      "snippet": "In divorce filings obtained by TMZ, the late actor also alleged abuse, financial misconduct and that he exploited her cancer diagnosis. The post Chicago Med’s Marlyne Barrett accused husband of…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T15:35:33Z",
+      "url": "https://www.thepinknews.com/2026/12/19/marlyne-barrett-divorce-2026"
+    },
+    {
+      "id": "818852a1ada6c073",
+      "title": "Suranne Jones teases ‘bombshell’ Doctor Foster dinner party in nod to the first series",
+      "snippet": "The star told The Graham Norton Show the BBC thriller’s final run is packed with nods to the original, as it returns on New Year’s Day. The post Suranne Jones teases ‘bombshell’ Doctor Foster dinner…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:34:50Z",
+      "url": "https://www.thepinknews.com/2026/12/19/doctor-foster-series-3-2027"
+    },
+    {
+      "id": "90dc0424b29c3d16",
+      "title": "Geneviève Bujold dies aged 84: Oscar-nominated star of Anne of the Thousand Days",
+      "snippet": "The French-Canadian actor was Oscar-nominated for playing Anne Boleyn and was briefly cast as the captain of Star Trek: Voyager. The post Geneviève Bujold dies aged 84: Oscar-nominated star of Anne…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Europe",
+        "Americas"
+      ],
+      "published_at": "2026-12-19T15:33:57Z",
+      "url": "https://www.thepinknews.com/2026/12/19/genevieve-bujold-death-2026"
+    },
+    {
+      "id": "20b8088fde16df84",
+      "title": "Niall Horan cancels five US tour dates with no explanation: ‘I’m truly sorry’",
+      "snippet": "The former One Direction star has pulled shows in Hartford, New Orleans, Houston, Denver and Phoenix from his 2027 Dinner Party: Live On Tour. The post Niall Horan cancels five US tour dates with no…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T15:33:20Z",
+      "url": "https://www.thepinknews.com/2026/12/19/niall-horan-us-tour-cancelled-2027"
+    },
+    {
+      "id": "b3d7461c0fc4eecf",
+      "title": "Naga Munchetty tells Charlie Stayt ‘I adore you’ in tearful BBC Breakfast farewell",
+      "snippet": "The presenter signed off after 17 years on the red sofa ahead of her move to Radio 5 Live’s breakfast show in January. The post Naga Munchetty tells Charlie Stayt ‘I adore you’ in tearful BBC…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:32:54Z",
+      "url": "https://www.thepinknews.com/2026/12/19/naga-munchetty-bbc-breakfast-2026"
+    },
+    {
+      "id": "df59aca135fdf6bc",
+      "title": "James Taylor reveals his home ‘burned to the ground’ while he was hosting a holiday party",
+      "snippet": "The 78-year-old singer said an orchestra member who is also a volunteer firefighter broke the news at a Boston Symphony Orchestra party. The post James Taylor reveals his home ‘burned to the ground’…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:32:21Z",
+      "url": "https://www.thepinknews.com/2026/12/19/james-taylor-house-fire-2026"
+    },
+    {
+      "id": "2a85acc2b565841f",
+      "title": "Arrest could be near in Hayden Panettiere death investigation",
+      "snippet": "Federal agents are reportedly building a case against an entire alleged drug ring rather than making an immediate arrest. The post Arrest could be near in Hayden Panettiere death investigation…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:30:38Z",
+      "url": "https://www.thepinknews.com/2026/12/19/hayden-panettiere-dealer-2026"
+    },
+    {
+      "id": "1e7b86e3fe3523f5",
+      "title": "Rosie O’Donnell celebrates as daughter Chelsea is released from prison: ‘So proud of u’",
+      "snippet": "The comedian posted “#freedom” as Chelsea walked free – and revealed son Blake saved her when she choked on a pizza crust. The post Rosie O’Donnell celebrates as daughter Chelsea is released from…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:29:06Z",
+      "url": "https://www.thepinknews.com/2026/12/19/rosie-odonnell-choking-scare"
+    },
+    {
+      "id": "d44a1da55c6dca69",
+      "title": "Nick Cannon breaks down over ‘wrong decision’ to leave son Zen on the day he died",
+      "snippet": "In Netflix’s Raising the Cannons, Cannon says he left for a job on the day baby Zen died – and Alyssa Scott says his TV announcement ‘shocked’ her. The post Nick Cannon breaks down over ‘wrong…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:28:42Z",
+      "url": "https://www.thepinknews.com/2026/12/19/nick-cannon-zen-death-2021"
+    },
+    {
+      "id": "696d65af488b214a",
+      "title": "King Charles says he ‘knew the Spice Girls very well’ – and Geri once called him ‘very sexy’",
+      "snippet": "In Netflix’s The Trust, out on Boxing Day, the King tells Idris Elba he met Nelson Mandela alongside the Spice Girls. The post King Charles says he ‘knew the Spice Girls very well’ – and Geri once…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:27:57Z",
+      "url": "https://www.thepinknews.com/2026/12/19/king-charles-spice-girls-2026"
+    },
+    {
+      "id": "59977c3d0204e0ab",
+      "title": "Unsealed records reveal Rihanna shooting suspect’s ChatGPT history: ‘We have to kill her’",
+      "snippet": "Unsealed transcripts also allege Ivanna Ortiz kept telling her family to ‘tell ChatGPT this’ from jail – and that one bullet hit just above Rihanna’s son’s bedroom window. The post Unsealed records…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:25:49Z",
+      "url": "https://www.thepinknews.com/2026/12/19/rihanna-chatgpt-shooting-2026"
+    },
+    {
+      "id": "fc5be32d76e9faa3",
+      "title": "Haiti violence drives thousands from their homes as school becomes emergency shelter",
+      "snippet": "The UN also reported that nearly 300 people were killed over a nine-day period during anti-gang operations in Carrefour, where fighting continues.",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2026-12-19T15:23:43Z",
+      "url": "http://www.africanews.com/2026/12/19/haiti-violence-drives-thousands-from-their-homes-as-school-becomes-emergency-shelter"
+    },
+    {
+      "id": "41b42c01432434bd",
+      "title": "Cameroon’s Constitutional Council invalidates Maurice Kamto’s candidacy",
+      "snippet": "Kamto’s lawyer, Hypolite Meli, has challenged the ruling, accusing the Council of introducing questionable criteria and exceeding its legal mandate.",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-19T15:22:39Z",
+      "url": "http://www.africanews.com/2026/12/19/cameroons-constitutional-council-invalidates-maurice-kamtos-candidacy"
+    },
+    {
+      "id": "1c2ab805ed68f6fa",
+      "title": "Danny John-Jules ‘lucky to be alive’ after lorry crash leaves him with broken leg",
+      "snippet": "The Red Dwarf and Death in Paradise star, 66, joked from hospital that ‘this Cat’ will still be home for Christmas. The post Danny John-Jules ‘lucky to be alive’ after lorry crash leaves him with…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:21:54Z",
+      "url": "https://www.thepinknews.com/2026/12/19/danny-john-jules-crash-2026"
+    },
+    {
+      "id": "2745da3036b4c055",
+      "title": "Yemen's Houthis say Saudi strikes kill seven in Sana'a",
+      "snippet": "Yemen's Houthis say Saudi strikes kill seven in Sana'a Houthi media said that seven people were killed in strikes targeting Yemen's capital Sanaa on Saturday, blaming Saudi Arabia for the attack. The…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T15:21:26Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-saudi-strikes-kill-seven-sanaa",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "12e40ec430ca5c18",
+      "title": "Off Campus season 2: Release date, cast and first look at Allie and Dean’s romance",
+      "snippet": "Google’s most-searched TV show of 2026 returns to Prime Video in April, adapting Elle Kennedy’s The Score. The post Off Campus season 2: Release date, cast and first look at Allie and Dean’s romance…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:21:12Z",
+      "url": "https://www.thepinknews.com/2026/12/19/off-campus-season-2-2027"
+    },
+    {
+      "id": "8ce6f595b65cfe20",
+      "title": "Who is Shelly Unitt? Jill Scott’s new wife and the sister of a fellow Lioness",
+      "snippet": "The former England star has married her fiancée of more than six years – here’s what we know about the woman behind their Manchester coffee shop. The post Who is Shelly Unitt? Jill Scott’s new wife…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "UK"
+      ],
+      "published_at": "2026-12-19T15:20:44Z",
+      "url": "https://www.thepinknews.com/2026/12/19/jill-scott-wedding-2026"
+    },
+    {
+      "id": "36a50beb03cfe6b8",
+      "title": "George Michael secretly paid for a couple’s IVF – and they still toast him every Christmas",
+      "snippet": "Ten years after the Wham! star’s death, Jo Maidment says she owes him her family – and a card on a bouquet finally revealed who had helped. The post George Michael secretly paid for a couple’s IVF –…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:20:09Z",
+      "url": "https://www.thepinknews.com/2026/12/19/george-michael-ivf-story"
+    },
+    {
+      "id": "8657dc04bc6db769",
+      "title": "Who is Terry Bond? Josie Gibson’s helmet-wearing ex and the father of her baby",
+      "snippet": "The This Morning star confirmed she ‘went back to the same stable’ – here’s what we know about her famously private ex. The post Who is Terry Bond? Josie Gibson’s helmet-wearing ex and the father of…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:19:05Z",
+      "url": "https://www.thepinknews.com/2026/12/19/josie-gibson-pregnant-2026-2"
+    },
+    {
+      "id": "fef6fb78bec2946d",
+      "title": "Trump Vowed to Dismantle FEMA. How Did It Survive?",
+      "snippet": "While the agency is no longer in critical condition, insiders say it’s not ready for the next disaster.",
+      "source": "Truthout",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T15:18:47Z",
+      "url": "https://truthout.org/articles/trump-vowed-to-dismantle-fema-how-did-it-survive",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "b8de56fafbf300c6",
+      "title": "Avengers: Doomsday spoilers: Every death and how fan favourites succumbed to their brutal fate",
+      "snippet": "The film, the fifth official Avengers movie and the 39th in the Marvel Cinematic Universe (MCU), opened in cinemas on Friday (18 December) The post Avengers: Doomsday spoilers: Every death and how…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T15:18:11Z",
+      "url": "https://www.thepinknews.com/2026/12/19/avengers-doomsday-deaths-2026"
+    },
+    {
+      "id": "f2246d18e9e544bc",
+      "title": "Jerusalem Daily: Israel tightens grip on occupied West Bank",
+      "snippet": "Israeli forces launch a large-scale operation across the occupied West Bank, raiding towns and arresting Palestinians.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T15:11:58Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalem-daily-israel-tightens-grip-on-occupied-west-bank?traffic_source=rss"
+    },
+    {
+      "id": "87e469647a33500f",
+      "title": "US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others",
+      "snippet": "Gannon Van Dyke faces up to 20 years in prison for wire fraud, sentencing set for June 25 by federal judge.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T15:11:18Z",
+      "url": "https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"
+    },
+    {
+      "id": "16772f96a9e88cd8",
+      "title": "Global Sumud Movement Plans Aid Flotilla to Cuba Amid New US Sanctions",
+      "snippet": "Activists say they “want to stay” and establish a permanent humanitarian aid corridor using their own boats.",
+      "source": "Truthout",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T15:06:50Z",
+      "url": "https://truthout.org/articles/global-sumud-movement-plans-aid-flotilla-to-cuba-amid-new-us-sanctions",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "6d8d5352c1ab52d8",
+      "title": "Queer Artists Are Rejecting Israel’s Pinkwashing — and Facing Backlash",
+      "snippet": "Pinkwashing — painting Israel as an LGBTQ+ safe haven — is a propaganda strategy. Queer artists are challenging it.",
+      "source": "Truthout",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T14:36:37Z",
+      "url": "https://truthout.org/articles/queer-artists-are-rejecting-israels-pinkwashing-and-facing-backlash",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "310c5032d5abda0d",
+      "title": "US moves to deport more than 4,400 Somali refugees",
+      "snippet": "The move allows the Department of Homeland Security to begin removal proceedings. It does not mean all those affected have already received deportation orders.",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2026-12-19T14:30:00Z",
+      "url": "http://www.africanews.com/2026/12/19/us-moves-to-deport-more-than-4400-somali-refugees"
+    },
+    {
+      "id": "dc1e8b3588abedd0",
+      "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+      "snippet": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK"
+      ],
+      "published_at": "2026-12-19T14:30:00Z",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss"
+    },
+    {
+      "id": "f43c87b3540d0d27",
+      "title": "Guterres urges continued UN reforms as his tenure nears its end",
+      "snippet": "He acknowledged that the overhaul had brought major changes for UN staff, but said the organisation must continue adapting to remain relevant.",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-19T14:28:58Z",
+      "url": "http://www.africanews.com/2026/12/19/guterres-urges-continued-un-reforms-as-his-tenure-nears-its-end"
+    },
+    {
+      "id": "3d7fc5c5c4c01cf6",
+      "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+      "snippet": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T14:28:08Z",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss"
+    },
+    {
+      "id": "ae1c0e55f940e595",
+      "title": "IMF unlocks 755 million dollars for DR Congo amid Ebola outbreak",
+      "snippet": "The Fund has urged the Congolese government to control public spending and increase domestic revenue as pressure on public finances grows.",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-19T14:25:39Z",
+      "url": "http://www.africanews.com/2026/12/19/imf-unlocks-755-million-dollars-for-dr-congo-amid-ebola-outbreak"
+    },
+    {
+      "id": "d90b85e77d4b7fc5",
+      "title": "Trump Wants to Prosecute Children as Adults. Here’s Why States Must Refuse.",
+      "snippet": "We must learn from the anti-child policies of the “superpredator” era. Jailing children doesn’t make us safe.",
+      "source": "Truthout",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T14:25:08Z",
+      "url": "https://truthout.org/articles/trump-wants-to-prosecute-children-as-adults-heres-why-states-must-refuse",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "b73a39fc588ca6d2",
+      "title": "In Cuba, solar power drive accelerates in face of US oil blockade",
+      "snippet": "The sun has become a lifeline in Cuba, where the transition to solar energy has been jumpstarted as the crisis-wracked Communist-run island tries to cope with the oil blockade imposed by Washington.",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T14:20:32Z",
+      "url": "https://www.france24.com/en/in-cuba-solar-power-drive-accelerates-in-face-of-us-oil-blockade"
+    },
+    {
+      "id": "f13f9677829b8b17",
+      "title": "Eisenkot says Israel won't leave Gaza for 'foreseeable future'",
+      "snippet": "A senior Hamas official on Saturday accused new Israeli Prime Minister Gadi Eisenkot of disregarding the ceasefire in Gaza after he said Israeli forces would remain deployed there for \"a very long…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T14:15:42Z",
+      "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future"
+    },
+    {
+      "id": "7d079e8f6e652855",
+      "title": "Mohsen Rezaei: The general who helped shape Iran's security establishment",
+      "snippet": "Mohsen Rezaei: The general who helped shape Iran's security establishment Submitted by MEE correspondent on Fri, 12/18/2026 - 10:10 The new security chief's political calculations could complicate…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T14:08:43Z",
+      "url": "https://www.middleeasteye.net/profile/mohsen-rezaei-general-who-helped-shape-irans-security-establishment",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "bc1d4dea756f8e9e",
+      "title": "France deploys police and imposes restrictions ahead of cost of living protests",
+      "snippet": "Joseph Downing, Senior Lecturer in Politics and International Relations, is our guest.",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T14:08:11Z",
+      "url": "https://www.france24.com/en/france-deploys-police-and-imposes-restrictions-ahead-of-cost-of-living-protests"
+    },
+    {
+      "id": "2f0fd408457d211f",
+      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "snippet": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T14:07:34Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
+    },
+    {
+      "id": "d7468d7853800d03",
+      "title": "“We Demand Our Rights as Women Searchers”.",
+      "snippet": "In Colombia, thousands of women have devoted their lives to searching for those who were taken from us through enforced disappearance. We are mothers, sisters, daughters, wives and grandmothers who…",
+      "source": "Amnesty International",
+      "category": "Human Rights, Protests & Civil Liberties",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T14:05:00Z",
+      "url": "https://www.amnesty.org/en/latest/impact/2026/12/exigimos-nuestros-derechos-como-mujeres-buscadoras"
+    },
+    {
+      "id": "6d0070b6c48f224f",
+      "title": "War in Gaza: Displaced families face flooding and risk of disease",
+      "snippet": "For several weeks, heavy rainfall has caused flooding across the Gaza Strip, where the humanitarian situation is already critical. More than one million Palestinians are currently living in tents…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T14:03:30Z",
+      "url": "https://www.france24.com/en/displaced-families-face-flooding-and-risk-of-disease-in-gaza"
+    },
+    {
+      "id": "6f315828eeee578c",
+      "title": "Yemen's Houthis say they hit power station in Saudi Arabia for second time",
+      "snippet": "Yemen's Houthis say they hit power station in Saudi Arabia for second time Yemen's Houthis have claimed a strike on a power station in Saudi Arabia for a second time. The group said they hit…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T14:03:07Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-hit-power-station-saudi-arabia-second-time",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "94067ed9115ae4ea",
+      "title": "Environmentalists are warming up to geoengineering",
+      "snippet": "But questions remain.",
+      "source": "Grist",
+      "category": "Migration, Climate Justice & Global Economy",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T14:00:00Z",
+      "url": "https://grist.org/science/environmentalists-are-warming-up-to-geoengineering"
+    },
+    {
+      "id": "18a0264133d04ece",
+      "title": "Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO",
+      "snippet": "Luigi Mangione was sentenced to more than 35 years in prison Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose shooting rattled corporate America and tapped into the public’s…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T13:52:17Z",
+      "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
+    },
+    {
+      "id": "c0c67202b7bea751",
+      "title": "Cabinet reshuffle turns into Juba deal reckoning; Ethiopia-side buildup gives way to RSF drone strikes on Gadarif; military retakes Geisan position, both sides reinforce on Blue Nile front; RSF collides with Jabal Marra defenses",
+      "snippet": "Darfur’s armed movements saw a threat to their quota of Cabinet portfolios when Prime Minister Kamel Idris dismissed four ministers last week, and their fears now appear to be coming true…",
+      "source": "Mada Masr",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-19T13:51:17Z",
+      "url": "https://www.madamasr.com/en/2026/12/19/news/u/402180"
+    },
+    {
+      "id": "c7380be9406849e5",
+      "title": "Fresh nationwide protests in France, thousands of police officers deployed",
+      "snippet": "Carys Garland is live from Paris.",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T13:47:07Z",
+      "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed"
+    },
+    {
       "id": "858f356960f985f8",
       "title": "EU chief condemns 'Russian drone attacks' on commercial vessels in Romanian waters",
-      "snippet": "EU's chief Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea, off the coast of Romania. Russia was “⁠without a doubt⁠” behind the drone strikes which…",
+      "snippet": "European Council president Antonio Costa on Saturday condemned drone attacks against three merchant ships in the Black Sea off the coast of Romania as \"reckless\" moves that \"pose a serious threat to…",
       "source": "France24 World",
       "category": "Conflict, Wars & Crises",
       "regions": [
@@ -53,7 +841,7 @@
     },
     {
       "id": "a42428ef5c951aa7",
-      "title": "France deploys police nationwide ahead of cost-of-living protests",
+      "title": "France deploys 70,000 police nationwide ahead of cost-of-living protests",
       "snippet": "Interior Ministry bans protests in key cities following October 17 clashes and looting incidents.",
       "source": "Al Jazeera",
       "category": "Conflict, Wars & Crises",
@@ -74,6 +862,31 @@
       ],
       "published_at": "2026-12-19T13:21:25Z",
       "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
+    },
+    {
+      "id": "3050a938639f6e93",
+      "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+      "snippet": "A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for \"a…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T13:03:35Z",
+      "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire"
+    },
+    {
+      "id": "4eea6b67de16d06b",
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "snippet": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK",
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-19T13:01:23Z",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po"
     },
     {
       "id": "d649494d1d5d3cd5",
@@ -116,7 +929,7 @@
     },
     {
       "id": "50d00eca11663168",
-      "title": "Dune apologises for costume designer's comments after China premiere cancelled",
+      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
       "snippet": "Cinemas in several Chinese cities have also pulled advance screenings.",
       "source": "BBC World",
       "category": "Conflict, Wars & Crises",
@@ -150,18 +963,6 @@
       ],
       "published_at": "2026-12-19T12:34:00Z",
       "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-      "id": "41b42c01432434bd",
-      "title": "Cameroon’s Constitutional Council invalidates Maurice Kamto’s candidacy",
-      "snippet": "Kamto’s lawyer, Hypolite Meli, has challenged the ruling, accusing the Council of introducing questionable criteria and exceeding its legal mandate.",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-19T12:32:37Z",
-      "url": "http://www.africanews.com/2026/12/19/cameroons-constitutional-council-invalidates-maurice-kamtos-candidacy"
     },
     {
       "id": "2ded4a5dae42cc88",
@@ -203,8 +1004,20 @@
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/displaced-iraqis-return-home-as-kataib-hezbollah-withdraws?traffic_source=rss"
     },
     {
+      "id": "e9e4a574636fdc65",
+      "title": "Deepfakes: When proving the truth becomes harder than creating a lie",
+      "snippet": "A schoolgirl in a sexually explicit photograph she never took. Parents watching a video of a kidnapping that never happened. A foreign minister apparently speaking words he never uttered. Welcome to…",
+      "source": "UN News - All",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T12:00:00Z",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169022"
+    },
+    {
       "id": "441bd2091eb0260e",
-      "title": "These widows lost nearly everything. They want to ensure that never happens to others",
+      "title": "As in-laws take their property, these widows have no time to mourn",
       "snippet": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
       "source": "NPR World",
       "category": "Conflict, Wars & Crises",
@@ -274,19 +1087,6 @@
       ],
       "published_at": "2026-12-19T11:30:48Z",
       "url": "https://www.aljazeera.com/economy/2026/12/19/why-is-the-world-fighting-over-ai-chips?traffic_source=rss"
-    },
-    {
-      "id": "fc5be32d76e9faa3",
-      "title": "Haiti violence drives thousands from their homes as school becomes emergency shelter",
-      "snippet": "The UN also reported that nearly 300 people were killed over a nine-day period during anti-gang operations in Carrefour, where fighting continues.",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2026-12-19T11:23:51Z",
-      "url": "http://www.africanews.com/2026/12/19/haiti-violence-drives-thousands-from-their-homes-as-school-becomes-emergency-shelter"
     },
     {
       "id": "95f4249cd08eb95c",
@@ -362,31 +1162,6 @@
       "url": "https://www.france24.com/en/war-in-ukraine-misleading-jobs-lure-southeast-asians-to-russia-s-front-lines"
     },
     {
-      "id": "6941716178fd2e9f",
-      "title": "Proposed $7bn US weapons deal for Israel: What we know",
-      "snippet": "Washington is pushing ahead with the sales days before Trump is due to host Israel's new prime minister.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-19T11:03:33Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
-    },
-    {
-      "id": "513064e0a652b72f",
-      "title": "India’s food safety crisis: A growing threat to public health",
-      "snippet": "From toxic chemicals to unhygienic kitchens, 101 East investigates India's food safety crisis.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-19T11:00:00Z",
-      "url": "https://www.aljazeera.com/video/101-east/2026/12/19/indias-food-safety-crisis-a-growing-threat-to-public-health?traffic_source=rss"
-    },
-    {
       "id": "a91594b9c3d4407d",
       "title": "United Nations Security Council backs phased UNIFIL exit from Lebanon",
       "snippet": "The UN Security Council adopted a resolution setting out how UNIFIL peacekeepers will withdraw from Lebanon during 2027 after nearly five decades, with the 15-member body voting on ​Friday in ‌favor…",
@@ -436,18 +1211,6 @@
       "url": "https://www.france24.com/en/thousands-gather-as-christmas-tree-lights-up-in-byblos-lebanon"
     },
     {
-      "id": "b9ede1a9941214a0",
-      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
-      "snippet": "People in Gaza struggle amid Israeli curbs and winter cold, with rising child fatalities and limited aid entering.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T10:35:14Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter?traffic_source=rss"
-    },
-    {
       "id": "e67ecb9e840645a7",
       "title": "Japan overhauls defence strategy citing 'strong sense of crisis'",
       "snippet": "Japan overhauled its national security strategy and approved sharp increases to the defence budget on Friday due to a \"strong sense of crisis\", the government announced.",
@@ -482,18 +1245,6 @@
       ],
       "published_at": "2026-12-19T10:18:49Z",
       "url": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush"
-    },
-    {
-      "id": "5de8ed1904c6e02e",
-      "title": "Powerful floods leave 11 dead and more missing in Ecuador",
-      "snippet": "Intense flooding in western Ecuadoran towns of San Vicente and Manta is linked to El Nino storms.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-19T10:17:20Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"
     },
     {
       "id": "a06d4e8977a61002",
@@ -654,18 +1405,6 @@
       "url": "https://www.thepinknews.com/2026/12/19/april-x-review-2026"
     },
     {
-      "id": "dcc8e62f50f5400d",
-      "title": "France pull off stunning upset by eliminating Norway in the Euro semi-finals",
-      "snippet": "France are through to the final! The French women's handball team pulled off a major upset by eliminating the reigning Olympic, World and European champions in the semi-finals of the European…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-19T09:43:00Z",
-      "url": "https://www.france24.com/en/tv-shows/sports/20261219-france-pull-off-stunning-upset-by-eliminating-norway-in-the-euro-semi-finals"
-    },
-    {
       "id": "587df14fac1bb1e6",
       "title": "Letitia Wright says ‘hella fight scenes were cut’ from Avengers: Doomsday",
       "snippet": "The Shuri star told a fan to “talk to the studio” after they complained she had “not a single fight scene” in the new Avengers film. The post Letitia Wright says ‘hella fight scenes were cut’ from…",
@@ -690,150 +1429,6 @@
       "url": "https://www.thepinknews.com/2026/12/19/avengers-doomsday-toilet-breaks-2026"
     },
     {
-      "id": "9e45f73119e7258b",
-      "title": "Strictly Come Dancing final 2026: start time, how to vote and who’s favourite to win",
-      "snippet": "Delta Goodrem, Tabby Stoecker and John Nellis battle for the Glitterball on BBC One tonight – and it’s viewers, not the judges, who decide. The post Strictly Come Dancing final 2026: start time, how…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:39:45Z",
-      "url": "https://www.thepinknews.com/2026/12/19/strictly-final-vote-2025"
-    },
-    {
-      "id": "b49a465631b396bf",
-      "title": "Will Smith calls Jada Pinkett Smith ‘the greatest partner I’ve ever had’ despite separation",
-      "snippet": "The 58-year-old opened up about their marriage on The Creative Executive, three years after Pinkett Smith revealed they had been separated since 2016. The post Will Smith calls Jada Pinkett Smith…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:39:09Z",
-      "url": "https://www.thepinknews.com/2026/12/19/will-smith-jada-separation-2016"
-    },
-    {
-      "id": "5e4be1539c0d1965",
-      "title": "Jennette McCurdy reveals her first-ever date was with queer singer David Archuleta",
-      "snippet": "The iCarly star recalled a sweet, totally platonic outing with the American Idol favourite, complete with go-karts and peanut butter sandwiches. The post Jennette McCurdy reveals her first-ever date…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-19T09:38:18Z",
-      "url": "https://www.thepinknews.com/2026/12/19/jennette-mccurdy-archuleta-date"
-    },
-    {
-      "id": "6e279d19e9f4de9a",
-      "title": "Adam Peaty’s mum ‘banned’ from meeting baby Daphne as family rift deepens, source claims",
-      "snippet": "Reports claim Caroline Peaty’s messages have been ignored and relatives remain blocked on social media, despite hopes the new baby would bring a truce. The post Adam Peaty’s mum ‘banned’ from meeting…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:37:35Z",
-      "url": "https://www.thepinknews.com/2026/12/19/adam-peaty-mum-baby-2026"
-    },
-    {
-      "id": "668682b2fdba10ff",
-      "title": "Benson Boone goes Instagram official with Kyra Pollard after kiss photo",
-      "snippet": "The singer shared an Instagram reel from an ice hockey night out, and Pollard posted a photo of the pair kissing in matching ‘Boone’ jerseys. The post Benson Boone goes Instagram official with Kyra…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:36:57Z",
-      "url": "https://www.thepinknews.com/2026/12/19/benson-boone-kyra-pollard-instagram"
-    },
-    {
-      "id": "6c17277be504a3f8",
-      "title": "Married at First Sight UK stars demand Ofcom investigation: axing is ‘smoke and mirrors’",
-      "snippet": "In an open letter to the regulator, former participants call for scrutiny of welfare and complaints handling across every series, with a 7 January deadline. The post Married at First Sight UK stars…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-19T09:35:53Z",
-      "url": "https://www.thepinknews.com/2026/12/19/mafs-uk-ofcom-probe-2026"
-    },
-    {
-      "id": "182652a95de3e75b",
-      "title": "Chris Appleton strips off to close his ‘topless era for 2026’",
-      "snippet": "The celebrity hairstylist fronts Attitude’s January/February 2027 issue, interviewed by his longtime friend Martha Stewart. The post Chris Appleton strips off to close his ‘topless era for 2026’…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:35:08Z",
-      "url": "https://www.thepinknews.com/2026/12/19/chris-appleton-attitude-2027"
-    },
-    {
-      "id": "e3232961430a51e7",
-      "title": "Kelly Osbourne says ‘f*** no’ to returning £500,000 engagement ring after Sid Wilson split",
-      "snippet": "The TV personality also spoke about making Christmas “double of everything” for her son, and called for action on homelessness and mental health. The post Kelly Osbourne says ‘f*** no’ to returning…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:34:13Z",
-      "url": "https://www.thepinknews.com/2026/12/19/kelly-osbourne-500k-ring"
-    },
-    {
-      "id": "89a6dad37aff9f84",
-      "title": "Gypsy-Rose Blanchard’s ex Ryan Anderson uses homophobic slur about Ken Urker in TikTok row",
-      "snippet": "Blanchard also used an ableist slur in the livestream clash, before apologising and asking Anderson to ‘let Ken rest in peace’. The post Gypsy-Rose Blanchard’s ex Ryan Anderson uses homophobic slur…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:33:06Z",
-      "url": "https://www.thepinknews.com/2026/12/19/gypsy-rose-tiktok-fight-2026"
-    },
-    {
-      "id": "6e62c562276a3eb0",
-      "title": "Sylvester Stallone says his mum ‘would have hoped I had died’ after Rocky’s Oscar win",
-      "snippet": "The Rocky star says his late mother Jackie Stallone blamed him for her unhappiness, in a podcast interview and his new memoir The Steps. The post Sylvester Stallone says his mum ‘would have hoped I…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:32:33Z",
-      "url": "https://www.thepinknews.com/2026/12/19/sylvester-stallone-mother-died"
-    },
-    {
-      "id": "17e2e2b194f1705e",
-      "title": "Samuel L Jackson vents over Nick Fury being left out of Avengers: Doomsday",
-      "snippet": "The MCU star also ranted about Fury missing the Wakanda battle in Infinity War and being left out of 2016’s Civil War. The post Samuel L Jackson vents over Nick Fury being left out of Avengers…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:31:46Z",
-      "url": "https://www.thepinknews.com/2026/12/19/samuel-l-jackson-nick-fury-doomsday"
-    },
-    {
-      "id": "d036f3f67637f41c",
-      "title": "Ofcom’s most complained-about TV moments of 2026: GB News Pride row ranks second",
-      "snippet": "GB News appears four times in Ofcom’s 2026 top ten, after a year in which TV complaints more than doubled to around 110,000. The post Ofcom’s most complained-about TV moments of 2026: GB News Pride…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:27:21Z",
-      "url": "https://www.thepinknews.com/2026/12/19/ofcom-complaints-2026"
-    },
-    {
       "id": "c84b770b2a4c1b94",
       "title": "Gabon opposition leader faces second lawsuit while in jail",
       "snippet": "Bilie-By-Nze has been held in prison since April over allegations of abuse of trust and fraud dating back to 2008. In June, he was also charged with incitement to violence, his lawyer, Thierry Nguia…",
@@ -844,42 +1439,6 @@
       ],
       "published_at": "2026-12-19T09:27:06Z",
       "url": "http://www.africanews.com/2026/12/19/gabon-opposition-leader-faces-second-lawsuit-while-in-jail"
-    },
-    {
-      "id": "547568e58eb422c3",
-      "title": "Man jailed for life for murder of Black trans woman Keshia Chanel Geter in Augusta motel",
-      "snippet": "Ja’Quarie Allen pleaded guilty to felony murder over the 2022 shooting of Geter, who was found dead in Room 327 of an Augusta Knights Inn. The post Man jailed for life for murder of Black trans woman…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:26:37Z",
-      "url": "https://www.thepinknews.com/2026/12/19/keshia-geter-sentencing-2026"
-    },
-    {
-      "id": "0c2fe86e5b4d3dc5",
-      "title": "MLB bans Pride Night caps, blaming ‘needless, counterproductive controversy’",
-      "snippet": "A memo from commissioner Rob Manfred tells clubs to keep Pride Nights, but shift celebrations away from altered on-field kit and towards giveaways and ceremonies. The post MLB bans Pride Night caps…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:25:59Z",
-      "url": "https://www.thepinknews.com/2026/12/19/mlb-pride-cap-ban-2027"
-    },
-    {
-      "id": "54706baf8a49f534",
-      "title": "Lord Chris Smith, first openly gay MP, steps back as Cambridge chancellor amid misconduct probe",
-      "snippet": "The 75-year-old Labour peer denies misconduct “in the strongest terms” and is appealing against an investigation that reportedly found he kissed a student without consent. The post Lord Chris Smith…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T09:25:03Z",
-      "url": "https://www.thepinknews.com/2026/12/19/chris-smith-cambridge-investigation-2026"
     },
     {
       "id": "05155c3377f7b240",
@@ -907,102 +1466,16 @@
       "url": "https://reliefweb.int/report/sudan/joint-statement-urgent-action-needed-avert-worsening-food-and-nutrition-catastrophe-sudan"
     },
     {
-      "id": "8b8480485e62239c",
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "snippet": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-      "source": "Al Jazeera",
+      "id": "7bf12004cc70e10b",
+      "title": "Inside the little-known nonprofit taking its anti-LGBTQ+ agenda worldwide",
+      "snippet": "A lesser-known nonprofit working to limit queer rights has been building an international footprint and making inroads with influential global organizations: Christian Council International (CCI).",
+      "source": "Global Voices",
       "category": "Conflict, Wars & Crises",
       "regions": [
-        "Americas",
-        "Asia-Pacific"
+        "Global"
       ],
-      "published_at": "2026-12-19T08:55:02Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
-    },
-    {
-      "id": "eba9c2f456364536",
-      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-      "snippet": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T08:53:59Z",
-      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
-    },
-    {
-      "id": "38cd991c4d5a9b9b",
-      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-      "snippet": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T08:41:21Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
-    },
-    {
-      "id": "d91c0f7995caa7d6",
-      "title": "'You have to keep dancing': In Ukraine, raving in the face of war",
-      "snippet": "In many cities across Ukraine – including Kyiv and Kharkiv – techno parties are still attracting full houses despite Russian bombings, constant air raid alerts and a curfew that has forced the scene…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-19T08:33:13Z",
-      "url": "https://www.france24.com/en/europe/20261219-ukraine-raves-techno-music-coping-war"
-    },
-    {
-      "id": "864fab89a0bc55bd",
-      "title": "'Music can bring joy to the struggle': The Paris orchestra powering France’s student protests",
-      "snippet": "Tens of thousands of protesters joining the weekly demonstrations in France in recent months have been spurred on by an unlikely soundtrack: classical musicians have rallied – with instruments in tow…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-19T08:32:07Z",
-      "url": "https://www.france24.com/en/france/20261219-music-can-bring-joy-to-the-struggle-the-paris-orchestra-powering-france-s-student-protests"
-    },
-    {
-      "id": "daec24ee5a6a3b37",
-      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
-      "snippet": "Israeli forces close 50 checkpoints and restrict movement across the territory, claiming unspecified 'security threats'.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T08:31:49Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss"
-    },
-    {
-      "id": "68181ab1376b9329",
-      "title": "Somali refugees in the US face deportation under new plans",
-      "snippet": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2026-12-19T08:27:11Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
-    },
-    {
-      "id": "d143750361500ba5",
-      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-      "snippet": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T08:11:10Z",
-      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss"
+      "published_at": "2026-12-19T08:46:08Z",
+      "url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
     },
     {
       "id": "d410dc53c1b59bf0",
@@ -1016,19 +1489,6 @@
       "published_at": "2026-12-19T07:53:41Z",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-181",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "e20f122fef7c22a9",
-      "title": "Trump White House accused of ‘bypassing Congress’ on Israel arms sale",
-      "snippet": "Senior Democrats say Trump administration waited until the holidays to push through nearly $7bn in weapons to Israel.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-19T07:49:57Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
     },
     {
       "id": "77eaa66e073d939c",
@@ -1057,18 +1517,6 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "c37139b02532bbea",
-      "title": "Live: New protests get under way across France amid fears of a repeat of October unrest",
-      "snippet": "Some 70,000 police officers were deployed across France on Saturday as authorities and shop owners braced for a new wave of protests that some organisers hope will become a “new October 17”, in…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-19T07:29:50Z",
-      "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
-    },
-    {
       "id": "835e7ea5f91616fe",
       "title": "US says thousands of Somali refugees could be deported",
       "snippet": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
@@ -1084,7 +1532,7 @@
     {
       "id": "17e5ba8e30e25afd",
       "title": "Viktor Orban weaved a repressive web of state surveillance in Hungary",
-      "snippet": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated him to become prime minister, and…",
+      "snippet": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on the opposition and Peter Magyar, who unseated him to become…",
       "source": "DW World",
       "category": "Conflict, Wars & Crises",
       "regions": [
@@ -1132,16 +1580,16 @@
       "url": "https://www.opendemocracy.net/weekly-email-191226"
     },
     {
-      "id": "3249056f23c0ac27",
-      "title": "Several dead and many missing after floods in Ecuador",
-      "snippet": "At least 11 people have died and about a dozen more are missing after severe floods in western Ecuador, rescue workers said. The intense downpour over Ecuador last week prompted the country’s…",
-      "source": "France24 World",
+      "id": "f9c4fa16bf6b1011",
+      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+      "snippet": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
+      "source": "BBC Europe",
       "category": "Conflict, Wars & Crises",
       "regions": [
-        "Americas"
+        "Europe"
       ],
-      "published_at": "2026-12-19T05:58:46Z",
-      "url": "https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"
+      "published_at": "2026-12-19T05:57:02Z",
+      "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo"
     },
     {
       "id": "8464167450874e0b",
@@ -1160,7 +1608,7 @@
       "id": "8aa683f14604d7f4",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
       "snippet": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "source": "BBC Europe",
+      "source": "BBC World",
       "category": "Conflict, Wars & Crises",
       "regions": [
         "Europe"
@@ -1247,20 +1695,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo"
     },
     {
-      "id": "9b3e000360e207d0",
-      "title": "US Representative accuses Trump of bypassing Congress over Israel, UAE arms sales",
-      "snippet": "US Representative accuses Trump of bypassing Congress over Israel, UAE arms sales US Representative and chair-elect of the House Foreign Affairs Committee Gregory Meeks has accused the Trump…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-19T03:26:17Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-representative-accuses-trump-bypassing-congress-over-israel-uae-arms",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "90823de47ca911aa",
       "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
       "snippet": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
@@ -1271,32 +1705,6 @@
       ],
       "published_at": "2026-12-19T03:10:23Z",
       "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
-    },
-    {
-      "id": "731d7fd238c9bf00",
-      "title": "At least 200 ships hit in Hormuz, 27 seafarers killed since Iran war started",
-      "snippet": "At least 200 ships hit in Hormuz, 27 seafarers killed since Iran war started At least 200 confirmed attacks have struck commercial vessels in and around the Strait of Hormuz since the start of the…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T02:58:44Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/least-200-ships-hit-hormuz-27-seafarers-killed-iran-war-started-report",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "d7a2c9366572c102",
-      "title": "Curtains effectively drawn on Nusseibeh's UN bid for now as members plan caretaker",
-      "snippet": "Curtains effectively drawn on Nusseibeh's UN bid for now as members plan caretaker Curtains have effectively been drawn, for now, on Emirati diplomat Lana Nusseibeh's bid to become United Nations…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T02:30:10Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/curtains-effectively-drawn-nusseibehs-un-bid-now-members-plan-caretaker",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "79a83412aa9663bb",
@@ -1333,6 +1741,18 @@
       ],
       "published_at": "2026-12-19T01:45:47Z",
       "url": "https://ictnews.org/news/new-mexico-advocates-commend-new-surface-water-rules"
+    },
+    {
+      "id": "00ff88b27345ab94",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "snippet": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T01:13:58Z",
+      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo"
     },
     {
       "id": "085f03d9c529f464",
@@ -1480,18 +1900,6 @@
       "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o"
     },
     {
-      "id": "9dbb9afc3c906c78",
-      "title": "UK PM wants to replace the unelected chamber with an elected Senate",
-      "snippet": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-18T23:00:36Z",
-      "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate"
-    },
-    {
       "id": "873b2b5eb879fe70",
       "title": "Georgia man sentenced to life in prison for murder of trans woman",
       "snippet": "A Georgia man convicted of killing a transgender woman may spend his life in jail for the crime.",
@@ -1526,54 +1934,6 @@
       ],
       "published_at": "2026-12-18T21:44:25Z",
       "url": "https://freedomhouse.org/expert/valerie-kirkpatrick"
-    },
-    {
-      "id": "79d34ee0ad343a8d",
-      "title": "Luigi Mangione sentenced to 35 years in prison over healthcare CEO killing",
-      "snippet": "A US court on Friday sentenced Luigi Mangione to 35 years of prison over the 2024 killing of UnitedHealthcare CEO Brian Thompson.",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-18T21:37:37Z",
-      "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
-    },
-    {
-      "id": "4aa03bf0935b1c6e",
-      "title": "The World This Year. 2026 Wrapped. 2027 Foretold.",
-      "snippet": "Gavin Lee presents the end of year Season Finale of The World This Week. 2026: Through the Looking Glass, and asks the panel of journalistic ‘fates’ for predictions in 2027.",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-18T21:27:08Z",
-      "url": "https://www.france24.com/en/tv-shows/the-world-this-week/20261218-the-world-this-year-2026-wrapped-2027-foretold"
-    },
-    {
-      "id": "4888f4a63224ab37",
-      "title": "Avengers: Doomsday cameos: every surprise hero who appears – spoilers",
-      "snippet": "Spoiler warning: Tony Stark, Tobey Maguire’s Spider-Man and Harrison Ford’s Red Hulk are among the surprise faces in Marvel’s new team-up. The post Avengers: Doomsday cameos: every surprise hero who…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-18T21:23:57Z",
-      "url": "https://www.thepinknews.com/2026/12/18/avengers-doomsday-post-credits-2026"
-    },
-    {
-      "id": "08c29f85830e3a11",
-      "title": "The Traitors 2027 start date, time and channel: everything we know about series 5",
-      "snippet": "Claudia Winkleman’s reality hit returns at 8pm on New Year’s Day, with five episodes in its first week. The post The Traitors 2027 start date, time and channel: everything we know about series 5…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-18T21:23:25Z",
-      "url": "https://www.thepinknews.com/2026/12/18/traitors-start-date-2027"
     },
     {
       "id": "9be027b41b6398be",
@@ -1612,18 +1972,6 @@
       "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods"
     },
     {
-      "id": "fde3e8fbe6972aa1",
-      "title": "French government passes 2027 budget after surviving all no-confidence votes",
-      "snippet": "French Prime Minister Sébastien Lecornu's government survived four final no-confidence motions on Friday, clearing the way for the adoption of the 2027 budget.",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-18T20:50:07Z",
-      "url": "https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes"
-    },
-    {
       "id": "564e280b52567c5f",
       "title": "JCC 2026: Carthage turns 60, between memory and new voices",
       "snippet": "In Tunis, the 37th Carthage Film Festival, which opened on 12 December, closes this Saturday 19 December. One hundred and sixty films from 43 countries were on the bill for the festival's 60th…",
@@ -1646,18 +1994,6 @@
       ],
       "published_at": "2026-12-18T20:45:06Z",
       "url": "https://www.them.us/culture/2026-memes-queer"
-    },
-    {
-      "id": "401dca7036263a9e",
-      "title": "Historic Paris department store BHV Marais enters liquidation process after failed talks",
-      "snippet": "Famed Paris department store BHV Marais is facing liquidation after talks over its future with investment fund Brookfield collapsed, its CEO said on Friday. The store is expected to remain open until…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-18T20:40:53Z",
-      "url": "https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks"
     },
     {
       "id": "3d4001b44b2cce47",
@@ -1981,6 +2317,18 @@
       "url": "http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp"
     },
     {
+      "id": "9f6c3ba1d92cf1c1",
+      "title": "Resisting data centers: A shared narrative among community organizers",
+      "snippet": "In this month's Undertones, we delve into a narrative shared by organizers who are activating local communities to defend their interests amid the data-center boom.",
+      "source": "Global Voices",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-18T18:37:30Z",
+      "url": "https://globalvoices.org/2026/12/18/resisting-data-centers-a-shared-narrative-among-community-organizers"
+    },
+    {
       "id": "6881398d76a4cb93",
       "title": "Honduras: América Latina y el Caribe: Análisis regional El Niño-Oscilación del Sur (ENOS) – a noviembre 2026",
       "snippet": "Countries: Honduras, Antigua and Barbuda, Barbados, Bolivia (Plurinational State of), Colombia, Costa Rica, Cuba, Dominica, Dominican Republic, Ecuador, El Salvador, Guatemala, Haiti, Jamaica…",
@@ -2185,7 +2533,7 @@
     {
       "id": "b23484d0e72bc82d",
       "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
-      "snippet": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb.",
+      "snippet": "German Foreign Minister Johann Wadephul held an eight-nation summit to discuss disruptions to freedom of navigation in the Black Sea, the Strait of Hormuz and the Bab el-Mandeb Strait.",
       "source": "DW World",
       "category": "Conflict, Wars & Crises",
       "regions": [
@@ -2268,18 +2616,6 @@
       "url": "https://reliefweb.int/report/haiti/haiti-ett-116-suivi-des-reponses-humanitaires-suite-aux-deplacements-lies-aux-violences-armees-port-au-prince-departement-de-louest"
     },
     {
-      "id": "5d2f0cabb739ddad",
-      "title": "Namibia: Sporting Bodies Map Out Ambitions for 2027",
-      "snippet": "[New Era] Namibia's sporting fraternity is looking to make significant strides in athlete development, international competitiveness and grassroots participation in 2027, with preparations for major…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T16:26:10Z",
-      "url": "https://allafrica.com/stories/202612180425.html"
-    },
-    {
       "id": "a9362a04766019c9",
       "title": "Nigeria: Ondo - Appeal Court Affirms Judgment Against Aiyedatiwa's Eligibility for 2028 Guber Poll",
       "snippet": "[This Day] Abuja -- The Court of Appeal in Abuja has affirmed the judgment of the Federal High Court, Akure, which held that Ondo State Governor, Lucky Aiyedatiwa, is not eligible for another term of…",
@@ -2352,18 +2688,6 @@
       "url": "https://allafrica.com/stories/202612180421.html"
     },
     {
-      "id": "c40d7d6b8694e1ea",
-      "title": "Uganda: Ending Political Corruption Is the First Step in Connecting the Dots",
-      "snippet": "[Nile Post] On December 9, the world commemorated International Anti-Corruption Day 2026 under the theme \"Connecting the Dots: Exposing the Links between Corruption and Crime\", as part of the United…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T16:22:05Z",
-      "url": "https://allafrica.com/stories/202612180420.html"
-    },
-    {
       "id": "a7884b28e744aba0",
       "title": "Uganda: Equity Group Surpasses 25 Million Customers, Uganda Accounts for 2.48 Million",
       "snippet": "[Nile Post] The financial services group achieved its 2026 customer target 17 days ahead of schedule, with Uganda contributing approximately 10 per cent of its total customer base.",
@@ -2400,43 +2724,6 @@
       "url": "https://allafrica.com/stories/202612180417.html"
     },
     {
-      "id": "be83cfb326aa7e67",
-      "title": "Africa: They Need a Runway",
-      "snippet": "[L'Express] Last week, Port Louis hosted the 18th U.S.-Africa Business Summit. Around 1,500 leaders attended, and billions in deals and development finance were announced. A Mauritian textile firm…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2026-12-18T16:20:11Z",
-      "url": "https://allafrica.com/stories/202612180416.html"
-    },
-    {
-      "id": "8541e0a3f2f52f6e",
-      "title": "Zimbabwe: Geo Pomona Driver Banned for Life After Journalist's Death",
-      "snippet": "[263Chat] A Geo Pomona tipper truck driver involved in a fatal road accident that claimed the life of a journalist has been banned from driving Class 2 vehicles for life after being convicted of…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T16:19:10Z",
-      "url": "https://allafrica.com/stories/202612180415.html"
-    },
-    {
-      "id": "d5bd5ad1412eab74",
-      "title": "Zimbabwe: Mimosa's 20-Year Future Hinges On North Hill Project",
-      "snippet": "[263Chat] The proposed development of the North Hill project could extend the lifespan of Zimbabwe's Mimosa Platinum Mine by another 12 years, offering a potential lifeline for the Zvishavane-based…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T16:18:18Z",
-      "url": "https://allafrica.com/stories/202612180414.html"
-    },
-    {
       "id": "ce72148e1eaee485",
       "title": "Zimbabwe: Zanu-PF Women's League Commissar in U.S.$70k Land Fraud Storm",
       "snippet": "[263Chat] ZANU-PF Women's League Commissar Maybe Mbowa has been arrested on allegations of defrauding a property developer of US$70,000 in a disputed land deal involving Whitecliffe, Harare.",
@@ -2463,18 +2750,6 @@
       "url": "https://allafrica.com/stories/202612180412.html"
     },
     {
-      "id": "4a742c3843553ea3",
-      "title": "West Africa: MFWA in 2026 - Changing Lives, Strengthening Democracy and Delivering Public Value",
-      "snippet": "[MFWA] An end-of-year message from our Executive DirectorDear Partners, Friends and Supporters,",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T16:16:02Z",
-      "url": "https://allafrica.com/stories/202612180411.html"
-    },
-    {
       "id": "c94f49d22688ab9a",
       "title": "Russia: Human Rights Lawyers and Activists Face Grave Charges",
       "snippet": "(Berlin, December 18, 2026) – Russian authorities are increasingly bringing grave criminal charges against lawyers and human rights defenders in retaliation for their legitimate work, Human Rights…",
@@ -2497,54 +2772,6 @@
       ],
       "published_at": "2026-12-18T15:53:50Z",
       "url": "http://www.africanews.com/2026/12/18/deaths-of-un-peacekeepers-prompt-calls-for-greater-accountability"
-    },
-    {
-      "id": "f92e149a85055384",
-      "title": "Ethiopia: Constitutional Amendments Strengthen Ethiopia's Multinational Unity - PSI Director General",
-      "snippet": "[ENA] Addis Ababa -- Ethiopia's constitutional amendments reinforce national unity while preserving the country's diverse identities, cultures and historical heritage, Policy Studies Institute (PSI)…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T15:53:03Z",
-      "url": "https://allafrica.com/stories/202612180408.html"
-    },
-    {
-      "id": "e9225ce1285fd3c7",
-      "title": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official",
-      "snippet": "[ENA] Addis Ababa -- Stronger African cooperation in technological innovation and entrepreneurship is essential to developing homegrown solutions, expanding regional markets and enabling start-ups to…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T15:52:09Z",
-      "url": "https://allafrica.com/stories/202612180407.html"
-    },
-    {
-      "id": "d72a5a3288c297e1",
-      "title": "Ethiopia: Tigray Caretaker Administration Making Progress in Development, Good Governance - Tdp Chair",
-      "snippet": "[ENA] Addis Ababa -- The caretaker administration in the Tigray Region is making encouraging progress in restoring peace, rebuilding public institutions and advancing development, Tigray Democratic…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T15:51:37Z",
-      "url": "https://allafrica.com/stories/202612180406.html"
-    },
-    {
-      "id": "4a716f34bcdda9ef",
-      "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
-      "snippet": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T15:51:17Z",
-      "url": "https://allafrica.com/stories/202612180405.html"
     },
     {
       "id": "ebb386b8eb608563",
@@ -3185,11 +3412,35 @@
       "url": "https://msmagazine.com/2026/12/18/ms-magazine-top-feminists-of-the-year-2026"
     },
     {
+      "id": "aa3605cad12537cd",
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "snippet": "The UN aid coordination office (OCHA) on Friday reported the death of an 11-day-old baby, who passed away from exposure to extreme cold in Gaza on 10 December – the second such child death so far…",
+      "source": "UN News - Humanitarian Aid",
+      "category": "Humanitarian, Famine & Health",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-18T12:00:00Z",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035"
+    },
+    {
+      "id": "63e8d607258fb591",
+      "title": "Lebanon warns of ‘vacuum we must avoid’ as UN peacekeepers prepare to leave",
+      "snippet": "UN peacekeepers will be allowed to keep clearing explosives and supporting the Lebanese Navy as they leave southern Lebanon over the coming year, after the Security Council voted on Friday to shape…",
+      "source": "UN News - Peace and Security",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-18T12:00:00Z",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169034"
+    },
+    {
       "id": "11edabb3cee62544",
       "title": "Internet Governance Forum closes with call for inclusive, accountable AI",
       "snippet": "With artificial intelligence transforming the digital landscape while billions of people remain offline, the Internet Governance Forum concluded in Nairobi on Friday with calls for more inclusive…",
-      "source": "UN News - All",
-      "category": "Conflict, Wars & Crises",
+      "source": "UN News - Economic Development",
+      "category": "Migration, Climate Justice & Global Economy",
       "regions": [
         "Africa"
       ],
@@ -3294,19 +3545,6 @@
       "url": "https://www.disabilityrightsuk.org/news/vote-us-we-need-your-support-my-favourite-voucher-codes-charity-poll"
     },
     {
-      "id": "248768bd0142c96c",
-      "title": "Epstein records bill becomes law as Congress overrides Trump’s veto",
-      "snippet": "A bill designed to force the release of more Jeffrey Epstein records became law Thursday as the Senate swiftly followed House action to easily override President Donald Trump's last-minute veto the…",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2026-12-18T11:08:10Z",
-      "url": "http://www.africanews.com/2026/12/18/epstein-records-bill-becomes-law-as-congress-overrides-trumps-veto"
-    },
-    {
       "id": "58ed8ca6aefb5010",
       "title": "Are Serbia and the EU turning a new page?",
       "snippet": "The European Union has pledged support and financial assistance to Serbia and urged a push for reforms. Amid a power change in Belgrade, is there a genuine shift in EU-Serbia relations?",
@@ -3343,6 +3581,78 @@
       "url": "https://19thnews.org/2026/12/do-you-need-testosterone-women-menopause"
     },
     {
+      "id": "368d26376f0d8267",
+      "title": "Somalia: Somali Parliament Speaker Accuses Kenyan Intelligence Chief of Backing Al-Shabaab",
+      "snippet": "[Shabelle] Mogadishu -- Somalia's parliamentary speaker has accused Kenya's intelligence chief, Noordin Haji, of supporting the al-Shabab militant group, amid escalating tensions in the country's…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:41:11Z",
+      "url": "https://allafrica.com/stories/202612180310.html"
+    },
+    {
+      "id": "55ab167a08490023",
+      "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
+      "snippet": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:37:56Z",
+      "url": "https://allafrica.com/stories/202612180292.html"
+    },
+    {
+      "id": "1d04a63fafc9c5c7",
+      "title": "Nigeria: Handshake - Palace Guard Suspended for 'Humiliating Emirate'",
+      "snippet": "[Daily Trust] The Jama'are Emirate Council in Bauchi State has suspended Abdullahi Mohammed Tafida, the Galadiman Dogarai, indefinitely, for actions described as violating the sanctity of the palace…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:35:05Z",
+      "url": "https://allafrica.com/stories/202612180289.html"
+    },
+    {
+      "id": "598f22a9f09b5ce6",
+      "title": "Mozambique: 3,000 Convicted Inmates to Be Covered By Electronic Bracelets in Pilot Phase",
+      "snippet": "[AIM] Maputo -- Mozambican Justice Minister, Mateus Saize, has announced the introduction of electronic monitoring bracelets into the country's prisons.",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:23:53Z",
+      "url": "https://allafrica.com/stories/202612180270.html"
+    },
+    {
+      "id": "066fcd42b6e194a4",
+      "title": "Nigeria: Affordability Concerns As Govt Pushes 5G Expansion - 4G Spectrum Exhausted",
+      "snippet": "[Daily Trust] The Nigerian Communications Commission (NCC) has said available spectrum for expanding fourth-generation (4G) mobile networks has been exhausted, making the expansion of…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:17:14Z",
+      "url": "https://allafrica.com/stories/202612180234.html"
+    },
+    {
+      "id": "9e6ad41db3b1b80f",
+      "title": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak",
+      "snippet": "[Africa Check] IN SHORT: A graphic circulating on Facebook claims that a poll by research firm Infotrak puts Wanjiru Wachira ahead of other candidates in the 2027 Nyandarua woman representative race…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:14:12Z",
+      "url": "https://allafrica.com/stories/202612180227.html"
+    },
+    {
       "id": "92bd92ee3a2cc0fe",
       "title": "“On the night of 6 October 2025, our lives changed dramatically”",
       "snippet": "– Godfrey Polepole, brother of abducted Tanzanian politician, Humphrey Polepole, on his search for answers My brother Humphrey was violently abducted from his home at Bahari Beach, in Tanzania, in…",
@@ -3353,6 +3663,30 @@
       ],
       "published_at": "2026-12-18T10:13:08Z",
       "url": "https://www.amnesty.org/en/latest/campaigns/2026/12/on-the-night-of-6-october-2025-our-lives-changed-dramatically"
+    },
+    {
+      "id": "2aa606c5b401a742",
+      "title": "Tanzania: Dar Reels From Heavy Rains",
+      "snippet": "[Daily News] Dar es Salaam -- Floods submerge homes, disrupt transport and force road closures",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:12:42Z",
+      "url": "https://allafrica.com/stories/202612180223.html"
+    },
+    {
+      "id": "36893564ff1c42a6",
+      "title": "Nigeria: No Evidence That Nigerian Presidential Hopeful Peter Obi's Campaign Photographer Called Ekiti State 'Dirty' or Its People 'Lazy'",
+      "snippet": "[Africa Check] No evidence that Nigerian presidential hopeful Peter Obi's campaign photographer called Ekiti state 'dirty' or its people 'lazy'",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:09:08Z",
+      "url": "https://allafrica.com/stories/202612180217.html"
     },
     {
       "id": "25d625f1e0522902",
@@ -3404,29 +3738,17 @@
       "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
     },
     {
-      "id": "a9fbebfd2eea4980",
-      "title": "Haiti police says 'reasserting control' in battle against gangs",
-      "snippet": "Haiti's police says it is \"reasserting control\" over areas that had been seized by the armed gangs that control large swaths of the capital Port-au-Prince",
-      "source": "Africanews",
+      "id": "d249b364e9a2633d",
+      "title": "Liberia: Six Months On, State Still Hasn't Handed Over Full Evidence in U.S.$19.2m Cocaine Case",
+      "snippet": "[Liberian Investigator] Published: December 18, 2026",
+      "source": "allAfrica",
       "category": "Conflict, Wars & Crises",
       "regions": [
         "Africa",
         "Americas"
       ],
-      "published_at": "2026-12-18T09:59:36Z",
-      "url": "http://www.africanews.com/2026/12/18/haiti-police-says-reasserting-control-in-battle-against-gangs"
-    },
-    {
-      "id": "25370235a2847445",
-      "title": "Nigeria’s repeated power grid failures hit businesses and households",
-      "snippet": "According to the African Development Bank, nearly 86 million Nigerians lack access to electricity, while a 2025 World Bank survey found that more than 80 per cent of businesses reported power outages.",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T09:57:28Z",
-      "url": "http://www.africanews.com/2026/12/18/nigerias-repeated-power-grid-failures-hit-businesses-and-households"
+      "published_at": "2026-12-18T09:54:00Z",
+      "url": "https://allafrica.com/stories/202612180193.html"
     },
     {
       "id": "5aa0efcb83da8041",
@@ -3537,6 +3859,19 @@
       "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf"
     },
     {
+      "id": "27018d7fc8305858",
+      "title": "North Africa: African Giants Collide As Al Ahly, Raja, USM Alger and CS Sfaxien Headline TotalEnergies CAF Confederation Cup Weekend",
+      "snippet": "[CAF] · Al Ahly and Raja Casablanca renew their continental rivalry in Cairo, while defending champions USM Alger face three-time winners CS Sfaxien",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Africa"
+      ],
+      "published_at": "2026-12-18T07:59:40Z",
+      "url": "https://allafrica.com/stories/202612180161.html"
+    },
+    {
       "id": "9f5114233f0f8bec",
       "title": "India mine explosion deaths rise as hopes fade of finding survivors",
       "snippet": "The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors.",
@@ -3596,6 +3931,18 @@
       ],
       "published_at": "2026-12-18T06:04:00Z",
       "url": "https://e360.yale.edu/digest/eskimo-curlew-extinct"
+    },
+    {
+      "id": "da82a681966080b2",
+      "title": "Digital repression in Latin America: ‘You don’t need to arrest everyone to make a whole community afraid to speak’",
+      "snippet": "How do authoritarian governments manufacture online support and silence dissent? Mariví Marín explores digital propaganda, cross-border coordination and the fight to protect online communities in…",
+      "source": "Global Voices",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-18T06:00:54Z",
+      "url": "https://globalvoices.org/2026/12/18/digital-repression-in-latin-america-you-dont-need-to-arrest-everyone-to-make-a-whole-community-afraid-to-speak"
     },
     {
       "id": "8f7a206530fdc315",
@@ -4345,6 +4692,18 @@
       "url": "https://www.hrw.org/news/2026/12/17/south-africa-top-court-rules-you-cannot-assume-consent"
     },
     {
+      "id": "8cb9335b9bc8ebfa",
+      "title": "The critical work of maintaining our justice systems",
+      "snippet": "To work toward a just world, we need to recognize justice as a critical element in our societies. We hope this spotlight helps that to happen.",
+      "source": "Global Voices",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-17T18:40:00Z",
+      "url": "https://globalvoices.org/2026/12/17/the-critical-work-of-maintaining-our-justice-systems"
+    },
+    {
       "id": "6e74ad8eb1c19742",
       "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
       "snippet": "Toxic chemicals in sewage sludge that farmers use as fertilizer have gotten into food. The extent of the problem is unclear, partly because federal regulators haven’t comprehensively measured the…",
@@ -4367,20 +4726,6 @@
       ],
       "published_at": "2026-12-17T18:08:22Z",
       "url": "https://www.advocate.com/politics/national/talbott-emergency-hearing-ana-reyes"
-    },
-    {
-      "id": "217ba6958809853c",
-      "title": "Air Force Officer Who Objected to Iran War After Minab Strike Granted Discharge",
-      "snippet": "The officer, Alejandro Muniz, said that the US’s massacre of children in Minab was his breaking point.",
-      "source": "Truthout",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-17T18:06:06Z",
-      "url": "https://truthout.org/articles/air-force-officer-who-objected-to-iran-war-after-minab-strike-granted-discharge",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "d2d64d097eeb0070",
@@ -4480,20 +4825,6 @@
       "url": "https://www.disabilitynewsservice.com/dwp-reports-early-signs-of-progress-with-key-employment-support-scheme"
     },
     {
-      "id": "befa625a5baf82ce",
-      "title": "Sanctions Are the US’s Silent Forever War",
-      "snippet": "The people of Iran are suffering as much from economic strangulation by the US government as from US and Israeli bombs.",
-      "source": "Truthout",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-17T17:26:27Z",
-      "url": "https://truthout.org/articles/sanctions-are-the-uss-silent-forever-war",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "805e898d1f6fbb1d",
       "title": "Campaign seeks to increase disabled election candidates in Wales to record numbers in May",
       "snippet": "A new campaign aims to boost the number of disabled people in elected office in Wales to record levels next spring. The Take Your Place campaign, launched this week ahead of May’s council and…",
@@ -4528,19 +4859,6 @@
       ],
       "published_at": "2026-12-17T17:23:49Z",
       "url": "https://www.them.us/culture/pillow-princess-power-bottom-gifts"
-    },
-    {
-      "id": "fe29a560bccf8a99",
-      "title": "AG Blanche Will Challenge Epstein Files Bill Following Veto Override Vote",
-      "snippet": "“The American people & survivors will get the answers they deserve,” one lawmaker said ahead of the vote.",
-      "source": "Truthout",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T17:02:14Z",
-      "url": "https://truthout.org/articles/house-votes-to-override-trump-veto-of-epstein-bill-measure-moves-to-the-senate",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "b9402cd89a20361e",
@@ -4589,326 +4907,6 @@
       ],
       "published_at": "2026-12-17T16:25:11Z",
       "url": "https://www.advocate.com/politics/national/ritchie-torres-equality-caucus-interview"
-    },
-    {
-      "id": "1c9948d336cf436c",
-      "title": "US Military Unlawfully Moved Troops to Civilian Areas During Iran War",
-      "snippet": "A new report says that decision likely violated both international humanitarian law and the US Law of War Manual.",
-      "source": "Truthout",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-17T16:17:52Z",
-      "url": "https://truthout.org/articles/us-military-unlawfully-moved-troops-to-civilian-areas-during-iran-war",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "1838746c29ce9299",
-      "title": "Indigenizing the Design Cannon: A Curator’s Bold Reclamation of Native American Visual Culture",
-      "snippet": "Indigenizing the Design Cannon: A Curator’s Bold Reclamation of Native American Visual Culture agnes Thu, 12/17/2026 - 11:03 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T16:03:05Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/indigenizing-design-cannon-curators-bold-reclamation"
-    },
-    {
-      "id": "71f51ebedaa28628",
-      "title": "Communication as Resistance",
-      "snippet": "Communication as Resistance tia.roberts Thu, 12/17/2026 - 10:56 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media Landscape December 2026 Read on Issuu Buy a copy Subscribe The…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:56:52Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/communication-resistance"
-    },
-    {
-      "id": "5fa76d9749eedb1e",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "snippet": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "source": "BBC Middle East",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T15:55:52Z",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
-    },
-    {
-      "id": "691d2b400a5a243a",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "snippet": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-      "source": "BBC Europe",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-17T15:54:00Z",
-      "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o"
-    },
-    {
-      "id": "b1deca11d04e2c47",
-      "title": "Indigenous Media Begins with Community",
-      "snippet": "Indigenous Media Begins with Community tia.roberts Thu, 12/17/2026 - 10:52 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media Landscape December 2026 Read on Issuu Buy a copy…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:52:31Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/indigenous-media-begins-community"
-    },
-    {
-      "id": "21f02960b130b13a",
-      "title": "What does Ohio’s ban on ‘female nipples’ mean for people who’ve had top surgery?",
-      "snippet": "This story originally appeared on Them . Transgender Ohioans might face new scrutiny under the state’s newly-passed “ drag ban ,” which could have far wider implications beyond restricting on-stage…",
-      "source": "Advocate",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:52:15Z",
-      "url": "https://www.advocate.com/politics/states/ohio-drag-ban-nipple-provision"
-    },
-    {
-      "id": "4df7670aacbfa0f4",
-      "title": "Google Backed Down Against an Organized Movement. Coerced AI Is Not Inevitable.",
-      "snippet": "This win is a first step in wresting back the control Big Tech has over our schools.",
-      "source": "Truthout",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:51:17Z",
-      "url": "https://truthout.org/articles/google-backed-down-against-an-organized-movement-coerced-ai-is-not-inevitable",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "2eed4bd13d121d70",
-      "title": "Cyber attack chaos, rogue AI and boosterism: 2026 in UK tech policy",
-      "snippet": "Despite existential fears, outages and worker surveillance, Starmer and Burnham sought to push AI into every corner of UK life",
-      "source": "openDemocracy",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-17T15:50:06Z",
-      "url": "https://www.opendemocracy.net/cyber-attack-chaos-rogue-ai-and-boosterism-2026-in-uk-tech-policy"
-    },
-    {
-      "id": "fea0577fdfcaf058",
-      "title": "Indigenous Communication System Keeps Remote Indigenous Communities Connected in Nepal",
-      "snippet": "Indigenous Communication System Keeps Remote Indigenous Communities Connected in Nepal tia.roberts Thu, 12/17/2026 - 10:47 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T15:47:29Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/indigenous-communication-system-keeps-remote-indigenous"
-    },
-    {
-      "id": "78bd57ca26f07191",
-      "title": "Indigenous Communities Are Shaping the Future of Indigenous Media",
-      "snippet": "Indigenous Communities Are Shaping the Future of Indigenous Media tia.roberts Thu, 12/17/2026 - 10:42 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media Landscape December 2026…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:42:52Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/indigenous-communities-are-shaping-future-indigenous-media"
-    },
-    {
-      "id": "c9543702918ef3c6",
-      "title": "Sovereignty in Narrative: Our Voices, Our Infrastructures",
-      "snippet": "Sovereignty in Narrative: Our Voices, Our Infrastructures tia.roberts Thu, 12/17/2026 - 10:39 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media Landscape December 2026 Read on…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:39:53Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/sovereignty-narrative-our-voices-our-infrastructures"
-    },
-    {
-      "id": "050843852786e279",
-      "title": "Weaving the Word: The Journey of a Wayuu Journalist",
-      "snippet": "Weaving the Word: The Journey of a Wayuu Journalist tia.roberts Thu, 12/17/2026 - 10:35 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media Landscape December 2026 Read on Issuu…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:35:14Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/weaving-word-journey-wayuu-journalist"
-    },
-    {
-      "id": "fc7fa63f38de0565",
-      "title": "Good News for Children in 2026",
-      "snippet": "Click to expand Image Children take their final examinations at a school in Luanshya, Zambia, November 11, 2026. © 2026 Xinhua/Shutterstock Every year, Human Rights Watch takes stock of some of the…",
-      "source": "Human Rights Watch",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-17T15:30:28Z",
-      "url": "https://www.hrw.org/news/2026/12/17/good-news-for-children-in-2026"
-    },
-    {
-      "id": "1e2b3e3ddf05159b",
-      "title": "Redfern Reckoning: Lily Shearer on Subverting the Colonial Gaze for the Stage",
-      "snippet": "Redfern Reckoning: Lily Shearer on Subverting the Colonial Gaze for the Stage tia.roberts Thu, 12/17/2026 - 10:28 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media Landscape…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:28:46Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/redfern-reckoning-lily-shearer-subverting-colonial-gaze"
-    },
-    {
-      "id": "98751f5f098bf3d1",
-      "title": "Disseminating Human Rights Core Principles in Baringo, Kenya",
-      "snippet": "Disseminating Human Rights Core Principles in Baringo, Kenya tia.roberts Thu, 12/17/2026 - 10:25 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media Landscape December 2026 Read…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-17T15:25:22Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/disseminating-human-rights-core-principles-baringo-kenya"
-    },
-    {
-      "id": "cb62781a3dee9e31",
-      "title": "MSF transitions activities to support sustainable care in Baalbek-Hermel",
-      "snippet": "In Baalbek-Hermel governorate, Lebanon, MSF has closed two long-running clinics. We are now working to open a new paediatric ward at Baalbek Governmental hospital.",
-      "source": "MSF International",
-      "category": "Humanitarian, Famine & Health",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T15:24:30Z",
-      "url": "https://www.msf.org/msf-transitions-activities-support-sustainable-care-baalbek-hermel"
-    },
-    {
-      "id": "83d834d7fa68792a",
-      "title": "Sri Lanka must deliver justice for Lasantha Wickrematunge as murder probe reopens",
-      "snippet": "New York, December 14, 2026—The Committee to Protect Journalists welcomes Sri Lanka’s decision to restart investigations into the January 2009 murder of The Sunday Leader editor Lasantha…",
-      "source": "Committee to Protect Journalists",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T15:13:23Z",
-      "url": "https://cpj.org/2026/12/sri-lanka-must-deliver-justice-for-lasantha-wickrematunge-as-murder-probe-reopens"
-    },
-    {
-      "id": "3febc2b8da4847df",
-      "title": "Walking Together: Indigenous Women Forging Paths Toward International Advocacy and Justice",
-      "snippet": "Walking Together: Indigenous Women Forging Paths Toward International Advocacy and Justice tia.roberts Thu, 12/17/2026 - 10:10 CSQ Issue 50-4 Our Visions, Our Voices, Our Futures: Reshaping the Media…",
-      "source": "Cultural Survival",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:10:46Z",
-      "url": "https://www.culturalsurvival.org/publications/cultural-survival-quarterly/walking-together-indigenous-women-forging-paths-toward"
-    },
-    {
-      "id": "d29b74e3b4d6b66a",
-      "title": "UN secretary general: why the deadlock over the top job matters for the world",
-      "snippet": "The UN security council is at loggerheads over the two leading candidates.",
-      "source": "The Conversation Global",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T15:07:11Z",
-      "url": "https://theconversation.com/un-secretary-general-why-the-deadlock-over-the-top-job-matters-for-the-world-299382"
-    },
-    {
-      "id": "baf8652ce2098e68",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "snippet": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "source": "BBC Europe",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Americas"
-      ],
-      "published_at": "2026-12-17T14:55:05Z",
-      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
-    },
-    {
-      "id": "3c162be16fcd2333",
-      "title": "ECB raises interest rates again amid Iran war energy inflation",
-      "snippet": "The European Central Bank has raised its benchmark interest rates for the eurozone for the third time in 2026. It cited the \"energy shock that started in March\" amid the outbreak of conflict between…",
-      "source": "DW World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T14:54:00Z",
-      "url": "https://www.dw.com/en/ecb-raises-interest-rates-again-amid-iran-war-energy-inflation/a-80254905?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-      "id": "8a71c97a46fc617a",
-      "title": "UCLA Students Defend Divestment Bylaws for $10 Million Student Council Budget",
-      "snippet": "Administrators are attempting to remove bylaws related to divestment from companies with ties to the Israeli military.",
-      "source": "Truthout",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T14:46:39Z",
-      "url": "https://truthout.org/articles/ucla-students-defend-divestment-bylaws-for-10-million-student-council-budget",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "b652f722934ad770",
-      "title": "How I helped Anthony Joshua build the stamina to go 12 rounds with Tyson Fury",
-      "snippet": "A sport scientist who worked with Joshua reveals the challenge of building the stamina to sustain 12 rounds without sacrificing his knockout power.",
-      "source": "The Conversation Global",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T14:42:34Z",
-      "url": "https://theconversation.com/how-i-helped-anthony-joshua-build-the-stamina-to-go-12-rounds-with-tyson-fury-299324"
-    },
-    {
-      "id": "b5767b6830ff246f",
-      "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
-      "snippet": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "source": "BBC Middle East",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T14:42:20Z",
-      "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
-    },
-    {
-      "id": "b504a67ae9469fcd",
-      "title": "Brazil Passes Crucial Law Stepping Up Digital Competition",
-      "snippet": "Brazil has just passed a powerful new Digital Markets law to rein in Big Tech ( PL 4675/2025 ). The new law will help ensure that digital markets are competitive, with more options for consumers and…",
-      "source": "EFF Deeplinks",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T14:36:13Z",
-      "url": "https://www.eff.org/deeplinks/2026/12/brazil-passes-crucial-law-stepping-digital-competition"
     }
   ]
 }
