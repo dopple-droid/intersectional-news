@@ -1,7 +1,366 @@
 {
-  "generated_at": "2026-12-18T22:59:36Z",
+  "generated_at": "2026-12-19T01:58:42Z",
   "item_count": 400,
   "items": [
+    {
+      "id": "0ff3586e96fc9fac",
+      "title": "New Mexico advocates commend new surface water rules",
+      "snippet": "'These new rules provide strong safeguards for New Mexico communities, Tribal waters, acequias, wildlife habitat, and the outdoor recreation economy; and guard against the degradation and pollution…",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T01:45:47Z",
+      "url": "https://ictnews.org/news/new-mexico-advocates-commend-new-surface-water-rules"
+    },
+    {
+      "id": "1a34161f0b551d22",
+      "title": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp",
+      "snippet": "Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp Two people were killed and several others wounded in an Israeli air attack that targeted a house in the Maghazi refugee…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T01:35:00Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-israeli-airstrike-gazas-maghazi-refugee-camp",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "98aaa4efce2b9897",
+      "title": "Belgian inmates stage prison break worthy of cinema",
+      "snippet": "Two prisoners escaped from Mons prison in Belgium after cutting through their cell bars.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T01:34:42Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss"
+    },
+    {
+      "id": "6a390f97b26ca6d2",
+      "title": "IRGC says ship-to-ship transfers to face 'decisive measures', two tankers hit mines",
+      "snippet": "IRGC says ship-to-ship transfers to face 'decisive measures', two tankers hit mines The Islamic Revolutionary Guard Corps (IRGC) Navy has warned that vessels engaging in ship-to-ship transfers of…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T01:30:54Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-ship-ship-transfers-face-decisive-measures-two-tankers-hit",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "219c01ed621f34f9",
+      "title": "Iran says US continues to arm insurgents, 500 weapons seized",
+      "snippet": "Iran says US continues to arm insurgents, 500 weapons seized The United States continues to arm insurgents in Iran, according to Iran's state broadcaster, Islamic Republic of Iran Broadcasting. In a…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-19T01:09:10Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-continues-arm-insurgents-500-weapons-seized",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "2fed64932d463867",
+      "title": "Death toll from mudslide in Peruvian Andes rises to 21",
+      "snippet": "Rescue teams are searching for 11 people still missing after a torrent of mud and rock swept through Huancavelica.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T01:08:07Z",
+      "url": "https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss"
+    },
+    {
+      "id": "d55555420e980f27",
+      "title": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "snippet": "Trump threatens to pull US troops in meeting with South Korean leader",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T00:52:41Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss"
+    },
+    {
+      "id": "8f922c9706e37d08",
+      "title": "Chile firefighters, forestry workers get long jail terms for fatal arson",
+      "snippet": "Defendants receive 21 to 38 years in prison for starting wildfires that killed 138 people in 2024.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T00:43:17Z",
+      "url": "https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss"
+    },
+    {
+      "id": "90d319ba96304e5e",
+      "title": "Tehran denies links to two Iranians sentenced to prison in UK for spying",
+      "snippet": "Tehran denies links to two Iranians sentenced to prison in UK for spying Iran's embassy in London has said that \"no substantiated link\" existed between the Iranian government and the activities of…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK",
+        "Middle East"
+      ],
+      "published_at": "2026-12-19T00:40:34Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tehran-denies-links-two-iranians-sentenced-prison-uk-spying",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "085f03d9c529f464",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "snippet": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T00:33:50Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o"
+    },
+    {
+      "id": "fdb40df619005682",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "snippet": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+      "source": "BBC Africa",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-19T00:28:59Z",
+      "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo"
+    },
+    {
+      "id": "76721b2a4c9e9bb4",
+      "title": "Charting Self-Discovery Through Activism, Celebrating Inconvenient Women, Rescuing Democracy, and Reclaiming Our Power: Welcome Back to the Ms. Book Club",
+      "snippet": "This newest season of Ms. Book Club celebrates changemakers, big and small, showing our communities how we can continue to show up for one another. The Fall Edition welcomes four leading experts in…",
+      "source": "Ms. Magazine",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T00:23:08Z",
+      "url": "https://msmagazine.com/2026/12/18/charting-self-discovery-through-activism-celebrating-inconvenient-women-rescuing-democracy-and-reclaiming-our-power-welcome-back-to-the-ms-book-club"
+    },
+    {
+      "id": "7cf8e045a6bc9ca9",
+      "title": "Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
+      "snippet": "Luigi Mangione has been sentenced to more than 35 years in federal prison for stalking and killing UnitedHealthcare CEO.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T00:22:17Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss"
+    },
+    {
+      "id": "21ee42b935e10e33",
+      "title": "Need Congress to pass defence bill to finish 'the job with Iran', Trump says",
+      "snippet": "Need Congress to pass defence bill to finish 'the job with Iran', Trump says US President Donald Trump has said he needs Congress to pass a defence bill that would allow his administration to…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-19T00:16:55Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/need-congress-pass-defence-bill-finish-job-iran-trump-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "9e005033d2ec7bd8",
+      "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+      "snippet": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T00:16:22Z",
+      "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o"
+    },
+    {
+      "id": "77f765b466d373f1",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "snippet": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-19T00:12:39Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
+    },
+    {
+      "id": "e90983414c28cefa",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "snippet": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-19T00:01:55Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo"
+    },
+    {
+      "id": "58c32d1bb870c03d",
+      "title": "Iran war live: Tehran accuses US of arming dissidents, seizes weapons",
+      "snippet": "Iran claims the US continues to arm dissidents, saying nearly 500 smuggled weapons have been seized in a month.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-19T00:00:00Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss"
+    },
+    {
+      "id": "51fde72c3264529b",
+      "title": "Elizabeth Holmes seeks release, citing unearthed Theranos data",
+      "snippet": "Theranos founder Elizabeth Holmes is asking to vacate her fraud conviction and be released from prison, citing newly obtained files that are allegedly key to her defense.",
+      "source": "Advocate",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-18T23:56:01Z",
+      "url": "https://www.advocate.com/news/elizabeth-holmes-fights-fraud-conviction"
+    },
+    {
+      "id": "aee4fdf4dce9c8c1",
+      "title": "Canada’s commitment to international law stops at Palestine",
+      "snippet": "A new tribunal report lays bare the extent of Canadian complicity in Israel's crimes, past and present.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-18T23:55:31Z",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss"
+    },
+    {
+      "id": "dc112db3445e342c",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "snippet": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-18T23:54:54Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
+    },
+    {
+      "id": "7f66b8e515fb737f",
+      "title": "Sara Duterte’s impeachment is no victory for Philippine democracy",
+      "snippet": "The battle for the presidency in 2028 has taken precedence over the fight against corruption.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-18T23:54:45Z",
+      "url": "https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss"
+    },
+    {
+      "id": "9358f3df794c0620",
+      "title": "In Italy, a new generation of peace activists pushes back as European countries rearm",
+      "snippet": "As Europe rearms in response to Russia's war in Ukraine, a new generation of Italian peace activists is declaring its refusal to fight, urging young men to become conscientious objectors.",
+      "source": "NPR World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-18T23:51:57Z",
+      "url": "https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm"
+    },
+    {
+      "id": "adfb16f60b5d64ea",
+      "title": "Seattle sweeps gayborhood park, displacing 'trans refugees'",
+      "snippet": "Seattle police just restarted sweeps of homeless camps heavily populated by transgender individuals. Now, many people already driven from their homes and communities are again struggling to find a…",
+      "source": "Advocate",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-18T23:32:18Z",
+      "url": "https://www.advocate.com/transgender/seattle-homeless-sweeps"
+    },
+    {
+      "id": "ae5c3b27164c6092",
+      "title": "Advocate NL 12/18/26",
+      "snippet": "“In eight years of writing for The Advocate , I don’t think I’ve ever smiled wider while typing an opening line: Goodbye, Mike Johnson,” John Casey writes in an opinion piece.",
+      "source": "Advocate",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-18T23:31:54Z",
+      "url": "https://www.advocate.com/newsletter/advocate-nl-12-18-26"
+    },
+    {
+      "id": "40461f6e91f9d2c1",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "snippet": "Attacks take place in two waves near the Romanian port of Sulina, close to the Ukrainian border.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-18T23:24:58Z",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss"
+    },
+    {
+      "id": "043652fe8c55f9b8",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "snippet": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-18T23:01:59Z",
+      "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o"
+    },
+    {
+      "id": "9dbb9afc3c906c78",
+      "title": "UK PM wants to replace the unelected chamber with an elected Senate",
+      "snippet": "Britain cannot be a museum state. Prime minister Andy Burnham defends his plan to scrap one the country's oldest institutions, the House of Lords in a ten year plan. The King has intervened, with…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK"
+      ],
+      "published_at": "2026-12-18T23:00:36Z",
+      "url": "https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate"
+    },
+    {
+      "id": "3dbb114480dd95ec",
+      "title": "Mourners honour Brooklyn subway station assault victim “Jacky”",
+      "snippet": "Mourners gathered at a Brooklyn funeral home to remember \"Jacky\" Liang Jie Cai, Chinese chef killed in a subway assault.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-18T22:59:22Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss"
+    },
     {
       "id": "06e7d3c2ef452c30",
       "title": "Cuba’s GDP collapses, US imposes new sanctions: What we know",
@@ -13,18 +372,6 @@
       ],
       "published_at": "2026-12-18T22:43:57Z",
       "url": "https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss"
-    },
-    {
-      "id": "dc112db3445e342c",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "snippet": "The sentence followed an emotional day in court where Brian Thompson's family detailed their heartbreak and Mangione offered a detailed apology in the targeted killing.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-18T22:41:40Z",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo"
     },
     {
       "id": "4413670d21cdfaa5",
@@ -74,6 +421,18 @@
       ],
       "published_at": "2026-12-18T22:14:40Z",
       "url": "https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss"
+    },
+    {
+      "id": "13e30c2f504973fa",
+      "title": "Divided Arizona Utility Regulators Pass Major Rate Increase Requested by Arizona Public Service",
+      "snippet": "PHOENIX—The Arizona Corporation Commission voted Thursday to allow Arizona Public Service to raise the rates it charges its roughly 1.4 million customers and granted the utility the ability to…",
+      "source": "Inside Climate News",
+      "category": "Migration, Climate Justice & Global Economy",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-18T22:11:38Z",
+      "url": "https://insideclimatenews.org/news/18122026/arizona-utility-major-rate-increase"
     },
     {
       "id": "47451513f484f226",
@@ -439,18 +798,6 @@
       ],
       "published_at": "2026-12-18T20:36:31Z",
       "url": "https://allafrica.com/stories/202612180472.html"
-    },
-    {
-      "id": "085f03d9c529f464",
-      "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-      "snippet": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-18T20:23:54Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o"
     },
     {
       "id": "05ce3121d2b00cb4",
@@ -1068,31 +1415,6 @@
       "url": "http://www.africanews.com/2026/12/18/iran-says-it-will-not-yield-to-us-economic-pressure"
     },
     {
-      "id": "eb137fd8d0cb5450",
-      "title": "Protesters rally outside Israeli Embassy in Kathmandu",
-      "snippet": "Protesters gathered outside Israel’s embassy in Kathmandu after an Israeli artillery strike killed four Nepalese troops.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-18T18:46:43Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss"
-    },
-    {
-      "id": "f6aed84f341b0430",
-      "title": "Q&A: US envoy Tom Barrack discusses Iraq’s disarmament plan with Al Jazeera",
-      "snippet": "Special envoy to Iraq and Syria says US seeks to 'encourage, assist and usher, not to control' Iraqi government.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-18T18:45:27Z",
-      "url": "https://www.aljazeera.com/news/2026/12/18/qa-us-envoy-tom-barrack-discusses-iraqs-disarmament-plan-with-al-jazeera?traffic_source=rss"
-    },
-    {
       "id": "04dfb18a4d2e2c0f",
       "title": "Returning refugee doctor shocked by impact of aid cuts on Kenyan camp",
       "snippet": "Kenya’s Kakuma refugee camp is one of the largest in the country. Elijah Ajang Bul lived here as a child after fleeing civil war in Sudan. His sister died of cholera and Bul vowed to become a doctor…",
@@ -1195,18 +1517,6 @@
       "published_at": "2026-12-18T18:26:50Z",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "95e3e9b94f1fdcfb",
-      "title": "Israeli military to remain in Gaza ‘a very long time’: Eisenkot",
-      "snippet": "New government to keep troops in the war-torn enclave until objectives, including destruction of Hamas, have been met.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-18T18:23:18Z",
-      "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot?traffic_source=rss"
     },
     {
       "id": "c7b9fa9ac0bf364b",
@@ -1349,18 +1659,6 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "bcabfddf8c4ed4cb",
-      "title": "US farm bill passes Senate, heads to Trump for signature",
-      "snippet": "Farm bill passage ends years of gridlock, securing agricultural safety nets and new opportunities for US farmers.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-18T17:58:07Z",
-      "url": "https://www.aljazeera.com/economy/2026/12/18/us-farm-bill-passes-senate-heads-to-trump-for-signature?traffic_source=rss"
-    },
-    {
       "id": "b620eccb880ab9f7",
       "title": "Ecuador: Latinoamérica y El Caribe Resumen de Situación Semanal al 18 de diciembre 2026",
       "snippet": "Countries: Ecuador, Aruba (The Netherlands), Barbados, Bonaire, Saint Eustatius and Saba (The Netherlands), Curaçao (The Netherlands), Dominica, Haiti, Paraguay, Peru, Saint Lucia, Trinidad and…",
@@ -1397,18 +1695,6 @@
       ],
       "published_at": "2026-12-18T17:45:52Z",
       "url": "http://www.africanews.com/2026/12/18/kenyan-court-convicts-six-iranians-in-62-million-meth-trafficking-case"
-    },
-    {
-      "id": "dcd71c5ab56a3e46",
-      "title": "Jerusalem Daily: Gaza baby dies from extreme cold",
-      "snippet": "A 33-day-old Palestinian baby dies from extreme cold in Gaza.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-18T17:38:45Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/jerusalem-daily-gaza-baby-dies-from-extreme-cold?traffic_source=rss"
     },
     {
       "id": "b23484d0e72bc82d",
@@ -1461,30 +1747,6 @@
       "published_at": "2026-12-18T17:07:45Z",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iraqi-prime-minister-says-no-place-factions-state-forces-take-jurf-al",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "97ed4ba79b9beac3",
-      "title": "Belgian forgery investigators seize thousands of artworks",
-      "snippet": "Investigation focuses on counterfeits of works by Pablo Picasso, Claude Monet and Salvador Dali, among others.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-18T17:04:16Z",
-      "url": "https://www.aljazeera.com/news/2026/12/18/belgian-forgery-investigators-seize-thousands-of-artworks?traffic_source=rss"
-    },
-    {
-      "id": "8d225e30d8116971",
-      "title": "Shootout in Glenville: Uncovered",
-      "snippet": "USA: Cleveland students probe a deadly 1968 shootout, uncover racism and injustice, and become activists for truth.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-18T17:00:00Z",
-      "url": "https://www.aljazeera.com/video/featured-documentaries/2026/12/18/shootout-in-glenville-uncovered?traffic_source=rss"
     },
     {
       "id": "9e81fbc050a899dc",
@@ -1546,30 +1808,6 @@
       "published_at": "2026-12-18T16:40:44Z",
       "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strike-kills-two-children-gaza-infant-dies-cold",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "00fb800999bdfc43",
-      "title": "Israel returns Palestinian teenagers’ bodies after months of withholding",
-      "snippet": "Palestinian families in the occupied West Bank have buried two teenagers after Israel returned their bodies.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-18T16:35:11Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-israel-returns-bodies-palestinian-teenagers-west-bank?traffic_source=rss"
-    },
-    {
-      "id": "9842163666aed057",
-      "title": "UK mosques warned to stay vigilant after bomb threats: What we know",
-      "snippet": "Counterterrorism police said emails had “clearly been designed to cause great fear and alarm\".",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-18T16:34:30Z",
-      "url": "https://www.aljazeera.com/news/2026/12/18/uk-mosques-warned-to-stay-vigilant-after-bomb-threats-what-we-know?traffic_source=rss"
     },
     {
       "id": "ea5cb1a0056d5dee",
@@ -1691,18 +1929,6 @@
       ],
       "published_at": "2026-12-18T16:17:44Z",
       "url": "https://allafrica.com/stories/202612180413.html"
-    },
-    {
-      "id": "3d1d4f0f46a79f76",
-      "title": "Russian strike sets wooden Ukrainian church ablaze",
-      "snippet": "Footage shows a wooden Cossack-style church engulfed in flames in Zaporizhzhia, Ukraine, after a Russian strike.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-18T16:17:39Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_russian-strike-sets-ukrainian-church-ablaze-181226?traffic_source=rss"
     },
     {
       "id": "270910288d006dc4",
@@ -1937,20 +2163,6 @@
       "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures"
     },
     {
-      "id": "eb76c1b465412873",
-      "title": "Reform UK MP backs Lana Nusseibeh and condemns British opposition to her UN candidacy",
-      "snippet": "Reform UK MP backs Lana Nusseibeh and condemns British opposition to her UN candidacy Submitted by Imran Mulla on Fri, 12/18/2026 - 14:30 Reform, led by Nigel Farage, has established close ties with…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Middle East"
-      ],
-      "published_at": "2026-12-18T15:34:22Z",
-      "url": "https://www.middleeasteye.net/news/reform-uk-mp-backs-lana-nusseibeh-and-condemns-britains-opposition-her-candidacy",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "559fef4e5d245f99",
       "title": "Should you let Muse do your Christmas shopping?",
       "snippet": "Think twice before gifting the tech bros all of your personal data this Christmas.",
@@ -2024,45 +2236,6 @@
       "url": "https://reliefweb.int/map/paraguay/paraguay-recent-floods-dg-echo-daily-map-18122026"
     },
     {
-      "id": "c59f5882509d4efc",
-      "title": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning",
-      "snippet": "Eisenkot is Israel's quick rebrand to avoid a deeper reckoning Submitted by Tom Blackburn on Wed, 12/16/2026 - 17:24 The new Israeli prime minister's tenure has already been marred by the slaughter…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-18T15:14:22Z",
-      "url": "https://www.middleeasteye.net/opinion/eisenkot-israels-quick-rebrand-avoid-deeper-reckoning",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "aad0d48a3acf4483",
-      "title": "Houthis claim string of strikes on Saudi Arabia and Yemen",
-      "snippet": "Houthis claim string of strikes on Saudi Arabia and Yemen The Houthis have claimed five attacks on sites in Saudi Arabia and Yemen. The group's military spokesman, Yahya Saree, said in a statement…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-18T15:14:02Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-claim-string-strikes-saudi-arabia-and-yemen",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "0610410c5f2376a2",
-      "title": "UAE appoints envoy to Somaliland as Israel includes it on tourist visa list",
-      "snippet": "UAE appoints envoy to Somaliland as Israel includes it on tourist visa list Submitted by Oscar Rickett on Fri, 12/18/2026 - 13:42 Abu Dhabi and Israel are both strengthening ties to the breakaway…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-18T15:07:55Z",
-      "url": "https://www.middleeasteye.net/news/uae-appoints-envoy-somaliland-israel-includes-it-tourist-visa-list",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "3ccd3ad6854849f3",
       "title": "Anti-trans Alabama governor-elect Tommy Tuberville was the lone senator to vote against releasing more Epstein files",
       "snippet": "This story originally appeared on Them . When it came to not releasing the Epstein files, Tommy Tuberville stood alone in the Senate.",
@@ -2085,19 +2258,6 @@
       ],
       "published_at": "2026-12-18T15:07:33Z",
       "url": "https://www.them.us/politics/tommy-tuberville-epstein-files"
-    },
-    {
-      "id": "196a08026cd1b896",
-      "title": "Israel detains elderly woman returning to Gaza and denies her cancer treatment",
-      "snippet": "Israel detains elderly woman returning to Gaza and denies her cancer treatment Israeli authorities have held a terminally ill 60-year-old Palestinian woman in custody for nearly two months, denying…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-18T15:07:04Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-detains-elderly-woman-returning-gaza-and-denies-her-cancer",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "e466a91056c16c55",
@@ -2661,18 +2821,6 @@
       ],
       "published_at": "2026-12-18T12:30:26Z",
       "url": "https://www.france24.com/en/tv-shows/the-observers/20261218-houthi-rebels-tighten-siege-yemen-taiz"
-    },
-    {
-      "id": "ea5ff3beb26fad23",
-      "title": "A cultural stroll through Paris with rapper Oli and mentalist Charlie Haid",
-      "snippet": "He's best known for his rhymes, his flow and his chart-topping success in Bigflo and Oli. At 30 years old, French rapper Oli is revealing another side of his personality in the form of an \"Imaginary…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-18T12:28:33Z",
-      "url": "https://www.france24.com/en/tv-shows/paris-des-arts/20261218-a-cultural-stroll-through-paris-with-rapper-oli-and-mentalist-charlie-haid"
     },
     {
       "id": "001fba55c6324001",
@@ -3499,18 +3647,6 @@
       ],
       "published_at": "2026-12-18T00:17:57Z",
       "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo"
-    },
-    {
-      "id": "52b21c7294e5f24e",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "snippet": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-18T00:02:50Z",
-      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o"
     },
     {
       "id": "be0940eac0e4746f",
@@ -4778,141 +4914,6 @@
       ],
       "published_at": "2026-12-17T14:03:48Z",
       "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go"
-    },
-    {
-      "id": "2e85a632de2c8e3e",
-      "title": "Closing the Book on a Tough Year for Rooftop Solar",
-      "snippet": "For many rooftop solar companies, the best thing about 2026 is that it’s almost over. Tariffs, rising interest rates and a phaseout of tax credits have combined to make this year the worst of this…",
-      "source": "Inside Climate News",
-      "category": "Migration, Climate Justice & Global Economy",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T14:00:00Z",
-      "url": "https://insideclimatenews.org/news/17122026/inside-clean-energy-rooftop-solar-tough-year"
-    },
-    {
-      "id": "a49271a1213885aa",
-      "title": "Saudi Arabia: Authorities continue to execute people for alleged crimes committed as children, as Shia minority bears brunt",
-      "snippet": "Despite promises to end the practice, Saudi Arabia continues to impose the death penalty and execute people for crimes that they allegedly committed as children, following grossly unfair trials…",
-      "source": "Amnesty International",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T13:57:59Z",
-      "url": "https://www.amnesty.org/en/latest/news/2026/12/saudi-arabia-authorities-continue-to-execute-people-for-alleged-crimes-committed-as-children"
-    },
-    {
-      "id": "6eb6dae252fc68e4",
-      "title": "\"Trump Just Turned Your 401k Into His Donors' Bailout\": David Sirota on Private Equity's Dream",
-      "snippet": "In what The Lever 's David Sirota calls a “bailout” for the private equity industry, President Donald Trump's Labor Department has finalized a rule to allow 401(k) retirement plans to include private…",
-      "source": "Democracy Now",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T13:51:29Z",
-      "url": "http://www.democracynow.org/2026/12/17/401k_wall_street_bailout",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "4af69f94d615a20c",
-      "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
-      "snippet": "The Trump administration has made a virtue of blunt speech. But its oscillation between aggressive branding and sterile bureaucratic jargon reflects a tendency to dodge responsibility.",
-      "source": "The Conversation Global",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T13:48:38Z",
-      "url": "https://theconversation.com/by-nixing-friendly-fire-in-favor-of-incorrect-targeting-the-pentagons-rhetorical-whiplash-is-on-full-display-299160"
-    },
-    {
-      "id": "b3e09f59bbefcd1a",
-      "title": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
-      "snippet": "Scientists have found lots of potential exomoons, but since they’re so distant and small, they can be hard to definitively detect.",
-      "source": "The Conversation Global",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T13:48:15Z",
-      "url": "https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074"
-    },
-    {
-      "id": "af173ecdf7c5c09d",
-      "title": "\"They're Here\": Filmmakers Laura Poitras & Rachel Mueller on State Terror & Minnesota ICE Crackdown",
-      "snippet": "The new documentary short They’re Here , directed by Laura Poitras and Rachel Lauren Mueller, is set during the three-month period known as Operation Metro Surge, when the Trump administration…",
-      "source": "Democracy Now",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T13:36:22Z",
-      "url": "http://www.democracynow.org/2026/12/17/theyre_here_laura_poitras_minneapolis",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "87f24679e9d398bb",
-      "title": "Alex Pretti Was Shot in the Heart & Back: Minnesota Prosecutor Details Killing by Border Agent",
-      "snippet": "“We didn’t do anything.” Those were the apparent last words of 37-year-old intensive care nurse Alex Pretti, who was killed by federal immigration agents in Minneapolis on January 24, 2026. This…",
-      "source": "Democracy Now",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T13:16:23Z",
-      "url": "http://www.democracynow.org/2026/12/17/alex_pretti_killer_charged",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "d9fffe203e1f6208",
-      "title": "Pakistan: ‘Descent does not have to decide destiny’: An interview with Mary James Gill on sanitation workers’ rights",
-      "snippet": "This interview has been edited for length and clarity. What are some of the most pressing issues facing sanitation workers? In September this year, Dawn ran an editorial called “Disposable humans”…",
-      "source": "Amnesty International",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T13:15:56Z",
-      "url": "https://www.amnesty.org/en/latest/campaigns/2026/12/pakistan-descent-does-not-have-to-decide-destiny-an-interview-with-mary-james-gill-on-sanitation-workers-rights"
-    },
-    {
-      "id": "4ab37af05337e22d",
-      "title": "Australia: Protect Diasporas from Cross-Border Abuses",
-      "snippet": "Click to expand Image © 2024 Brian Stauffer for Human Rights Watch (Sydney) – The Australian government should strengthen protections of diaspora communities from foreign governments’ repressive…",
-      "source": "Human Rights Watch",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-17T13:01:00Z",
-      "url": "https://www.hrw.org/news/2026/12/17/australia-protect-diasporas-from-cross-border-abuses"
-    },
-    {
-      "id": "6df331dc80215f54",
-      "title": "International Human Rights Day at Evin Prison: An Update from Iranian Political Prisoner Reza Khandan",
-      "snippet": "I was arrested with my friend Farhad Meysami in 2018 for making thousands of buttons in support of women’s rights that read: \"I Object to the Mandatory Hijab.\" A few months later, I was released from…",
-      "source": "Ms. Magazine",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T13:01:00Z",
-      "url": "https://msmagazine.com/2026/12/17/international-human-rights-day-at-evin-prison-an-update-from-iranian-political-prisoner-reza-khandan"
-    },
-    {
-      "id": "6b0e64a97d814c8d",
-      "title": "M20 call to G20: Information integrity is vital for accountability and prosperity",
-      "snippet": "New York, December 17, 2026—As the 2026 Group of 20 summit closes in Miami, all G20 members are called on to champion the vital role of independent and pluralistic media in countering an increasingly…",
-      "source": "Committee to Protect Journalists",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-17T13:00:00Z",
-      "url": "https://cpj.org/2026/12/m20-call-to-g20-information-integrity-is-vital-for-accountability-and-prosperity"
     }
   ]
 }
