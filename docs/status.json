@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:14:07Z",
+  "generated_at": "2026-12-20T23:45:14Z",
   "feeds_total": 67,
   "feeds_succeeded": 64,
   "feeds_failed": 3,
@@ -20,13 +20,13 @@
       "error": "HTTP 403 Forbidden"
     }
   ],
-  "items_raw": 1473,
-  "items_dropped_duplicate_url": 74,
+  "items_raw": 1474,
+  "items_dropped_duplicate_url": 75,
   "items_dropped_duplicate_headline": 13,
   "items_after_dedupe": 1386,
-  "items_dropped_source_cap": 315,
-  "items_after_source_cap": 1071,
-  "items_truncated_to_limit": 671,
+  "items_dropped_source_cap": 316,
+  "items_after_source_cap": 1070,
+  "items_truncated_to_limit": 670,
   "items_final": 400,
   "max_items": 400,
   "max_per_source": 25,
@@ -38,13 +38,13 @@
     "Humanitarian, Famine & Health": 3
   },
   "region_counts": {
-    "Americas": 113,
-    "Global": 92,
+    "Americas": 119,
+    "Global": 88,
     "Africa": 86,
-    "Middle East": 68,
-    "Europe": 51,
-    "Asia-Pacific": 26,
-    "UK": 18
+    "Middle East": 72,
+    "Europe": 53,
+    "Asia-Pacific": 23,
+    "UK": 17
   },
   "source_counts": {
     "Africanews": 25,
@@ -57,7 +57,7 @@
     "Middle East Eye": 20,
     "ReliefWeb Updates": 20,
     "Advocate": 16,
-    "BBC World": 15,
+    "BBC World": 14,
     "DW World": 12,
     "Human Rights Watch": 10,
     "ICT (Indigenous news)": 10,
@@ -65,10 +65,10 @@
     "Channel 4 News World": 9,
     "Sky News World": 9,
     "Amnesty International": 8,
+    "BBC Africa": 8,
     "BBC Europe": 8,
     "Inside Climate News": 8,
     "openDemocracy": 8,
-    "BBC Africa": 7,
     "Global Voices": 6,
     "Ms. Magazine": 5,
     "BBC Middle East": 4,
@@ -98,5 +98,5 @@
     "UN News - Peace and Security": 1,
     "Yale E360": 1
   },
-  "duration_seconds": 3.32
+  "duration_seconds": 3.84
 }
