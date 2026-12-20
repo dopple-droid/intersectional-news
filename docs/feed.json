@@ -1,7 +1,408 @@
 {
-  "generated_at": "2026-12-20T00:27:06Z",
+  "generated_at": "2026-12-20T05:30:03Z",
   "item_count": 400,
   "items": [
+    {
+      "id": "f3e3f99323880688",
+      "title": "Australia's Home Affairs department hit in latest wave of cyber-attacks",
+      "snippet": "A number of organisations have been impacted by a string of cyber-attacks across the country in recent weeks.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-20T05:26:43Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o"
+    },
+    {
+      "id": "b9f7a46a711a001e",
+      "title": "Iran's military chief warns of 'greater risk' to US troops if war resumes",
+      "snippet": "Iran's military chief warns of 'greater risk' to US troops if war resumes Iran's military chief Major General Ali Abdollahi has warned that any new military confrontation with Iran would put the…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-20T05:18:44Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-military-chief-warns-greater-risk-us-troops-if-war-resumes",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "3df151b405d61140",
+      "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+      "snippet": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-20T05:17:46Z",
+      "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss"
+    },
+    {
+      "id": "77fcbcdcfc20598e",
+      "title": "Ecuador led Latin America on food labels; now it's time for the next step",
+      "snippet": "In an interview with Global Voices, PAHO adviser Fabio da Silva Gomes explains why food warnings need to evolve, and how political and economic decisions shape what we eat.",
+      "source": "Global Voices",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-20T04:45:53Z",
+      "url": "https://globalvoices.org/2026/12/20/ecuador-led-latin-america-on-food-labels-now-its-time-for-the-next-step"
+    },
+    {
+      "id": "73b2334c6c26c626",
+      "title": "Rubio says Trump and Eisenkot to discuss regional issues",
+      "snippet": "Rubio says Trump and Eisenkot to discuss regional issues US Secretary of State Marco Rubio says President Donald Trump has spoken with Israel’s new Prime Minister Gadi Eisenkot twice by phone, and…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-20T04:38:23Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rubio-says-trump-and-eisenkot-discuss-regional-issues",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "d87ebc543046ee07",
+      "title": "US strike on alleged drug boat in Caribbean kills four",
+      "snippet": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-20T04:32:33Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
+    },
+    {
+      "id": "157858c07da2b79f",
+      "title": "Vance calls out hecklers as he's booed at conservative conference",
+      "snippet": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-20T04:15:07Z",
+      "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o"
+    },
+    {
+      "id": "a414b7903fe73524",
+      "title": "Hamas accuses Eisenkot of violating Gaza Board of Peace commitments",
+      "snippet": "Hamas accuses Eisenkot of violating Gaza Board of Peace commitments Basem Naim, a member of Hamas's political bureau, has accused Eisenkot of showing a “blatant disregard for everything agreed upon”…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T03:56:36Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-eisenkot-violating-gaza-board-peace-commitments",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "b7d67774d7ba6639",
+      "title": "Australia’s Department of Home Affairs hit by cyberattack",
+      "snippet": "Australia’s most powerful government department has come under cyber attack.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-20T03:55:02Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+    },
+    {
+      "id": "366fe76bde38ac43",
+      "title": "US Vice President JD Vance jeered at conservative convention",
+      "snippet": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-20T03:47:48Z",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
+    },
+    {
+      "id": "f46abcc0f217e670",
+      "title": "Thief robs Brazilian reporter live on air",
+      "snippet": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-20T03:41:10Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss"
+    },
+    {
+      "id": "641464de5f19d7f2",
+      "title": "Jordan hangs nine terror convicts in largest mass execution since 2017",
+      "snippet": "Jordan hangs nine terror convicts in largest mass execution since 2017 Jordan hanged nine people convicted of terrorism offences on Sunday, a government spokesperson said, in the country's largest…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T03:39:35Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-hangs-nine-terror-convicts-largest-mass-execution-2017",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "7c15a53a025aa32c",
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
+      "snippet": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T03:32:09Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss"
+    },
+    {
+      "id": "6cc5dfe8f6ff5445",
+      "title": "Brazilian justice reduces sentences for dozens of Bolsonaro’s supporters",
+      "snippet": "Supreme Court justice reduces penalties for 100 cases related to the January 2023 storming of Brasilia.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-20T03:14:20Z",
+      "url": "https://www.aljazeera.com/news/2026/12/20/brazilian-justice-reduces-sentences-for-dozens-of-bolsonaros-supporters?traffic_source=rss"
+    },
+    {
+      "id": "35160f21fc646025",
+      "title": "Jordan executes October church attack perpetrators",
+      "snippet": "Jordan executes October church attack perpetrators Jordan early on Sunday executed perpetrators of a church attack that killed nine people in October in what was a rare assault on the country's…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T03:00:53Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-executes-october-church-attack-perpetrators",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "644b809a54eee8a9",
+      "title": "Can a US military aircraft sale to Libya unite its rival forces?",
+      "snippet": "Washington’s proposed $6bn package faces deep political divisions and competing foreign interests.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2026-12-20T02:47:23Z",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/20/can-a-us-military-aircraft-sale-to-libya-unite-its-rival-forces?traffic_source=rss"
+    },
+    {
+      "id": "efd3bbf2d6704b66",
+      "title": "Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned",
+      "snippet": "Hezbollah to hold Beirut rally, chief's televised address in front of PM headquarters planned Hezbollah supporters are set to hold an unprecedented show of force in central Beirut on Sunday, part of…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T02:44:53Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-hold-beirut-rally-chiefs-televised-address-front-pm",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "b805ec3b8a55f79d",
+      "title": "Thousands join Israel’s biggest protest yet against new government",
+      "snippet": "Police say 29 officers injured and more than 20 people arrested as demonstrators light bonfires and block a highway.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T02:13:56Z",
+      "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+    },
+    {
+      "id": "4803cad61b4beddf",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "snippet": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Americas"
+      ],
+      "published_at": "2026-12-20T02:00:53Z",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo"
+    },
+    {
+      "id": "520d1ce9f34daa4d",
+      "title": "IRGC says four tankers on fire in Hormuz after explosions",
+      "snippet": "IRGC says four tankers on fire in Hormuz after explosions Iran's IRGC navy said four tankers had caught fire after explosions while carrying out oil transfers with other ships in the Strait of Hormuz…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T01:58:04Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-four-tankers-fire-hormuz-after-explosions",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "c00c6c30f80a42a8",
+      "title": "Dozens of protesters arrested and police officers injured in violent clashes in Israel",
+      "snippet": "More than 20 people have been arrested after dozens of police officers were injured in anti-government protests in Israel.",
+      "source": "Sky News World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T01:55:00Z",
+      "url": "https://news.sky.com/story/dozens-of-protesters-arrested-and-police-officers-injured-in-violent-clashes-in-israel-13625972"
+    },
+    {
+      "id": "a9632966ba870eb5",
+      "title": "Woman, child among 10 Palestinians killed in Israeli attacks in Gaza",
+      "snippet": "Woman, child among 10 Palestinians killed in Israeli attacks in Gaza Israeli forces killed a Palestinian person in Khan Younis in the central Gaza Strip on Saturday evening, Wafa reported, bringing…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T01:42:05Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/woman-child-among-10-palestinians-killed-israeli-attacks-gaza",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "5ade198b30db2081",
+      "title": "13 year old Iranian girl invades pitch to hug favourite player",
+      "snippet": "Crowds have cheered a 13-year-old Iranian girl who ran onto a football pitch to hug her favourite player.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T01:41:09Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/13-year-old-iranian-girl-invades-pitch-to-hug-favourite-player?traffic_source=rss"
+    },
+    {
+      "id": "0054fd502c923e8a",
+      "title": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale",
+      "snippet": "'Devastation in Gaza can't be allowed to occur again': Hakeem Jeffries opposes Israel weapons sale Pro-Israel incoming US House Speaker Hakeem Jeffries has joined the senior Democratic lawmakers…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-20T01:16:26Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/devastation-gaza-cant-be-allowed-occur-again-hakeem-jeffries-opposes",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "be587c8106d8e1aa",
+      "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+      "snippet": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-20T01:15:27Z",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o"
+    },
+    {
+      "id": "a3d901e6b0e49d81",
+      "title": "Why are US servicemen leaving the military?",
+      "snippet": "A US Airforce pilot, Alejandro Muniz, quit over the war on Iran and he’s far from alone.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-20T01:12:41Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/why-are-us-servicemen-leaving-the-military?traffic_source=rss"
+    },
+    {
+      "id": "36b9dab00ff988a0",
+      "title": "Iraqi militias protest government disarmament order",
+      "snippet": "Supporters of Iraq’s Kataib Hezbollah rallied in Basra after the government issued a disarmament order.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T01:00:05Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/iraqi-militias-protest-government-disarmament-order?traffic_source=rss"
+    },
+    {
+      "id": "f12c9ede89165576",
+      "title": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile",
+      "snippet": "Houthis threaten to strike Saudi Red Sea ports as coalition downs cruise missile Yemen's Houthis have threatened to strike Saudi Arabia's Red Sea ports after Saudi-led forces targeted Yemen's port of…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T00:57:06Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthis-threaten-strike-saudi-red-sea-ports-coalition-downs-cruise",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "deb6eab46287b2a2",
+      "title": "Jordan executes three men for deadly church attack",
+      "snippet": "The men, two Jordanian brothers and their brother-in-law, were sentenced to death in November.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T00:54:42Z",
+      "url": "https://www.aljazeera.com/news/2026/12/20/jordan-to-execute-three-men-for-deadly-church-attack-state-media-say?traffic_source=rss"
+    },
+    {
+      "id": "1ee2288cf9f8263c",
+      "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+      "snippet": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-20T00:49:44Z",
+      "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro"
+    },
+    {
+      "id": "3b975aca13190645",
+      "title": "UAE president and Israeli prime minister discuss bilateral relations in phone call",
+      "snippet": "UAE president and Israeli prime minister discuss bilateral relations in phone call UAE President Sheikh Mohamed bin Zayed Al Nahyan held his first reported phone call with Israeli Prime Minister Gadi…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T00:43:20Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uae-president-and-israeli-prime-minister-discuss-bilateral-relations",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "5b2b0442969aec9f",
+      "title": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
+      "snippet": "Ousted Prime Minister Benjamin Netanyahu has called for nationwide protests to bring down the newly elected Gadi Eisenkot.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T00:16:54Z",
+      "url": "https://www.bbc.co.uk/news/videos/c6x292zylee7o"
+    },
     {
       "id": "9d03bfa17b23da0c",
       "title": "Israeli protests turn violent as Netanyahu vows to bring down Eisenkot’s government",
@@ -26,6 +427,18 @@
       ],
       "published_at": "2026-12-20T00:05:33Z",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/cuban-president-warns-of-hell-on-earth-if-us-invades?traffic_source=rss"
+    },
+    {
+      "id": "f6dc2ce22d737ec8",
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "snippet": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-20T00:05:23Z",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o"
     },
     {
       "id": "0730e3cb5d336f7a",
@@ -54,14 +467,13 @@
     },
     {
       "id": "6f60e5742801262f",
-      "title": "Iran war live: Tehran warns US of ‘greater’ risks if fighting resumes",
-      "snippet": "Warning comes as Syria and Nepal demand accountability for an Israeli strike that killed four Nepali peacekeepers.",
+      "title": "Iran war live: Rubio says no closer to ending conflict, Hormuz flows at 80%",
+      "snippet": "Rubio's comments come as Iran warns of a 'greater risk' to US troops if fighting resumes.",
       "source": "Al Jazeera",
       "category": "Conflict, Wars & Crises",
       "regions": [
         "Middle East",
-        "Americas",
-        "Asia-Pacific"
+        "Americas"
       ],
       "published_at": "2026-12-20T00:00:26Z",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/20/iran-war-live-tehran-warns-us-of-greater-risks-if-fighting-resumes?traffic_source=rss"
@@ -139,6 +551,30 @@
       ],
       "published_at": "2026-12-19T23:05:29Z",
       "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko"
+    },
+    {
+      "id": "e0b8f676833b1f2f",
+      "title": "Why do footballers \"fall down to stay ahead\"? A new study tries to find out...",
+      "snippet": "Football is a technical sport as well as a tactical sport, where teams will do anything to gain a slight advantage over their opponent, and sometimes that involves the dark arts. A new study by…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-19T22:59:05Z",
+      "url": "https://www.france24.com/en/video/20261219-why-do-footballers-fall-down-to-stay-ahead-a-new-study-tries-to-find-out"
+    },
+    {
+      "id": "835963c536ea207e",
+      "title": "Raving in the face of war: Inside Ukraine’s wartime techno scene",
+      "snippet": "In wartime Ukraine, the dance floor has become a place of resistance. From Kyiv to Kharkiv, despite air raids, blackouts and curfews, civilians and soldiers are finding refuge in techno music. France…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-19T22:56:56Z",
+      "url": "https://www.france24.com/en/video/20261219-raving-in-the-face-of-war-inside-ukraine-s-wartime-techno-scene"
     },
     {
       "id": "400c5bc8833057aa",
@@ -263,18 +699,6 @@
       "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
     },
     {
-      "id": "f3cd52df59374af0",
-      "title": "Israel imposes sweeping movement restrictions across West Bank",
-      "snippet": "Israel has launched a major military operation in the occupied West Bank, closing more than 50 checkpoints.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T20:52:16Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/aje-onl-nf_israel-impose-movement-restrictions-west-bank-191226?traffic_source=rss"
-    },
-    {
       "id": "15278f35b3b10726",
       "title": "Christmas in Ukraine: Bombarded by Russia and hoping for a miracle",
       "snippet": "In spite of power outages and the biting winter winds, Ukrainians are doing their best to spread a little holiday cheer. Many find hope in celebrating holiday traditions and spending time with others.",
@@ -300,7 +724,7 @@
     },
     {
       "id": "b6d539caec915fbd",
-      "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+      "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
       "snippet": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
       "source": "BBC World",
       "category": "Conflict, Wars & Crises",
@@ -309,18 +733,6 @@
       ],
       "published_at": "2026-12-19T20:38:17Z",
       "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo"
-    },
-    {
-      "id": "3df8437188b4f41b",
-      "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
-      "snippet": "Renfe hasn't confirmed how many customers have been affected but has asked website users to take precautions.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-19T20:24:59Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
     },
     {
       "id": "bbe69c2f415f86ab",
@@ -369,78 +781,6 @@
       ],
       "published_at": "2026-12-19T20:12:25Z",
       "url": "https://globalvoices.org/2026/12/19/a-project-that-turns-women-into-grassroots-paralegals-in-brazil"
-    },
-    {
-      "id": "3946919c35a4b265",
-      "title": "Houthis claim strikes on Saudi power stations, urge port evacuations",
-      "snippet": "Houthi-run media blames Saudi Arabia for deadly strikes on Yemen’s capital as fighting intensifies.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T20:02:06Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations?traffic_source=rss"
-    },
-    {
-      "id": "73f072358bac82f3",
-      "title": "Spotify Wrapped: How much does it know about you?",
-      "snippet": "How Spotify Wrapped turned personal listening data into a global marketing phenomenon.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-19T20:00:48Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/spotify-wrapped-how-much-does-it-know-about-you?traffic_source=rss"
-    },
-    {
-      "id": "b308388adb95d168",
-      "title": "Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace",
-      "snippet": "Gakpo scores two goal either side of a James Maddison strike for Tottenham, as Spurs let down by wasteful finishing.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-19T19:53:00Z",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss"
-    },
-    {
-      "id": "a0cbb49e5a9bd16a",
-      "title": "Why does London say Wallahi?",
-      "snippet": "Arabic has made its way into London’s everyday language. Walk down the street and you’d expect to hear wallahi.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-19T19:52:46Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/why-does-london-say-wallahi?traffic_source=rss"
-    },
-    {
-      "id": "3a0d09363f14577a",
-      "title": "Why Nigeria’s battleground state is split ahead of January elections",
-      "snippet": "Kano State tends to swing one way in presidential elections, but a split has put voters on opposing sides.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-19T19:33:09Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/why-nigerias-battleground-state-is-split-ahead-of-january-elections?traffic_source=rss"
-    },
-    {
-      "id": "27b77d257219629e",
-      "title": "Jerusalem’s Latin Patriarch visits Gaza City",
-      "snippet": "Jerusalem’s Latin Patriarch Cardinal Pierbattista Pizzaballa visited Al-Azhar University in Gaza City.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T19:28:57Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/jerusalems-latin-patriarch-visits-gaza-city?traffic_source=rss"
     },
     {
       "id": "cd58f5351ea0ce02",
@@ -593,30 +933,6 @@
       "url": "https://www.france24.com/en/france/20261219-live-france-70-000-police-gendarmes-protests-october-17-unrest-demonstrations-cost-of-living-students"
     },
     {
-      "id": "4e855f3141a5bc0e",
-      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-      "snippet": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-19T18:04:30Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
-    },
-    {
-      "id": "348eeb8d7e43b9a6",
-      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "snippet": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-19T17:52:54Z",
-      "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
-    },
-    {
       "id": "1d7f864bc8b9ae8e",
       "title": "Major UN Report Warns Land Degradation Is Threat to Food and Political Security",
       "snippet": "Nearly 1.7 billion people live in areas where crop yields are already declining because of degraded soils.",
@@ -665,42 +981,6 @@
       ],
       "published_at": "2026-12-19T17:22:40Z",
       "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo"
-    },
-    {
-      "id": "b117f0a8e69f5e3f",
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "snippet": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-19T17:22:24Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss"
-    },
-    {
-      "id": "a37bd512ee04e07c",
-      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-      "snippet": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T17:20:20Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
-    },
-    {
-      "id": "82eec8b8e6621f92",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "snippet": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T17:19:35Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
     },
     {
       "id": "903975feab3f87c1",
@@ -1357,45 +1637,6 @@
       "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po"
     },
     {
-      "id": "20102994aacf784a",
-      "title": "Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months",
-      "snippet": "Eisenkot threatens full-scale assault on Gaza unless Hamas disarms within four months Submitted by MEE staff on Sat, 12/19/2026 - 11:12 Leaked recording reveals new prime minister does not expect…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T12:46:35Z",
-      "url": "https://www.middleeasteye.net/news/gadi-eisenkot-hamas-four-months-disarm-war-gaza-restart",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "b74a630f8561e182",
-      "title": "Nepal's foreign minister calls for 'full accountability' for peacekeepers' killing",
-      "snippet": "Nepal's foreign minister calls for 'full accountability' for peacekeepers' killing Nepal's foreign minister has called for \"full accountability\" for an Israeli strike that killed four Nepalese…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-19T12:45:06Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/nepals-foreign-minister-calls-full-accountability-peacekeepers-killing",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "50d00eca11663168",
-      "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-      "snippet": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-19T12:37:58Z",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no"
-    },
-    {
       "id": "b555c62798df2513",
       "title": "Niger: Expulsion of Mahamid Arabs leaves future uncertain for all",
       "snippet": "The mass expulsion of the Mahamid Arabs from Niger has resulted in the displacement of thousands across Nigeria and Chad. In addition to questions about their identity and belonging, security…",
@@ -1406,20 +1647,6 @@
       ],
       "published_at": "2026-12-19T12:34:00Z",
       "url": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-      "id": "9604793ca7670666",
-      "title": "Trump pushes through $7bn Israel arms package despite Democratic opposition",
-      "snippet": "Trump pushes through $7bn Israel arms package despite Democratic opposition Submitted by MEE staff on Sat, 12/19/2026 - 10:46 Proposed sales include $6bn in offensive weapons, with the timing leaving…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-19T12:24:17Z",
-      "url": "https://www.middleeasteye.net/news/trump-pushes-through-7bn-israel-arms-package-despite-democratic-opposition",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "e9e4a574636fdc65",
@@ -1482,19 +1709,6 @@
       "url": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail"
     },
     {
-      "id": "0d8b296058e6973c",
-      "title": "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire",
-      "snippet": "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire Hamas has accused Israeli Prime Minister Gadi Eisenkot of \"blatant disregard\" for the Gaza ceasefire. The group…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T11:11:43Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hamas-accuses-new-israeli-prime-minister-eisenkot-disregard-gaza",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "06be18c4abf029ec",
       "title": "Foreign fighters in the Russia-Ukraine war: Colombian soldiers train in Ukraine",
       "snippet": "Many Colombian soldiers are now fighting in Ukraine, lured by the comparatively high salaries, but also by a sense of adventure and of helping a good cause.",
@@ -1531,43 +1745,6 @@
       "url": "https://www.france24.com/en/un-security-council-backs-phased-unifil-exit-from-lebanon"
     },
     {
-      "id": "cec63d3f6aefe606",
-      "title": "Israel kills several members of Gaza family in strike: hospital",
-      "snippet": "Israel kills several members of Gaza family in strike: hospital Israeli forces killed a Palestinian man, his wife and their daughter on Saturday in central Gaza, according to a nearby hospital, while…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T10:52:05Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-kills-several-members-gaza-family-strike-hospital",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "7fc78469c152d75e",
-      "title": "Luigi Mangione sentenced to 35 years for the killing of Brian Thompson",
-      "snippet": "Our correspondent Pamela Falk is live from New York City.",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-19T10:48:27Z",
-      "url": "https://www.france24.com/en/luigi-mangione-sentenced-to-35-years-for-the-killing-of-brian-thompson"
-    },
-    {
-      "id": "88829d051dc931c2",
-      "title": "Thousands gather as Christmas tree lights up in Byblos Lebanon",
-      "snippet": "Thousands of people gathered around a Christmas tree in the coastal Lebanese city of Byblos for a one-of-a-kind tree-lighting ceremony.",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T10:40:42Z",
-      "url": "https://www.france24.com/en/thousands-gather-as-christmas-tree-lights-up-in-byblos-lebanon"
-    },
-    {
       "id": "a06d4e8977a61002",
       "title": "German states back commission to assess possible ban on far-right AfD",
       "snippet": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
@@ -1578,19 +1755,6 @@
       ],
       "published_at": "2026-12-19T10:16:49Z",
       "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o"
-    },
-    {
-      "id": "1c06b3cc0bc4807d",
-      "title": "Turkey releases Gaza flotilla veteran jailed over Erdogan comments",
-      "snippet": "Turkey releases Gaza flotilla veteran jailed over Erdogan comments A veteran of the 2010 Mavi Marmara flotilla to Gaza has been released from prison after being jailed over criticisms of President…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T10:04:40Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-releases-gaza-flotilla-veteran-jailed-over-anti-nato-protests",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "a61b6ea2dd8f09ce",
@@ -1615,19 +1779,6 @@
       ],
       "published_at": "2026-12-19T09:56:31Z",
       "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium"
-    },
-    {
-      "id": "af22f3d8ab4e3e2a",
-      "title": "Hezbollah says UN resolution disregards Israel's occupation of south Lebanon",
-      "snippet": "Hezbollah says UN resolution disregards Israel's occupation of south Lebanon Hezbollah said a Security Council decision on Friday allowing United Nations peacekeepers in Lebanon to continue some work…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T09:46:48Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-disregards-israels-occupation-south-lebanon",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "c84b770b2a4c1b94",
@@ -1679,45 +1830,6 @@
       "url": "https://globalvoices.org/2026/12/19/inside-the-little-known-nonprofit-taking-its-anti-lgbtq-agenda-worldwide"
     },
     {
-      "id": "d410dc53c1b59bf0",
-      "title": "Morning recap",
-      "snippet": "Morning recap Good morning, Middle East Eye readers, If you are just joining us, here are the key developments from across the region and beyond: * Israeli forces tightened their military measures…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T07:53:41Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/morning-recap-181",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "77eaa66e073d939c",
-      "title": "IRGC says two tankers 'violating restrictions' catch fire after hitting mines",
-      "snippet": "IRGC says two tankers 'violating restrictions' catch fire after hitting mines Iran’s Islamic Revolutionary Guard Corps (IRGC) says that two oil tankers violating its navigation restrictions in the…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T07:44:56Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-two-oil-tankers-violating-navigation-restrictions-fire-after",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "c62246e550d3587e",
-      "title": "Child, two women injured in Saudi-led coalition's attack on Sanaa",
-      "snippet": "Child, two women injured in Saudi-led coalition's attack on Sanaa Explosions were heard in Yemen’s capital Sanaa, Al Jazeera correspondents have reported, while Houthi-affiliated media reported that…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T07:33:38Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/child-two-women-injured-saudi-led-coalitions-attack-sanaa",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "835e7ea5f91616fe",
       "title": "US says thousands of Somali refugees could be deported",
       "snippet": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
@@ -1741,19 +1853,6 @@
       ],
       "published_at": "2026-12-19T07:24:00Z",
       "url": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-      "id": "fe6571f55dc24782",
-      "title": "Israel tightens military measures across occupied West Bank, report says",
-      "snippet": "Israel tightens military measures across occupied West Bank, report says Israeli forces tightened their military measures across several West Bank governorates on Saturday, closing entrances and…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-19T06:55:43Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-tightens-military-measures-across-occupied-west-bank-report-says",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "fc2b623d178c597a",
@@ -1852,18 +1951,6 @@
       "url": "https://ictnews.org/news/new-mexico-advocates-commend-new-surface-water-rules"
     },
     {
-      "id": "00ff88b27345ab94",
-      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
-      "snippet": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-19T01:13:58Z",
-      "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo"
-    },
-    {
       "id": "fdb40df619005682",
       "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
       "snippet": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
@@ -1898,31 +1985,6 @@
       ],
       "published_at": "2026-12-19T00:16:22Z",
       "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o"
-    },
-    {
-      "id": "77f765b466d373f1",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's removal",
-      "snippet": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-19T00:12:39Z",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o"
-    },
-    {
-      "id": "e90983414c28cefa",
-      "title": "A little boy's thank you letter takes this Indian film to Oscars",
-      "snippet": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-19T00:01:55Z",
-      "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo"
     },
     {
       "id": "51fde72c3264529b",
@@ -2785,43 +2847,6 @@
       "url": "https://allafrica.com/stories/202612180418.html"
     },
     {
-      "id": "e0e68221c5461102",
-      "title": "Uganda: Another Life Lost At Nyagak As Leaders Renew Calls to Tarmac 119km Nebbi-Zombo-Vurra Road",
-      "snippet": "[Nile Post] The death of a 75-year-old woman in a truck accident at Nyagak Hill has renewed calls for the tarmacking of the 119km Nebbi-Zombo-Vurra road and reconstruction of Nyagak Bridge, with…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T16:20:47Z",
-      "url": "https://allafrica.com/stories/202612180417.html"
-    },
-    {
-      "id": "be83cfb326aa7e67",
-      "title": "Africa: They Need a Runway",
-      "snippet": "[L'Express] Last week, Port Louis hosted the 18th U.S.-Africa Business Summit. Around 1,500 leaders attended, and billions in deals and development finance were announced. A Mauritian textile firm…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2026-12-18T16:20:11Z",
-      "url": "https://allafrica.com/stories/202612180416.html"
-    },
-    {
-      "id": "8541e0a3f2f52f6e",
-      "title": "Zimbabwe: Geo Pomona Driver Banned for Life After Journalist's Death",
-      "snippet": "[263Chat] A Geo Pomona tipper truck driver involved in a fatal road accident that claimed the life of a journalist has been banned from driving Class 2 vehicles for life after being convicted of…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T16:19:10Z",
-      "url": "https://allafrica.com/stories/202612180415.html"
-    },
-    {
       "id": "ce72148e1eaee485",
       "title": "Zimbabwe: Zanu-PF Women's League Commissar in U.S.$70k Land Fraud Storm",
       "snippet": "[263Chat] ZANU-PF Women's League Commissar Maybe Mbowa has been arrested on allegations of defrauding a property developer of US$70,000 in a disputed land deal involving Whitecliffe, Harare.",
@@ -2848,18 +2873,6 @@
       "url": "https://allafrica.com/stories/202612180412.html"
     },
     {
-      "id": "4a742c3843553ea3",
-      "title": "West Africa: MFWA in 2026 - Changing Lives, Strengthening Democracy and Delivering Public Value",
-      "snippet": "[MFWA] An end-of-year message from our Executive DirectorDear Partners, Friends and Supporters,",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T16:16:02Z",
-      "url": "https://allafrica.com/stories/202612180411.html"
-    },
-    {
       "id": "c94f49d22688ab9a",
       "title": "Russia: Human Rights Lawyers and Activists Face Grave Charges",
       "snippet": "(Berlin, December 18, 2026) – Russian authorities are increasingly bringing grave criminal charges against lawyers and human rights defenders in retaliation for their legitimate work, Human Rights…",
@@ -2882,42 +2895,6 @@
       ],
       "published_at": "2026-12-18T15:53:50Z",
       "url": "http://www.africanews.com/2026/12/18/deaths-of-un-peacekeepers-prompt-calls-for-greater-accountability"
-    },
-    {
-      "id": "f92e149a85055384",
-      "title": "Ethiopia: Constitutional Amendments Strengthen Ethiopia's Multinational Unity - PSI Director General",
-      "snippet": "[ENA] Addis Ababa -- Ethiopia's constitutional amendments reinforce national unity while preserving the country's diverse identities, cultures and historical heritage, Policy Studies Institute (PSI)…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T15:53:03Z",
-      "url": "https://allafrica.com/stories/202612180408.html"
-    },
-    {
-      "id": "e9225ce1285fd3c7",
-      "title": "Africa: Africa Needs Stronger Cooperation in Technology, Start-Up Development - Algerian Official",
-      "snippet": "[ENA] Addis Ababa -- Stronger African cooperation in technological innovation and entrepreneurship is essential to developing homegrown solutions, expanding regional markets and enabling start-ups to…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T15:52:09Z",
-      "url": "https://allafrica.com/stories/202612180407.html"
-    },
-    {
-      "id": "4a716f34bcdda9ef",
-      "title": "Ethiopia: Foreign Firms Explore Trade, Manufacturing Opportunities in Ethiopia",
-      "snippet": "[ENA] Addis Ababa -- Foreign companies participating in the Sixth Manufacturing and Technology Exhibition in Addis Ababa have expressed growing interest in Ethiopia's market, identifying…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T15:51:17Z",
-      "url": "https://allafrica.com/stories/202612180405.html"
     },
     {
       "id": "ebb386b8eb608563",
@@ -3460,42 +3437,6 @@
       "url": "https://www.opendemocracy.net/in-2026-the-far-right-cemented-its-position-in-the-mainstream"
     },
     {
-      "id": "2fa43b6c93f519cd",
-      "title": "Uganda: Kampala-Jinja Weekend Train Service Suspended for Track Repairs",
-      "snippet": "[Nile Post] The Uganda Railways Corporation (URC) has temporarily suspended its weekend passenger train service between Kampala and Jinja following an incident that has necessitated repairs to the…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T12:38:06Z",
-      "url": "https://allafrica.com/stories/202612180404.html"
-    },
-    {
-      "id": "8f9e746a4082f616",
-      "title": "South Africa: DWPYD Welcomes Court Ruling On Consent",
-      "snippet": "[SAnews.gov.za] The Department of Women, Youth and Persons with Disabilities has welcomed a Constitutional Court judgment that strengthens legal protection for survivors of sexual violence.",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T12:36:36Z",
-      "url": "https://allafrica.com/stories/202612180401.html"
-    },
-    {
-      "id": "964c33ab6d878a0a",
-      "title": "South Africa: Tourism Boom - More Than 10.4 Million Visit South African Shores",
-      "snippet": "[SAnews.gov.za] More than 10.4 million international tourists visited South Africa between January and November this year, representing a 9.7% increase compared to the same period in 2025.",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-18T12:35:04Z",
-      "url": "https://allafrica.com/stories/202612180399.html"
-    },
-    {
       "id": "5c279173a7a102b1",
       "title": "Eight people die as floods hit Tanzania's main city",
       "snippet": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
@@ -3775,6 +3716,66 @@
       "url": "https://allafrica.com/stories/202612180310.html"
     },
     {
+      "id": "55ab167a08490023",
+      "title": "Ethiopia: Baidoa, Buurhakaba Airstrike Allegations - What Is Known, What Remains Disputed and Who Must Answer?",
+      "snippet": "[Addis Standard] Addis Abeba -- The fighting that engulfed Baidoa in early December 2026 has raised a question that extends beyond the immediate struggle for control of South West State: who…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:37:56Z",
+      "url": "https://allafrica.com/stories/202612180292.html"
+    },
+    {
+      "id": "1d04a63fafc9c5c7",
+      "title": "Nigeria: Handshake - Palace Guard Suspended for 'Humiliating Emirate'",
+      "snippet": "[Daily Trust] The Jama'are Emirate Council in Bauchi State has suspended Abdullahi Mohammed Tafida, the Galadiman Dogarai, indefinitely, for actions described as violating the sanctity of the palace…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:35:05Z",
+      "url": "https://allafrica.com/stories/202612180289.html"
+    },
+    {
+      "id": "598f22a9f09b5ce6",
+      "title": "Mozambique: 3,000 Convicted Inmates to Be Covered By Electronic Bracelets in Pilot Phase",
+      "snippet": "[AIM] Maputo -- Mozambican Justice Minister, Mateus Saize, has announced the introduction of electronic monitoring bracelets into the country's prisons.",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:23:53Z",
+      "url": "https://allafrica.com/stories/202612180270.html"
+    },
+    {
+      "id": "066fcd42b6e194a4",
+      "title": "Nigeria: Affordability Concerns As Govt Pushes 5G Expansion - 4G Spectrum Exhausted",
+      "snippet": "[Daily Trust] The Nigerian Communications Commission (NCC) has said available spectrum for expanding fourth-generation (4G) mobile networks has been exhausted, making the expansion of…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:17:14Z",
+      "url": "https://allafrica.com/stories/202612180234.html"
+    },
+    {
+      "id": "9e6ad41db3b1b80f",
+      "title": "Kenya: Kenya - Poll Showing Wanjiru Wachira Leading Nyandarua Woman Representative Race Not From Infotrak",
+      "snippet": "[Africa Check] IN SHORT: A graphic circulating on Facebook claims that a poll by research firm Infotrak puts Wanjiru Wachira ahead of other candidates in the 2027 Nyandarua woman representative race…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:14:12Z",
+      "url": "https://allafrica.com/stories/202612180227.html"
+    },
+    {
       "id": "92bd92ee3a2cc0fe",
       "title": "“On the night of 6 October 2025, our lives changed dramatically”",
       "snippet": "– Godfrey Polepole, brother of abducted Tanzanian politician, Humphrey Polepole, on his search for answers My brother Humphrey was violently abducted from his home at Bahari Beach, in Tanzania, in…",
@@ -3785,6 +3786,30 @@
       ],
       "published_at": "2026-12-18T10:13:08Z",
       "url": "https://www.amnesty.org/en/latest/campaigns/2026/12/on-the-night-of-6-october-2025-our-lives-changed-dramatically"
+    },
+    {
+      "id": "2aa606c5b401a742",
+      "title": "Tanzania: Dar Reels From Heavy Rains",
+      "snippet": "[Daily News] Dar es Salaam -- Floods submerge homes, disrupt transport and force road closures",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:12:42Z",
+      "url": "https://allafrica.com/stories/202612180223.html"
+    },
+    {
+      "id": "36893564ff1c42a6",
+      "title": "Nigeria: No Evidence That Nigerian Presidential Hopeful Peter Obi's Campaign Photographer Called Ekiti State 'Dirty' or Its People 'Lazy'",
+      "snippet": "[Africa Check] No evidence that Nigerian presidential hopeful Peter Obi's campaign photographer called Ekiti state 'dirty' or its people 'lazy'",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T10:09:08Z",
+      "url": "https://allafrica.com/stories/202612180217.html"
     },
     {
       "id": "25d625f1e0522902",
@@ -3834,6 +3859,19 @@
       ],
       "published_at": "2026-12-18T10:00:00Z",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
+    },
+    {
+      "id": "d249b364e9a2633d",
+      "title": "Liberia: Six Months On, State Still Hasn't Handed Over Full Evidence in U.S.$19.2m Cocaine Case",
+      "snippet": "[Liberian Investigator] Published: December 18, 2026",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2026-12-18T09:54:00Z",
+      "url": "https://allafrica.com/stories/202612180193.html"
     },
     {
       "id": "5aa0efcb83da8041",
@@ -3944,6 +3982,19 @@
       "url": "https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf"
     },
     {
+      "id": "27018d7fc8305858",
+      "title": "North Africa: African Giants Collide As Al Ahly, Raja, USM Alger and CS Sfaxien Headline TotalEnergies CAF Confederation Cup Weekend",
+      "snippet": "[CAF] · Al Ahly and Raja Casablanca renew their continental rivalry in Cairo, while defending champions USM Alger face three-time winners CS Sfaxien",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Africa"
+      ],
+      "published_at": "2026-12-18T07:59:40Z",
+      "url": "https://allafrica.com/stories/202612180161.html"
+    },
+    {
       "id": "9f5114233f0f8bec",
       "title": "India mine explosion deaths rise as hopes fade of finding survivors",
       "snippet": "The number of people killed in an explosion at an underground coal mine in India has risen to 42 as hopes fade of finding survivors.",
@@ -3966,6 +4017,18 @@
       ],
       "published_at": "2026-12-18T07:00:00Z",
       "url": "https://www.carbonbrief.org/revealed-uk-falls-170m-short-of-forest-finance-pledge-after-claiming-it-was-exceeded"
+    },
+    {
+      "id": "0b2f51e0c44e5558",
+      "title": "Africa: All of Africa Today - December 18, 2026",
+      "snippet": "[allAfrica]",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-18T06:44:05Z",
+      "url": "https://allafrica.com/stories/202612180151.html"
     },
     {
       "id": "c968da8dd914a195",
@@ -4845,66 +4908,6 @@
       ],
       "published_at": "2026-12-17T17:30:38Z",
       "url": "https://www.disabilitynewsservice.com/access-card-concerns-passed-to-disability-minister-after-disabled-peer-raises-nimbus-concerns"
-    },
-    {
-      "id": "673f720d106a7bc8",
-      "title": "DWP reports ‘early signs of progress’ with key employment support scheme",
-      "snippet": "The Department for Work and Pensions (DWP) has welcomed new official figures which demonstrate that one of its key employment support programmes is “showing early signs of progress”. Nearly one in…",
-      "source": "Disability News Service",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-17T17:28:14Z",
-      "url": "https://www.disabilitynewsservice.com/dwp-reports-early-signs-of-progress-with-key-employment-support-scheme"
-    },
-    {
-      "id": "805e898d1f6fbb1d",
-      "title": "Campaign seeks to increase disabled election candidates in Wales to record numbers in May",
-      "snippet": "A new campaign aims to boost the number of disabled people in elected office in Wales to record levels next spring. The Take Your Place campaign, launched this week ahead of May’s council and…",
-      "source": "Disability News Service",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-17T17:26:16Z",
-      "url": "https://www.disabilitynewsservice.com/campaign-seeks-to-increase-disabled-election-candidates-in-wales-to-record-numbers-in-may"
-    },
-    {
-      "id": "a0cd6c0626ff7458",
-      "title": "Big Brother Watch response to permanent facial recognition cameras in London’s Leicester Square",
-      "snippet": "Responding to news that the Metropolitan Police is installing permanent live facial recognition cameras in the heart of the capital, London’s Leicester Square, director of Big Brother Watch Silkie…",
-      "source": "Big Brother Watch",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-17T17:24:05Z",
-      "url": "https://bigbrotherwatch.org.uk/press-releases/big-brother-watch-response-to-permanent-facial-recognition-cameras-in-londons-leicester-square"
-    },
-    {
-      "id": "34e03d269793c5f4",
-      "title": "33 Gifts to Please Pillow Princesses and Power Bottoms",
-      "snippet": "What do bottoms love doing the most for the holidays? Getting stuffed. Fill all the holes, fulfill every need, and leave no stocking unstuffed. Even though folks toss around the term “bottom” as an…",
-      "source": "Them",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-17T17:23:49Z",
-      "url": "https://www.them.us/culture/pillow-princess-power-bottom-gifts"
-    },
-    {
-      "id": "b9402cd89a20361e",
-      "title": "Amnesty International briefing to the UN Security Council on the situation in Gaza",
-      "snippet": "Amnesty International Researcher on Israel and the Occupied Palestinian Territory, Budour Hassan, briefed the UN Security Council on 17 December 2026 about Israel’s ongoing genocide against…",
-      "source": "Amnesty International",
-      "category": "Human Rights, Protests & Civil Liberties",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-17T17:01:17Z",
-      "url": "https://www.amnesty.org/en/latest/news/2026/12/amnesty-international-briefing-to-the-un-security-council-on-the-situation-in-gaza"
     }
   ]
 }
