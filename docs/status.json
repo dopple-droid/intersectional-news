@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:34:30Z",
+  "generated_at": "2026-12-20T00:27:06Z",
   "feeds_total": 67,
   "feeds_succeeded": 64,
   "feeds_failed": 3,
@@ -31,20 +31,20 @@
   "max_items": 400,
   "max_per_source": 25,
   "category_counts": {
-    "Conflict, Wars & Crises": 222,
-    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 75,
+    "Conflict, Wars & Crises": 223,
+    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 74,
     "Human Rights, Protests & Civil Liberties": 59,
     "Migration, Climate Justice & Global Economy": 41,
     "Humanitarian, Famine & Health": 3
   },
   "region_counts": {
     "Americas": 107,
-    "Africa": 91,
-    "Global": 90,
-    "Middle East": 63,
-    "Europe": 52,
-    "UK": 27,
-    "Asia-Pacific": 23
+    "Africa": 92,
+    "Global": 91,
+    "Middle East": 60,
+    "Europe": 51,
+    "UK": 26,
+    "Asia-Pacific": 25
   },
   "source_counts": {
     "Africanews": 25,
@@ -61,25 +61,25 @@
     "DW World": 13,
     "Human Rights Watch": 10,
     "Amnesty International": 9,
+    "ICT (Indigenous news)": 9,
     "openDemocracy": 9,
-    "ICT (Indigenous news)": 8,
+    "NPR World": 8,
     "BBC Africa": 7,
     "BBC Europe": 7,
-    "NPR World": 7,
     "Sky News World": 7,
     "Channel 4 News World": 6,
     "Inside Climate News": 6,
-    "Ms. Magazine": 6,
     "Disability News Service": 5,
     "Global Voices": 5,
+    "Ms. Magazine": 5,
     "Democracy Now": 4,
-    "Them": 4,
     "BBC Middle East": 3,
     "Black Agenda Report": 3,
     "Carbon Brief": 3,
     "EFF Deeplinks": 3,
     "Grist": 3,
     "ICRC News": 3,
+    "Them": 3,
     "Disability Rights UK": 2,
     "Disability Scoop": 2,
     "The 19th": 2,
@@ -99,5 +99,5 @@
     "UN News - Peace and Security": 1,
     "Yale E360": 1
   },
-  "duration_seconds": 3.8
+  "duration_seconds": 2.93
 }
