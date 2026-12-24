@@ -1,13 +1,43 @@
 {
-  "generated_at": "2026-12-23T21:53:10Z",
+  "generated_at": "2026-12-24T02:13:15Z",
   "feeds_total": 67,
-  "feeds_succeeded": 64,
-  "feeds_failed": 3,
+  "feeds_succeeded": 58,
+  "feeds_failed": 9,
   "failed_feeds": [
+    {
+      "name": "allAfrica",
+      "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+      "error": "URLError: [Errno 111] Connection refused"
+    },
+    {
+      "name": "Big Brother Watch",
+      "url": "https://bigbrotherwatch.org.uk/feed/",
+      "error": "ParseError: mismatched tag: line 93, column 2"
+    },
     {
       "name": "Climate Home News",
       "url": "https://www.climatechangenews.com/feed/",
       "error": "HTTP 403 Forbidden"
+    },
+    {
+      "name": "ICRC News",
+      "url": "https://www.icrc.org/en/rss/news",
+      "error": "HTTP 403 Forbidden"
+    },
+    {
+      "name": "ILGA-Europe",
+      "url": "https://www.ilga-europe.org/feed/",
+      "error": "ParseError: mismatched tag: line 93, column 2"
+    },
+    {
+      "name": "ReliefWeb Updates",
+      "url": "https://reliefweb.int/updates/rss.xml",
+      "error": "ParseError: no element found: line 1, column 0"
+    },
+    {
+      "name": "Statewatch",
+      "url": "https://www.statewatch.org/rss/",
+      "error": "ParseError: mismatched tag: line 93, column 2"
     },
     {
       "name": "Times of Israel",
@@ -20,31 +50,31 @@
       "error": "HTTP 403 Forbidden"
     }
   ],
-  "items_raw": 1484,
-  "items_dropped_duplicate_url": 78,
+  "items_raw": 1333,
+  "items_dropped_duplicate_url": 74,
   "items_dropped_duplicate_headline": 21,
-  "items_after_dedupe": 1385,
-  "items_dropped_source_cap": 319,
-  "items_after_source_cap": 1066,
-  "items_truncated_to_limit": 666,
+  "items_after_dedupe": 1238,
+  "items_dropped_source_cap": 277,
+  "items_after_source_cap": 961,
+  "items_truncated_to_limit": 561,
   "items_final": 400,
   "max_items": 400,
   "max_per_source": 25,
   "category_counts": {
-    "Conflict, Wars & Crises": 232,
-    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 66,
-    "Migration, Climate Justice & Global Economy": 50,
-    "Human Rights, Protests & Civil Liberties": 44,
-    "Humanitarian, Famine & Health": 8
+    "Conflict, Wars & Crises": 205,
+    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 79,
+    "Migration, Climate Justice & Global Economy": 53,
+    "Human Rights, Protests & Civil Liberties": 49,
+    "Humanitarian, Famine & Health": 14
   },
   "region_counts": {
-    "Americas": 106,
-    "Global": 93,
-    "Africa": 91,
-    "Middle East": 71,
-    "Europe": 45,
-    "Asia-Pacific": 33,
-    "UK": 16
+    "Americas": 121,
+    "Global": 104,
+    "Middle East": 74,
+    "Africa": 64,
+    "Europe": 48,
+    "Asia-Pacific": 41,
+    "UK": 14
   },
   "source_counts": {
     "Africanews": 25,
@@ -52,48 +82,46 @@
     "Mongabay": 25,
     "PinkNews": 25,
     "Truthout": 25,
-    "allAfrica": 25,
     "France24 World": 23,
-    "ReliefWeb Updates": 20,
+    "BBC World": 19,
     "Middle East Eye": 18,
-    "Advocate": 15,
-    "BBC World": 14,
-    "BBC Europe": 11,
+    "Advocate": 17,
+    "Them": 16,
+    "BBC Europe": 15,
+    "BBC Middle East": 12,
     "DW World": 11,
+    "Democracy Now": 11,
     "Inside Climate News": 10,
-    "BBC Middle East": 9,
+    "Ms. Magazine": 10,
+    "NPR World": 10,
     "Grist": 9,
-    "NPR World": 9,
-    "Them": 9,
-    "Democracy Now": 8,
-    "Ms. Magazine": 8,
-    "BBC Africa": 7,
+    "BBC Africa": 8,
+    "ICT (Indigenous news)": 8,
+    "Action Against Hunger": 6,
     "Channel 4 News World": 6,
-    "ICT (Indigenous news)": 6,
-    "EFF Deeplinks": 5,
-    "ICRC News": 4,
-    "The Conversation Global": 4,
-    "UN News - All": 4,
-    "Action Against Hunger": 3,
-    "Committee to Protect Journalists": 3,
+    "Committee to Protect Journalists": 6,
+    "EFF Deeplinks": 6,
+    "The Conversation Global": 6,
+    "Migration Policy Institute": 5,
+    "Sky News World": 5,
+    "UN News - All": 5,
+    "UN News - Humanitarian Aid": 4,
+    "Amnesty International": 3,
     "Global Voices": 3,
     "Human Rights Watch": 3,
     "Mada Masr": 3,
-    "Sky News World": 3,
-    "UN News - Humanitarian Aid": 3,
-    "Amnesty International": 2,
     "Article 19": 2,
     "Cultural Survival": 2,
-    "Migration Policy Institute": 2,
+    "UN News - Health": 2,
     "UN News - Human Rights": 2,
     "Yale E360": 2,
     "DeSmog": 1,
     "Disability Rights UK": 1,
     "Freedom House": 1,
     "MSF International": 1,
+    "Oxfam International": 1,
     "UN News - Climate": 1,
-    "UN News - Health": 1,
     "openDemocracy": 1
   },
-  "duration_seconds": 3.66
+  "duration_seconds": 2.82
 }
