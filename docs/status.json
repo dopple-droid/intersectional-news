@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:09:10Z",
+  "generated_at": "2026-12-25T09:19:18Z",
   "feeds_total": 67,
   "feeds_succeeded": 64,
   "feeds_failed": 3,
@@ -20,31 +20,31 @@
       "error": "HTTP 403 Forbidden"
     }
   ],
-  "items_raw": 1477,
-  "items_dropped_duplicate_url": 68,
+  "items_raw": 1474,
+  "items_dropped_duplicate_url": 67,
   "items_dropped_duplicate_headline": 19,
-  "items_after_dedupe": 1390,
-  "items_dropped_source_cap": 318,
-  "items_after_source_cap": 1072,
-  "items_truncated_to_limit": 672,
+  "items_after_dedupe": 1388,
+  "items_dropped_source_cap": 314,
+  "items_after_source_cap": 1074,
+  "items_truncated_to_limit": 674,
   "items_final": 400,
   "max_items": 400,
   "max_per_source": 25,
   "category_counts": {
-    "Conflict, Wars & Crises": 243,
-    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 69,
+    "Conflict, Wars & Crises": 244,
+    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 68,
     "Human Rights, Protests & Civil Liberties": 40,
     "Migration, Climate Justice & Global Economy": 40,
     "Humanitarian, Famine & Health": 8
   },
   "region_counts": {
-    "Africa": 96,
-    "Americas": 95,
-    "Global": 91,
-    "Middle East": 65,
-    "Europe": 58,
-    "Asia-Pacific": 45,
-    "UK": 10
+    "Americas": 99,
+    "Africa": 97,
+    "Global": 94,
+    "Middle East": 60,
+    "Europe": 56,
+    "Asia-Pacific": 47,
+    "UK": 9
   },
   "source_counts": {
     "Africanews": 25,
@@ -54,19 +54,19 @@
     "Truthout": 25,
     "allAfrica": 25,
     "France24 World": 24,
-    "BBC World": 20,
+    "BBC World": 22,
     "ReliefWeb Updates": 20,
     "Advocate": 18,
     "Middle East Eye": 18,
     "BBC Europe": 16,
     "DW World": 11,
-    "Them": 11,
     "NPR World": 10,
+    "Them": 10,
     "BBC Africa": 8,
     "BBC Middle East": 7,
-    "Channel 4 News World": 7,
     "ICT (Indigenous news)": 7,
     "Inside Climate News": 7,
+    "Channel 4 News World": 6,
     "Democracy Now": 6,
     "Ms. Magazine": 6,
     "Sky News World": 6,
@@ -91,5 +91,5 @@
     "UN News - Migrants & Refugees": 1,
     "Yale E360": 1
   },
-  "duration_seconds": 3.89
+  "duration_seconds": 3.15
 }
