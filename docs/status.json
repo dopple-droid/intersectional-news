@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T20:01:51Z",
+  "generated_at": "2026-12-31T01:12:30Z",
   "feeds_total": 67,
   "feeds_succeeded": 64,
   "feeds_failed": 3,
@@ -20,8 +20,8 @@
       "error": "HTTP 403 Forbidden"
     }
   ],
-  "items_raw": 1480,
-  "items_dropped_duplicate_url": 78,
+  "items_raw": 1478,
+  "items_dropped_duplicate_url": 76,
   "items_dropped_duplicate_headline": 16,
   "items_after_dedupe": 1386,
   "items_dropped_source_cap": 315,
@@ -31,20 +31,20 @@
   "max_items": 400,
   "max_per_source": 25,
   "category_counts": {
-    "Conflict, Wars & Crises": 257,
-    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 63,
+    "Conflict, Wars & Crises": 252,
+    "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous": 68,
     "Migration, Climate Justice & Global Economy": 37,
     "Human Rights, Protests & Civil Liberties": 34,
     "Humanitarian, Famine & Health": 9
   },
   "region_counts": {
-    "Americas": 137,
-    "Africa": 92,
-    "Global": 81,
-    "Middle East": 58,
-    "Europe": 50,
-    "Asia-Pacific": 29,
-    "UK": 16
+    "Americas": 142,
+    "Africa": 91,
+    "Global": 82,
+    "Middle East": 62,
+    "Europe": 49,
+    "Asia-Pacific": 35,
+    "UK": 14
   },
   "source_counts": {
     "Africanews": 25,
@@ -55,28 +55,28 @@
     "allAfrica": 25,
     "France24 World": 24,
     "ReliefWeb Updates": 20,
+    "Advocate": 19,
+    "Middle East Eye": 19,
     "BBC World": 18,
-    "Middle East Eye": 18,
-    "Advocate": 15,
-    "BBC Europe": 15,
+    "BBC Europe": 14,
     "DW World": 13,
-    "Channel 4 News World": 12,
     "Democracy Now": 12,
+    "Them": 11,
     "BBC Africa": 10,
+    "Channel 4 News World": 10,
     "NPR World": 10,
-    "Sky News World": 10,
-    "Them": 10,
     "ICT (Indigenous news)": 8,
+    "Sky News World": 8,
     "Inside Climate News": 7,
+    "Global Voices": 5,
     "Ms. Magazine": 5,
-    "BBC Middle East": 4,
     "EFF Deeplinks": 4,
-    "Global Voices": 4,
     "UN News - Humanitarian Aid": 4,
     "UN News - Peace and Security": 4,
     "MSF International": 3,
     "The Conversation Global": 3,
     "Amnesty International": 2,
+    "BBC Middle East": 2,
     "ICRC News": 2,
     "Mada Masr": 2,
     "Migration Policy Institute": 2,
@@ -89,5 +89,5 @@
     "UN News - Migrants & Refugees": 1,
     "openDemocracy": 1
   },
-  "duration_seconds": 4.2
+  "duration_seconds": 3.4
 }
