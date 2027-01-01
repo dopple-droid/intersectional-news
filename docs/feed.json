@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:27:57Z",
+  "generated_at": "2027-01-01T03:03:37Z",
   "item_count": 400,
   "items": [
     {
@@ -27,52 +27,675 @@
       "url": "https://www.migrationpolicy.org/event/entrenching-first-year-shift-immigration-policy-trumps-second-year"
     },
     {
-      "id": "9305f5f216b99ce5",
-      "title": "‘I’m kind of a freak’: Queer rock star Carole Pope given one of Canada’s highest honours",
-      "snippet": "The Rough Trade singer had radio stations reaching for the bleep button in 1980. Now she’s in the Order of Canada The post ‘I’m kind of a freak’: Queer rock star Carole Pope given one of Canada’s…",
+      "id": "616f10f1997986f9",
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "snippet": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T02:52:11Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+    },
+    {
+      "id": "8dfcec0aec29f300",
+      "title": "Kim Jong Un urges Cuba to ‘safeguard its sovereignty’ following US strikes",
+      "snippet": "North Korean leader backs Havana after US attack and praises advances in Pyongyang’s missile defence capabilities.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas",
+        "Asia-Pacific"
+      ],
+      "published_at": "2027-01-01T02:47:11Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss"
+    },
+    {
+      "id": "d5653ea4956996be",
+      "title": "Gaza families live in dire conditions as world ushers in New Year",
+      "snippet": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T02:45:44Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss"
+    },
+    {
+      "id": "3135d8fe8a55b45c",
+      "title": "California's Rose Parade postponed for first time ever over relentless storm",
+      "snippet": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T02:43:08Z",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
+    },
+    {
+      "id": "7719453b97bd9182",
+      "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
+      "snippet": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T02:18:25Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
+    },
+    {
+      "id": "471dbb2f7518c4fb",
+      "title": "ICT’s top stories from 2026",
+      "snippet": "Politics, anniversary commemorations, America 250 and more The post ICT’s top stories from 2026 appeared first on ICT .",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T02:00:00Z",
+      "url": "https://ictnews.org/news/icts-top-stories-from-2026"
+    },
+    {
+      "id": "668f3799a75985e4",
+      "title": "In the Comoros, reforestation takes root when farmers pick the trees",
+      "snippet": "On the steep slopes above Ngandzale, a village on the island of Anjouan in the Comoros, heavy rains used to carry away Ahmed Attoumane’s soil. Now tree roots hold it in place. “I gained more land…",
+      "source": "Mongabay",
+      "category": "Migration, Climate Justice & Global Economy",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:56:32Z",
+      "url": "https://news.mongabay.com/2027/01/in-the-comoros-reforestation-takes-root-when-farmers-pick-the-trees"
+    },
+    {
+      "id": "a7749593784f4e0f",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "snippet": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2027-01-01T01:43:18Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o"
+    },
+    {
+      "id": "189cef34bf939c00",
+      "title": "Trump announces 15 percent tariff on copper imports to US",
+      "snippet": "White House says tariff will take effect from Friday and double to 30 percent in January 2028.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T01:41:26Z",
+      "url": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss"
+    },
+    {
+      "id": "09c39bf38ad7e80d",
+      "title": "Indonesia’s new packaging waste rules could boost reuse, but recycling remains the priority",
+      "snippet": "JAKARTA — Indonesia is preparing a new regulation that would require companies to take greater responsibility for collecting and managing packaging waste after consumers use their products. It will…",
+      "source": "Mongabay",
+      "category": "Migration, Climate Justice & Global Economy",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2027-01-01T01:37:52Z",
+      "url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority"
+    },
+    {
+      "id": "83314297d78b3827",
+      "title": "Dad says 30 men have come to his house for sex because of a fake Jack’d profile",
+      "snippet": "They’ve knocked at 3am, looked through his windows and walked into his garage The post Dad says 30 men have come to his house for sex because of a fake Jack’d profile appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:35:46Z",
+      "url": "https://www.thepinknews.com/2027/01/01/fake-jackd-profile-georgia-dad-30-men-house"
+    },
+    {
+      "id": "56ec5fe06968d0a6",
+      "title": "Trans critic pulls Harry Potter review after admitting she hadn’t watched it: ‘That’s the point’",
+      "snippet": "Jessie Gender gave HBO’s series a ‘Rotten’ rating over JK Rowling’s views on trans people The post Trans critic pulls Harry Potter review after admitting she hadn’t watched it: ‘That’s the point’…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:35:38Z",
+      "url": "https://www.thepinknews.com/2027/01/01/jessie-gender-harry-potter-review-rotten-tomatoes-removed"
+    },
+    {
+      "id": "f3b31d0d0f1dd8c1",
+      "title": "Nigeria recalls UN ambassador over Cuba remarks",
+      "snippet": "Abuja distances itself from comments attributed to Jimoh Ibrahim condemning US attacks on Cuba.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T01:34:18Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss"
+    },
+    {
+      "id": "5b3a95ca40507fd6",
+      "title": "Terri White, the Broadway star married on stage by Colman Domingo, has died aged 78",
+      "snippet": "She slept in a New York park after losing her home, then made a triumphant return to Broadway The post Terri White, the Broadway star married on stage by Colman Domingo, has died aged 78 appeared…",
       "source": "PinkNews",
       "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
       "regions": [
         "Americas"
       ],
-      "published_at": "2026-12-31T22:23:20Z",
-      "url": "https://www.thepinknews.com/2026/12/31/carole-pope-order-of-canada-rough-trade-queer"
+      "published_at": "2027-01-01T01:29:16Z",
+      "url": "https://www.thepinknews.com/2027/01/01/terri-white-broadway-star-dies-78"
     },
     {
-      "id": "01cd534da2db5176",
-      "title": "Is it bad luck to clean on New Year’s Day? The rules on hoovering, bins and washing your hair",
-      "snippet": "Superstition says to put the hoover away until 2 January, but New Year’s Eve is a different story The post Is it bad luck to clean on New Year’s Day? The rules on hoovering, bins and washing your…",
+      "id": "504fad20672ebac5",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "snippet": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:08:55Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo"
+    },
+    {
+      "id": "51c84be236c73036",
+      "title": "Who is Stella Lefty? The Boston singer with the billionaire dad",
+      "snippet": "She’s had one of the biggest country hits of the year, and not everyone’s happy about it The post Who is Stella Lefty? The Boston singer with the billionaire dad appeared first on PinkNews | Latest…",
       "source": "PinkNews",
       "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
       "regions": [
         "Global"
       ],
-      "published_at": "2026-12-31T22:23:17Z",
-      "url": "https://www.thepinknews.com/2026/12/31/is-it-bad-luck-to-clean-new-years-day-eve-superstition"
+      "published_at": "2027-01-01T01:06:52Z",
+      "url": "https://www.thepinknews.com/2027/01/01/who-is-stella-lefty-boston-singer-dad-boyfriend"
     },
     {
-      "id": "5c775240de07a4d7",
-      "title": "Energy bills go up 26% on 1 January: how much more you’ll pay and what to do now",
-      "snippet": "The new price cap adds about £37 a month to a typical bill, and there’s one quick job worth doing first The post Energy bills go up 26% on 1 January: how much more you’ll pay and what to do now…",
+      "id": "d022204781eff1e1",
+      "title": "Who is Druski? The comedian Ryan Seacrest handed Chicago to on New Year’s Eve",
+      "snippet": "He’s 32, he’s single and his Erika Kirk sketch had 100 million views The post Who is Druski? The comedian Ryan Seacrest handed Chicago to on New Year’s Eve appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T01:06:45Z",
+      "url": "https://www.thepinknews.com/2027/01/01/who-is-druski-comedian-real-name-age-dating"
+    },
+    {
+      "id": "1de0c5ce89bf748b",
+      "title": "Who are RAYE’s sisters? Meet Amma and Absolutely",
+      "snippet": "One’s named her album Middle Child, one’s moved to LA, and there’s a fourth sister too The post Who are RAYE’s sisters? Meet Amma and Absolutely appeared first on PinkNews | Latest lesbian, gay, bi…",
       "source": "PinkNews",
       "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
       "regions": [
         "Global"
       ],
-      "published_at": "2026-12-31T22:23:13Z",
-      "url": "https://www.thepinknews.com/2026/12/31/energy-price-cap-january-2027-bills-rise-how-much"
+      "published_at": "2027-01-01T01:06:40Z",
+      "url": "https://www.thepinknews.com/2027/01/01/raye-sisters-amma-absolutely-who-are-they"
     },
     {
-      "id": "bdd66952971681ea",
-      "title": "London New Year’s Day Parade 2027: start time, route, line-up and whether it’ll snow",
-      "snippet": "The Teletubbies, Gareth Gates and more than 8,000 other performers are heading for Piccadilly The post London New Year’s Day Parade 2027: start time, route, line-up and whether it’ll snow appeared…",
+      "id": "adf3e40e79b90fa9",
+      "title": "Who are The Beaches? The queer story behind that Off Campus song",
+      "snippet": "That yearning hockey romance song? It’s about the guitarist’s ex-girlfriend The post Who are The Beaches? The queer story behind that Off Campus song appeared first on PinkNews | Latest lesbian, gay…",
       "source": "PinkNews",
       "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
       "regions": [
-        "UK"
+        "Global"
       ],
-      "published_at": "2026-12-31T22:23:07Z",
-      "url": "https://www.thepinknews.com/2026/12/31/london-new-years-day-parade-2027-time-route-line-up"
+      "published_at": "2027-01-01T01:06:35Z",
+      "url": "https://www.thepinknews.com/2027/01/01/who-are-the-beaches-band-queer-members-edge-of-the-earth"
+    },
+    {
+      "id": "63975b2fbf239524",
+      "title": "European leaders address war, economic challenges in New Year messages",
+      "snippet": "From Ukraine to Italy, leaders call for greater security and reflect on the financial pressures facing households.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-01T01:05:39Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss"
+    },
+    {
+      "id": "b7b0ba22e5aff1aa",
+      "title": "Boyz II Men now: where is the fourth member, and why are they going country?",
+      "snippet": "They’re down to three, but the bass singer keeps turning up The post Boyz II Men now: where is the fourth member, and why are they going country? appeared first on PinkNews | Latest lesbian, gay, bi…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:05:02Z",
+      "url": "https://www.thepinknews.com/2027/01/01/boyz-ii-men-now-members-michael-mccary-country-album"
+    },
+    {
+      "id": "dfd80f30d081f7ae",
+      "title": "Who sings in Journey now, and what happened to Steve Perry?",
+      "snippet": "Their singer tried to quit, their drummer has died and the farewell tour may not be a farewell The post Who sings in Journey now, and what happened to Steve Perry? appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:04:59Z",
+      "url": "https://www.thepinknews.com/2027/01/01/journey-lead-singer-now-arnel-pineda-steve-perry"
+    },
+    {
+      "id": "b999bbeeb38724ab",
+      "title": "Natasha Bedingfield now: her husband, her son and why Unwritten won’t go away",
+      "snippet": "She’s 45, she’s touring with her nine-year-old and she’s never been more popular The post Natasha Bedingfield now: her husband, her son and why Unwritten won’t go away appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:04:56Z",
+      "url": "https://www.thepinknews.com/2027/01/01/natasha-bedingfield-now-husband-son-unwritten"
+    },
+    {
+      "id": "72747e9a21db0383",
+      "title": "Carly Rae Jepsen now: the baby named after Heated Rivalry and the tour he’s going on",
+      "snippet": "She’s 41, she’s married and she’s about to take a one-year-old on the road The post Carly Rae Jepsen now: the baby named after Heated Rivalry and the tour he’s going on appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:04:51Z",
+      "url": "https://www.thepinknews.com/2027/01/01/carly-rae-jepsen-now-husband-baby-tour-2027"
+    },
+    {
+      "id": "fd9b61399083c88b",
+      "title": "Sign language interpreter steals the show at LA storm briefing: ‘I understood everything’",
+      "snippet": "Susan Wheeler has gone viral for her very expressive flood warning, and there’s a good reason for it The post Sign language interpreter steals the show at LA storm briefing: ‘I understood everything’…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:04:46Z",
+      "url": "https://www.thepinknews.com/2027/01/01/sign-language-interpreter-la-storm-briefing-viral-susan-wheeler"
+    },
+    {
+      "id": "de2b47ee01f80501",
+      "title": "Nicole Kidman sees in 2027 with rumoured boyfriend Michael Reinstein",
+      "snippet": "He was among the guests at her New Year’s Eve party in Sydney, a year after her divorce The post Nicole Kidman sees in 2027 with rumoured boyfriend Michael Reinstein appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2027-01-01T01:04:43Z",
+      "url": "https://www.thepinknews.com/2027/01/01/nicole-kidman-boyfriend-michael-reinstein-new-years-eve"
+    },
+    {
+      "id": "e6d46e25fa31d613",
+      "title": "Who is Jonathan Bennett’s husband? Inside the Mean Girls star’s marriage to Jaymes Vaughan",
+      "snippet": "They met on camera, had kissed by the end of the afternoon and have been together for 10 years The post Who is Jonathan Bennett’s husband? Inside the Mean Girls star’s marriage to Jaymes Vaughan…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:04:38Z",
+      "url": "https://www.thepinknews.com/2027/01/01/jonathan-bennett-husband-jaymes-vaughan-how-they-met"
+    },
+    {
+      "id": "7724cb3e7a9ecdc8",
+      "title": "Lana Del Rey is releasing two albums on the same day",
+      "snippet": "Stove and You’ve Got a Friend are both out in April, and there’s a wedding version too The post Lana Del Rey is releasing two albums on the same day appeared first on PinkNews | Latest lesbian, gay…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:04:33Z",
+      "url": "https://www.thepinknews.com/2027/01/01/lana-del-rey-new-albums-stove-youve-got-a-friend-tracklist"
+    },
+    {
+      "id": "477620275670e5da",
+      "title": "Chappell Roan says her second album is ‘80% written’ – and she’s happy again",
+      "snippet": "She once thought it might take five years. Then she did a self-help workbook The post Chappell Roan says her second album is ‘80% written’ – and she’s happy again appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T01:04:28Z",
+      "url": "https://www.thepinknews.com/2027/01/01/chappell-roan-second-album-80-per-cent-written"
+    },
+    {
+      "id": "d98a0e7e309bd9f7",
+      "title": "Why LPSG and 4chan are pulling their porn – and why X isn’t",
+      "snippet": "A new California law has sent the internet’s rudest corners into a panic The post Why LPSG and 4chan are pulling their porn – and why X isn’t appeared first on PinkNews | Latest lesbian, gay, bi and…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T01:04:21Z",
+      "url": "https://www.thepinknews.com/2027/01/01/lpsg-4chan-porn-california-law-ab-1705"
+    },
+    {
+      "id": "32b2aa975a82a95b",
+      "title": "Betting on the Cuba strike: What we know",
+      "snippet": "US enacts new law banning bets on wars as Polymarket traders again reap profits minutes after Cuba attack.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T00:58:06Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss"
+    },
+    {
+      "id": "ae70b97cb62fb754",
+      "title": "South Africans turn to drones to help tackle sky-high crime rate",
+      "snippet": "South Africa has one of the world's crime rates - now security firms are taking to the skies to try and curb it.",
+      "source": "BBC Africa",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-01T00:38:44Z",
+      "url": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo"
+    },
+    {
+      "id": "4670c852774a32fc",
+      "title": "Kenya aid cuts deepen refugee hunger",
+      "snippet": "More than 625,000 refugees risk losing food assistance as funding runs short.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-01T00:32:37Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss"
+    },
+    {
+      "id": "5dc56615a9644d46",
+      "title": "Steps now: who’s gay, who’s married and which one moved to Dubai",
+      "snippet": "The five of them turn 30 as a band this year, and there’s been marriage, twins and a musical since Tragedy The post Steps now: who’s gay, who’s married and which one moved to Dubai appeared first on…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T00:31:33Z",
+      "url": "https://www.thepinknews.com/2027/01/01/steps-band-members-now-partners-ages-gay"
+    },
+    {
+      "id": "656f18b16ebbe402",
+      "title": "Blue now: who’s gay, who’s married and what Duncan and Lee have said about those rumours",
+      "snippet": "The band are 25 years into their career, and their love lives have been a lot more eventful than most boy bands’ The post Blue now: who’s gay, who’s married and what Duncan and Lee have said about…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T00:31:28Z",
+      "url": "https://www.thepinknews.com/2027/01/01/blue-band-members-now-partners-ages-gay"
+    },
+    {
+      "id": "5643349d73414871",
+      "title": "Mongabay’s most-read Australia stories of 2026",
+      "snippet": "Australia has long been on Mongabay’s radar. In early 2026, we expanded our coverage of the country, focusing on Australia’s unique wildlife, ecosystems and the threats they face, as well as…",
+      "source": "Mongabay",
+      "category": "Migration, Climate Justice & Global Economy",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2027-01-01T00:30:06Z",
+      "url": "https://news.mongabay.com/2027/01/mongabays-most-read-australia-stories-of-2026"
+    },
+    {
+      "id": "d6c575f0f591b79c",
+      "title": "US raises tariffs on Canadian autos from 25 to 35 percent",
+      "snippet": "Trump says Canada has been 'ripping us off for years' as he escalates tensions with the US's neighbour.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T00:17:15Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"
+    },
+    {
+      "id": "3ba7fa6b4caebdab",
+      "title": "Trump says ‘nothing imminent’ planned on Iran, Tehran warns ‘ready for war’",
+      "snippet": "Regional diplomatic efforts are intensifying amid fears of renewed hostilities between the US and Iran.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T00:16:17Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+    },
+    {
+      "id": "531ac1e5f6e81cb0",
+      "title": "The Traitors 2027 cast: meet all 23 players and the secrets they’re hiding",
+      "snippet": "A poker player posing as a wine merchant, a gay recycling warden who wants to be a Traitor, and a 72-year-old who says she’s ‘horribly cunning’ The post The Traitors 2027 cast: meet all 23 players…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T00:10:46Z",
+      "url": "https://www.thepinknews.com/2027/01/01/the-traitors-2027-cast-contestants"
+    },
+    {
+      "id": "94155a41a0524e55",
+      "title": "Danes brave icy North Sea for New Year’s Eve swim",
+      "snippet": "Thousands gathered in Sondervig on Denmark's west coast for an annual New Year's Eve swim in the icy North Sea.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-01T00:06:57Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss"
+    },
+    {
+      "id": "cc9654d36856acdb",
+      "title": "Iran war live: Trump says ‘nothing imminent’ on Iran as US weighs options",
+      "snippet": "Trump says ‘nothing imminent’ on Iran, accusing Tehran of ‘misbehaving’ as US officials weigh their next steps.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T00:00:00Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+    },
+    {
+      "id": "57680c45c76fd200",
+      "title": "Yemeni government forces renew amnesty offer for Houthi defectors",
+      "snippet": "Yemeni government forces renew amnesty offer for Houthi defectors Yemeni government forces have renewed their September call on Houthi fighters to abandon the group amid intense fighting in Taiz…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2026-12-31T23:58:09Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemeni-government-forces-renew-amnesty-offer-houthi-defectors",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "24809cbc963cae25",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "snippet": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas",
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-31T23:49:15Z",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
+    },
+    {
+      "id": "87a8158abe55e502",
+      "title": "China’s Xi urges Taiwanese to support ‘reunification’ in New Year address",
+      "snippet": "Xi’s call comes days after Trump suggested Taiwan was part of China, raising concerns in Taipei over US policy.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas",
+        "Asia-Pacific"
+      ],
+      "published_at": "2026-12-31T23:47:25Z",
+      "url": "https://www.aljazeera.com/news/2026/12/31/chinas-xi-urges-taiwanese-to-support-reunification-in-new-year-address?traffic_source=rss"
+    },
+    {
+      "id": "986330f993f6c014",
+      "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+      "snippet": "Cessation of hostilities could allow much-needed humanitarian access to areas devastated by the Ebola virus.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-31T23:45:46Z",
+      "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
+    },
+    {
+      "id": "3c01014944de00dc",
+      "title": "Is The Big NYE Party with Steps and Blue live? Sorry, no",
+      "snippet": "Rylan’s Tragedy moment with Steps was filmed before New Year’s Eve, but the fireworks at midnight are the real thing The post Is The Big NYE Party with Steps and Blue live? Sorry, no appeared first…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-31T23:33:17Z",
+      "url": "https://www.thepinknews.com/2026/12/31/is-big-nye-party-steps-blue-live"
+    },
+    {
+      "id": "0d8e3e44fc0b383f",
+      "title": "Muscogee creation site named a National Park",
+      "snippet": "Ocmulgee Mounds becomes first such designation in Georgia The post Muscogee creation site named a National Park appeared first on ICT .",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-31T23:30:00Z",
+      "url": "https://ictnews.org/news/newest-national-park-is-muscogee-nations-birthplace"
+    },
+    {
+      "id": "197e8585c7567717",
+      "title": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees",
+      "snippet": "Iran to host regional summit, with Egypt, Saudi Arabia among expected attendees Iran will host a regional summit in Tehran next week, Iran’s foreign ministry spokesman Esmaeil Baghaei said on Friday…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Africa"
+      ],
+      "published_at": "2026-12-31T23:29:15Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-host-regional-summit-egypt-saudi-arabia-among-expected-attendees",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "a0924ce868be8348",
+      "title": "Ohio governor signs bill with language protecting parents who reject their trans children",
+      "snippet": "This story originally appeared on The Buckeye Flame .",
+      "source": "Advocate",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-31T23:15:51Z",
+      "url": "https://www.advocate.com/politics/states/ohio-law-parents-transgender-children"
+    },
+    {
+      "id": "6803c70a7b85e2f0",
+      "title": "Is Elsinore a true story? What really happened between Ian Charleson and Derek Jarman",
+      "snippet": "Andrew Scott’s film gives the two men a tender last meeting. In real life, they never reconnected after falling out The post Is Elsinore a true story? What really happened between Ian Charleson and…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-31T23:08:44Z",
+      "url": "https://www.thepinknews.com/2026/12/31/is-elsinore-true-story-ian-charleson-derek-jarman"
+    },
+    {
+      "id": "aeb1379530ae20e3",
+      "title": "Twilight Zone marathon 2027: the schedule, channels and episodes not to miss",
+      "snippet": "There are two marathons this year, and the very first episode stars a gay actor in a town with nobody in it The post Twilight Zone marathon 2027: the schedule, channels and episodes not to miss…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-31T22:57:56Z",
+      "url": "https://www.thepinknews.com/2026/12/31/twilight-zone-marathon-2027-schedule"
+    },
+    {
+      "id": "13a2fb076d7a0abc",
+      "title": "What’s on TV tonight? Every big US New Year’s Eve special, with times and channels",
+      "snippet": "Ryan Seacrest and Rita Ora, Andy Cohen and Anderson Cooper, or a Dolly Parton tribute: here’s who’s on and when The post What’s on TV tonight? Every big US New Year’s Eve special, with times and…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-31T22:57:53Z",
+      "url": "https://www.thepinknews.com/2026/12/31/new-years-eve-tv-specials-2026-us-schedule"
+    },
+    {
+      "id": "7c8a99a2b609c78c",
+      "title": "Nashville’s Big Bash: start time, performers and how to watch on New Year’s Eve",
+      "snippet": "TJ Osborne, Miranda Lambert and Kristin Chenoweth are all on the bill for CBS’s big country music party The post Nashville’s Big Bash: start time, performers and how to watch on New Year’s Eve…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-31T22:57:49Z",
+      "url": "https://www.thepinknews.com/2026/12/31/nashvilles-big-bash-2026-start-time-performers"
+    },
+    {
+      "id": "0969734ef716984d",
+      "title": "Palestinian US citizen detained by Israel begins hunger strike, family says",
+      "snippet": "Palestinian US citizen detained by Israel begins hunger strike, family says A Palestinian American detained by Israel has begun a hunger strike to demand his immediate release and faces a 4 January…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2026-12-31T22:54:43Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-us-citizen-detained-israel-begins-hunger-strike-family-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "b1ff2501edfc2a10",
+      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
+      "snippet": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-31T22:27:48Z",
+      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
     },
     {
       "id": "05a5fb4e52214f22",
@@ -89,11 +712,13 @@
     {
       "id": "1232e95a7b85f25c",
       "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
-      "snippet": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
+      "snippet": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
       "source": "BBC World",
       "category": "Conflict, Wars & Crises",
       "regions": [
-        "Middle East"
+        "Europe",
+        "Middle East",
+        "Africa"
       ],
       "published_at": "2026-12-31T22:01:34Z",
       "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo"
@@ -137,164 +762,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o"
     },
     {
-      "id": "8c27bc2d0e849367",
-      "title": "The Titanic Cast After Jack And Rose",
-      "snippet": "Catch up with the stars of James Cameron’s 1997 film, from the grand staircase to the dance below deck. The post The Titanic Cast After Jack And Rose appeared first on PinkNews | Latest lesbian, gay…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:45:04Z",
-      "url": "https://www.thepinknews.com/2026/12/31/titanic-cast-where-are-they"
-    },
-    {
-      "id": "83b5e0410cf58acd",
-      "title": "What happened between Kathy Griffin and Anderson Cooper? Inside the New Year’s Eve fallout",
-      "snippet": "They rang in the new year together for a decade, until one photo ended it The post What happened between Kathy Griffin and Anderson Cooper? Inside the New Year’s Eve fallout appeared first on…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:43:46Z",
-      "url": "https://www.thepinknews.com/2026/12/31/kathy-griffin-anderson-cooper-fallout-cnn-new-years-eve"
-    },
-    {
-      "id": "36cb96571a4ae823",
-      "title": "Ohio governor signs bill on trans children, then tells lawmakers to ‘leave these people be’",
-      "snippet": "Mike DeWine called Republicans’ fixation on trans children “hurtful” and “wrong”, but signed their bill anyway The post Ohio governor signs bill on trans children, then tells lawmakers to ‘leave…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:43:43Z",
-      "url": "https://www.thepinknews.com/2026/12/31/ohio-governor-mike-dewine-signs-sb-422-trans-children"
-    },
-    {
-      "id": "ef4d73a48f5884ca",
-      "title": "What time to play ‘In the Air Tonight’ on New Year’s Eve so the drums hit at midnight",
-      "snippet": "Phil Collins has worked it out to the second, but there’s one thing that could ruin it The post What time to play ‘In the Air Tonight’ on New Year’s Eve so the drums hit at midnight appeared first on…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:43:39Z",
-      "url": "https://www.thepinknews.com/2026/12/31/in-the-air-tonight-new-years-eve-what-time-phil-collins-drums"
-    },
-    {
-      "id": "0aa0fed3f8a802a0",
-      "title": "Mary Bell has died, and victim Martin Brown’s sisters say they only found out ‘by chance’",
-      "snippet": "Bell was 10 when she killed Martin, four, and Brian Howe, three. Martin’s family still don’t know when she died The post Mary Bell has died, and victim Martin Brown’s sisters say they only found out…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:30:53Z",
-      "url": "https://www.thepinknews.com/2026/12/31/mary-bell-dead-martin-brown-brian-howe-sisters"
-    },
-    {
-      "id": "6e2903f1b0101809",
-      "title": "James Van Der Beek told his wife ‘I’m leaving you with my dad’ at the end of his life",
-      "snippet": "Kimberly Van Der Beek shared what the Dawson’s Creek star told her, with a photo of his father in his jacket The post James Van Der Beek told his wife ‘I’m leaving you with my dad’ at the end of his…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:30:49Z",
-      "url": "https://www.thepinknews.com/2026/12/31/james-van-der-beek-final-message-wife-kimberly"
-    },
-    {
-      "id": "ed78c74a4bd0fe66",
-      "title": "Trans wrestler Gabbi Tuft says she’s in OnlyFans’ top 1% after just nine days",
-      "snippet": "The former WWE star is thanking “all of Mommy’s good boys and girls”, and she’s got a message for the haters too The post Trans wrestler Gabbi Tuft says she’s in OnlyFans’ top 1% after just nine days…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:30:43Z",
-      "url": "https://www.thepinknews.com/2026/12/31/gabbi-tuft-onlyfans-trans-wwe-wrestler"
-    },
-    {
-      "id": "e94a61007505447e",
-      "title": "Will & Grace star Eric McCormack to pay ex-wife $10,000 a month until 2035",
-      "snippet": "Janet Leigh Holden also gets more than half a million dollars from his retirement savings, and a share of his Will & Grace money The post Will & Grace star Eric McCormack to pay ex-wife $10,000 a…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:30:39Z",
-      "url": "https://www.thepinknews.com/2026/12/31/eric-mccormack-divorce-settlement-janet-holden"
-    },
-    {
-      "id": "1f532511d9b895ea",
-      "title": "Missouri’s governor wants limits on trans healthcare and sport to last forever",
-      "snippet": "Two laws are due to run out in August 2027, but Republican Mike Kehoe wants to get rid of the end date The post Missouri’s governor wants limits on trans healthcare and sport to last forever appeared…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:30:36Z",
-      "url": "https://www.thepinknews.com/2026/12/31/missouri-governor-mike-kehoe-trans-laws-permanent"
-    },
-    {
-      "id": "56f65be6234513f2",
-      "title": "California can’t enforce its ban on forced outing against seven parents, US court rules",
-      "snippet": "A divided court said the law probably breaches the parents’ rights, but the law itself hasn’t been struck down The post California can’t enforce its ban on forced outing against seven parents, US…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "id": "058c9988e0f95250",
+      "title": "Trump 'briefed that Cuban drones could target his Florida estate'",
+      "snippet": "Donald Trump said he was briefed, ahead of the US strike on Cuba, that its drones could target his Mar-a-Lago estate in Florida - the site of December's G20 summit of world leaders.",
+      "source": "Sky News World",
+      "category": "Conflict, Wars & Crises",
       "regions": [
         "Americas"
       ],
-      "published_at": "2026-12-31T21:30:33Z",
-      "url": "https://www.thepinknews.com/2026/12/31/california-forced-outing-law-ab-1955-ninth-circuit-ruling"
-    },
-    {
-      "id": "7c67337e109fdba5",
-      "title": "Are Andy Cohen and Anderson Cooper a couple? The blind date that lasted 45 seconds",
-      "snippet": "They were set up by friends, and it was over before they’d even met. Now they host New Year’s Eve together The post Are Andy Cohen and Anderson Cooper a couple? The blind date that lasted 45 seconds…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:30:29Z",
-      "url": "https://www.thepinknews.com/2026/12/31/are-andy-cohen-and-anderson-cooper-a-couple"
-    },
-    {
-      "id": "43d35d76bfb1109f",
-      "title": "New Year’s Rockin’ Eve 2027: what time it starts, who’s performing and when they’re on",
-      "snippet": "Hilary Duff, Carly Rae Jepsen, RAYE and JADE are all on the bill, and Lainey Wilson has the slot before midnight The post New Year’s Rockin’ Eve 2027: what time it starts, who’s performing and when…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:30:26Z",
-      "url": "https://www.thepinknews.com/2026/12/31/new-years-rockin-eve-2027-performers-schedule-start-time"
-    },
-    {
-      "id": "fe11637d2eb2434d",
-      "title": "Who’s on Graham Norton’s New Year’s Eve show? Andrew Scott is back with his on-screen mum",
-      "snippet": "Claire Foy, Jamie Dornan and Michelle de Swarte are on the sofa too, with a song from Teddy Swims The post Who’s on Graham Norton’s New Year’s Eve show? Andrew Scott is back with his on-screen mum…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:30:22Z",
-      "url": "https://www.thepinknews.com/2026/12/31/graham-norton-new-years-eve-2026-guests-start-time"
+      "published_at": "2026-12-31T21:22:00Z",
+      "url": "https://news.sky.com/story/trump-claims-he-was-briefed-that-cuban-drones-could-target-his-florida-estate-13628984"
     },
     {
       "id": "09a05b91faa1def8",
-      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
       "snippet": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
       "source": "Al Jazeera",
       "category": "Conflict, Wars & Crises",
@@ -341,18 +822,6 @@
       ],
       "published_at": "2026-12-31T21:09:02Z",
       "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo"
-    },
-    {
-      "id": "95bde83895d765bd",
-      "title": "Where The Original Scream Cast Went After Woodsboro",
-      "snippet": "Thirty years after the original film, here’s what happened to the actors who made Woodsboro feel like a real place. The post Where The Original Scream Cast Went After Woodsboro appeared first on…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T21:05:04Z",
-      "url": "https://www.thepinknews.com/2026/12/31/scream-cast-where-are-they"
     },
     {
       "id": "16f7530acd5c712d",
@@ -464,18 +933,6 @@
       "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo"
     },
     {
-      "id": "80ab6286fcff69fc",
-      "title": "The Legally Blonde Cast: Where Are They Now?",
-      "snippet": "Six of the original cast reunited in New York for the film’s 25th anniversary in 2026. The post The Legally Blonde Cast: Where Are They Now? appeared first on PinkNews | Latest lesbian, gay, bi and…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-31T20:15:05Z",
-      "url": "https://www.thepinknews.com/2026/12/31/legally-blonde-cast-now"
-    },
-    {
       "id": "57d80cd7b7ef727c",
       "title": "Cities across the world are welcoming 2027",
       "snippet": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
@@ -551,78 +1008,6 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "e60c57327c52e6db",
-      "title": "Who is Kevin Sobieski? Meet Andy Cohen’s fiancé, from his job to his famous ex",
-      "snippet": "He’s a Harvard graduate who works in finance, and he’d never seen The Real Housewives The post Who is Kevin Sobieski? Meet Andy Cohen’s fiancé, from his job to his famous ex appeared first on…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T19:48:45Z",
-      "url": "https://www.thepinknews.com/2026/12/31/who-is-kevin-sobieski-andy-cohen-fiance"
-    },
-    {
-      "id": "17de0e0427536aef",
-      "title": "Teri Hatcher says life in London is ‘quite lonely’ – with a cat for company and not much hot water",
-      "snippet": "The Desperate Housewives star has compared her stay to ‘camping’ The post Teri Hatcher says life in London is ‘quite lonely’ – with a cat for company and not much hot water appeared first on PinkNews…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-31T19:48:42Z",
-      "url": "https://www.thepinknews.com/2026/12/31/teri-hatcher-london-lonely-flat-cat"
-    },
-    {
-      "id": "82867a358439e0cb",
-      "title": "You’ll soon pay an extra 20p for bottles and cans in the UK – here’s how to get it back",
-      "snippet": "The new deposit scheme starts in October, and it’ll cover everything from water to beer The post You’ll soon pay an extra 20p for bottles and cans in the UK – here’s how to get it back appeared first…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2026-12-31T19:48:39Z",
-      "url": "https://www.thepinknews.com/2026/12/31/20p-bottle-can-deposit-uk-october-2027"
-    },
-    {
-      "id": "858268056399e13c",
-      "title": "What time are the Critics Choice Awards 2027? How to watch, and the queer nominees to look out for",
-      "snippet": "Awards season starts this weekend, and it’s a big night for La Bola Negra The post What time are the Critics Choice Awards 2027? How to watch, and the queer nominees to look out for appeared first on…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T19:48:35Z",
-      "url": "https://www.thepinknews.com/2026/12/31/critics-choice-awards-2027-start-time-how-to-watch"
-    },
-    {
-      "id": "aa5f8164fd9b5cda",
-      "title": "Jack Black thinks Kate Winslet will ‘never work with me again’ after getting her name wrong",
-      "snippet": "He keeps calling his co-star in The Holiday by another famous Cate’s name The post Jack Black thinks Kate Winslet will ‘never work with me again’ after getting her name wrong appeared first on…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T19:48:32Z",
-      "url": "https://www.thepinknews.com/2026/12/31/jack-black-kate-winslet-cate-blanchett-the-holiday"
-    },
-    {
-      "id": "029363c2815e89b2",
-      "title": "La Voix takes a swipe at Susan Calman’s cruise job: ‘She’s only been on a ferry’",
-      "snippet": "Rylan Clark was already bracing for complaints – from Susan The post La Voix takes a swipe at Susan Calman’s cruise job: ‘She’s only been on a ferry’ appeared first on PinkNews | Latest lesbian, gay…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T19:48:29Z",
-      "url": "https://www.thepinknews.com/2026/12/31/la-voix-susan-calman-cruise-rylan-clark"
-    },
-    {
       "id": "03d054c8497b2ae5",
       "title": "Cuba opposition leader released after 57-hour detention, NGO says",
       "snippet": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
@@ -633,6 +1018,18 @@
       ],
       "published_at": "2026-12-31T19:42:42Z",
       "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss"
+    },
+    {
+      "id": "9b7ed4caad4eeacc",
+      "title": "Trans Wrestler Gabbi Tuft Pops Big Time in OnlyFans Debut",
+      "snippet": "This story originally appeared on Out . The newest name in the OnlyFans stable is boasting she’s already gone over. Gabbi Tuft , whose Burning Hammer dominated the WWE before she came out as…",
+      "source": "Them",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2026-12-31T19:31:39Z",
+      "url": "https://www.them.us/entertainment/celebrity/gabbi-tuft-onlyfans-earnings"
     },
     {
       "id": "91393f87ac70a696",
@@ -659,31 +1056,6 @@
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
     },
     {
-      "id": "34c030b3d1b9d5fa",
-      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "snippet": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Americas"
-      ],
-      "published_at": "2026-12-31T19:18:22Z",
-      "url": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss"
-    },
-    {
-      "id": "80a2e92fbdc3121e",
-      "title": "FCC approves second US data centre project in space",
-      "snippet": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-31T19:05:20Z",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss"
-    },
-    {
       "id": "4f267b2a23a33e36",
       "title": "We’re Obsessed With This Gay Elden Ring Video Series That Caught Kim Petras’ Eye",
       "snippet": "Here at Them , we declared the five-year old action role-playing game Elden Ring “in” for 2027 . Why would we do that when the game came out so long ago? Well, the Nintendo Switch 2 release just…",
@@ -694,18 +1066,6 @@
       ],
       "published_at": "2026-12-31T19:02:10Z",
       "url": "https://www.them.us/entertainment/elden-ring-gay-weapons-series"
-    },
-    {
-      "id": "3135d8fe8a55b45c",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "snippet": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-31T18:59:27Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
     },
     {
       "id": "f78a918b11f74f4e",
@@ -770,44 +1130,6 @@
       "url": "https://www.dw.com/en/india-s-space-start-ups-struggle-to-lift-off-commercially/a-80325929?maca=en-rss-en-world-4025-rdf"
     },
     {
-      "id": "25980d20115ca0bb",
-      "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-      "snippet": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-31T18:20:35Z",
-      "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss"
-    },
-    {
-      "id": "e6705c51dd2c47c3",
-      "title": "Cuba deploys military vehicle in Havana after US strike",
-      "snippet": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-31T18:16:35Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
-    },
-    {
-      "id": "1988623706f06419",
-      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
-      "snippet": "US and Israeli pressure, as well as calls from inside Lebanon, are increasing for the LAF to confront Hezbollah.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-31T18:13:52Z",
-      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss"
-    },
-    {
       "id": "6c7b69c7cfa00f7f",
       "title": "France takes down ID and passport website as a precaution after hacks",
       "snippet": "The French website for processing ID cards, passports and driving licences was temporarily pulled offline \"as a precautionary measure\" on Thursday after users' personal data was stolen in the second…",
@@ -833,19 +1155,6 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "5d77c1a74368770b",
-      "title": "World welcomes 2027 with fireworks, music and traditional ceremonies",
-      "snippet": "Kiribati leads the way as celebrations move across time zones, from Sydney Harbour to New York’s Times Square.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-31T18:01:29Z",
-      "url": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies?traffic_source=rss"
-    },
-    {
       "id": "8876cd1525855ea6",
       "title": "Mozambique: BALAMA CCCM COMMUNITY CONSULTATION REPORT",
       "snippet": "Country: Mozambique Source: International Organization for Migration Please refer to the attached file. Between 21 and 23 December 2026, the International Organization for Migration (IOM), through…",
@@ -868,18 +1177,6 @@
       ],
       "published_at": "2026-12-31T17:56:41Z",
       "url": "https://www.them.us/entertainment/celebrity/andy-cohen-kevin-sobieski-engaged"
-    },
-    {
-      "id": "07c35b44f1c17b15",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "snippet": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-31T17:53:40Z",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o"
     },
     {
       "id": "f4e4d3223c3a276d",
@@ -980,20 +1277,6 @@
       "url": "https://reliefweb.int/report/nigeria/call-action-quarterly-report-second-and-third-quarters-2026-action-quarterly-report-second-and-third-quarters-2026"
     },
     {
-      "id": "2be14665fe191b06",
-      "title": "2026 in review: Wars, elections and the year’s biggest stories",
-      "snippet": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-31T17:06:28Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss"
-    },
-    {
       "id": "6d124d67a5c1f572",
       "title": "Former Liberia VP back in prison after house arrest over drug charges",
       "snippet": "Liberia's former vice president Jewel Howard-Taylor returned to prison on Wednesday, following several months of house arrest. In August, she was charged with alleged involvement in an international…",
@@ -1004,30 +1287,6 @@
       ],
       "published_at": "2026-12-31T17:02:15Z",
       "url": "http://www.africanews.com/2026/12/31/former-liberia-vp-back-in-prison-after-house-arrest-over-drug-charges"
-    },
-    {
-      "id": "b5c05be538b621c4",
-      "title": "What’s next for the global economy in 2027?",
-      "snippet": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T17:00:00Z",
-      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss"
-    },
-    {
-      "id": "4f88a98238ab9500",
-      "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
-      "snippet": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-31T16:58:52Z",
-      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss"
     },
     {
       "id": "4f8f0f0e4623117f",
@@ -1107,18 +1366,6 @@
       "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     },
     {
-      "id": "5955bfb85151e753",
-      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
-      "snippet": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-31T16:33:09Z",
-      "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss"
-    },
-    {
       "id": "f9207c6943509e95",
       "title": "Here’s How the Trump Administration Has Impacted Health in the US",
       "snippet": "Rising rates of HIV, delayed cancer treatment, and resurgence of vaccine-preventable diseases could be on the horizon.",
@@ -1170,18 +1417,6 @@
       "url": "http://www.africanews.com/2026/12/31/people-in-burkina-faso-express-solidarity-with-citizens-of-cuba"
     },
     {
-      "id": "7b9ad0ea3679c011",
-      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
-      "snippet": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-31T16:12:15Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
-    },
-    {
       "id": "4ecc7c518e1c8a1a",
       "title": "From the capture of Maduro to French students protests: The events that defined 2026",
       "snippet": "Conflicts, natural disasters, elections, cyberattacks... to name a few. As the year draws to a close, FRANCE 24 brings you a roundup of some of the significant events that made the headlines in 2026.",
@@ -1192,30 +1427,6 @@
       ],
       "published_at": "2026-12-31T16:06:17Z",
       "url": "https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026"
-    },
-    {
-      "id": "fd6efd7998f27157",
-      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
-      "snippet": "Ukraine's military says three people killed while Russia reports a reduction in fighting along the front line.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-31T16:05:31Z",
-      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
-    },
-    {
-      "id": "2c1593c82207e67f",
-      "title": "700 prisoners freed in final Russia-Ukraine exchange of 2026",
-      "snippet": "Russia and Ukraine have completed a major prisoner-of-war exchange, with 700 servicemen released over two days",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-31T16:03:24Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/700-prisoners-freed-in-final-russia-ukraine-exchange-of-2026?traffic_source=rss"
     },
     {
       "id": "38052dfb1fbb8b40",
@@ -1255,19 +1466,6 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "c3def43dd99e1c3b",
-      "title": "MSF France president calls Israel’s UNICEF board seat ‘unacceptable’",
-      "snippet": "Isabelle Defourny says the appointment contradicts the UN's mission, as Israel prepares to begin yearlong term.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Middle East"
-      ],
-      "published_at": "2026-12-31T15:49:08Z",
-      "url": "https://www.aljazeera.com/news/2026/12/31/msf-france-president-calls-israels-unicef-board-seat-unacceptable?traffic_source=rss"
-    },
-    {
       "id": "44d5f9b3698207b4",
       "title": "After US airstrikes, an uneasy calm in Havana",
       "snippet": "The markets are open, cafes are busy, and Havana appears calm. But after US airstrikes, fear hangs over Cuba's capital. Will Trump strike again, or can diplomacy prevent further escalation?",
@@ -1278,19 +1476,6 @@
       ],
       "published_at": "2026-12-31T15:46:00Z",
       "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-      "id": "badc2bed23158537",
-      "title": "Palestinian-American detained by Israel on hunger strike, says family",
-      "snippet": "Hatem Mohtaseb's family have had no contact with him since Sunday and say they have been left in the dark.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2026-12-31T15:44:30Z",
-      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss"
     },
     {
       "id": "c588d0e0b762758d",
@@ -1508,19 +1693,6 @@
       "url": "https://reliefweb.int/report/sudan/sudan-protection-cluster-flash-alert-gedaref"
     },
     {
-      "id": "c58cce0aa873962b",
-      "title": "At least 22 vessels hit in Strait of Hormuz attacks since December began",
-      "snippet": "At least 22 vessels hit in Strait of Hormuz attacks since December began Attacks on shipping in the Strait of Hormuz have hit at least 22 vessels this month, with the Joint Maritime Information…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-31T14:18:16Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/least-22-vessels-hit-strait-hormuz-attacks-december-began",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "4e2e5026222d33b9",
       "title": "Inside the Ukrainian Feminist Book Club Resisting Cultural Genocide",
       "snippet": "Every week, eight Ukrainian women log onto Zoom to discuss feminist literature while Russian bombs fall outside their homes. As Russia wages a cultural genocide, systematically burning books and…",
@@ -1531,19 +1703,6 @@
       ],
       "published_at": "2026-12-31T14:06:00Z",
       "url": "https://msmagazine.com/2026/12/31/russia-ukraine-book-club-cultural-genocide"
-    },
-    {
-      "id": "dc8f6a877bdbaec8",
-      "title": "Israel's 'liberal' Supreme Court has long legitimised jailing Palestinians without trial",
-      "snippet": "Israel's 'liberal' Supreme Court has long legitimised jailing Palestinians without trial Submitted by Areej Sabbagh-Khoury on Fri, 12/25/2026 - 05:15 Hebrew University student Mahdi Tounsi is one of…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-31T14:05:53Z",
-      "url": "https://www.middleeasteye.net/opinion/mahdi-tounsi-administrative-detention-israel-liberal-judiciary-hebrew-university",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "2df1c00e3d57e15d",
@@ -1643,21 +1802,6 @@
       ],
       "published_at": "2026-12-31T13:39:15Z",
       "url": "https://reliefweb.int/report/pakistan/multi-sector-rapid-needs-assessment-msrna-drought-tharparkar-and-umer-kot-sindh"
-    },
-    {
-      "id": "901e1ea663eba7c2",
-      "title": "Sudan: Ukraine helped genocidal paramilitaries capture el-Fasher, report reveals",
-      "snippet": "Sudan: Ukraine helped genocidal paramilitaries capture el-Fasher, report reveals Submitted by Elis Gjevori on Thu, 12/31/2026 - 11:24 Kyiv sent 300 military intelligence personnel to support RSF…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Middle East",
-        "Africa"
-      ],
-      "published_at": "2026-12-31T13:34:11Z",
-      "url": "https://www.middleeasteye.net/news/ukraine-helped-genocidal-sudanese-paramilitary-group-capture-el-fasher-report-reveals",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "207c118d0ab41d85",
@@ -3068,18 +3212,6 @@
       "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes"
     },
     {
-      "id": "b169dba35971ea08",
-      "title": "Judi Dench pays tribute to 'remarkable' adoption rights campaigner Philomena Lee",
-      "snippet": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-30T17:50:01Z",
-      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o"
-    },
-    {
       "id": "38286357b71c2d19",
       "title": "Court to rule on appeal against Mada Masr’s closure on January 27",
       "snippet": "The court is to issue its ruling on January 27 on Lina Attalah’s appeal against the order for Mada Masr’s closure. The New Cairo Misdemeanor Court set the date at the end of its Wednesday session…",
@@ -3515,18 +3647,6 @@
       "url": "https://ictnews.org/sports/indigenous-sports-wins-of-2026"
     },
     {
-      "id": "d3eb8bf621479b38",
-      "title": "New Dune film to be released in China despite cancellation of premiere",
-      "snippet": "The premiere was reportedly cancelled after the costume designer said an outfit was inspired by the exiled Tibetan leader, the Dalai Lama.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-30T12:51:21Z",
-      "url": "https://www.bbc.co.uk/news/articles/cvzeede52dldo"
-    },
-    {
       "id": "f689c7e63c01273b",
       "title": "Pakistan's music finds listeners beyond political borders",
       "snippet": "India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming…",
@@ -3659,18 +3779,6 @@
       "url": "https://news.sky.com/story/philomena-lee-whose-search-for-son-inspired-oscar-nominated-film-dies-aged-93-13628620"
     },
     {
-      "id": "9aec9796a8e0e01d",
-      "title": "What reasons are US leaders giving for Cuba strikes?",
-      "snippet": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-30T11:43:44Z",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo"
-    },
-    {
       "id": "06a2622a05fa5d6d",
       "title": "Arab League unanimously condemns Ethiopian 'aggression' in Sudan",
       "snippet": "Khartoum says it has evidence Addis Ababa is allowing the paramilitary RSF to launch attacks in eastern Sudan from its territory.",
@@ -3718,18 +3826,6 @@
       ],
       "published_at": "2026-12-30T11:16:57Z",
       "url": "https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o"
-    },
-    {
-      "id": "5766f4c12a78ce72",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "snippet": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-30T10:47:35Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
     },
     {
       "id": "b5b52b40622d2676",
@@ -3996,42 +4092,6 @@
       ],
       "published_at": "2026-12-30T06:10:02Z",
       "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo"
-    },
-    {
-      "id": "49eb245da821c742",
-      "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
-      "snippet": "Brazil’s Indigenous affairs agency (Funai) repeatedly warned federal authorities of the risk of reinvasion of the Ituna/Itatá Indigenous Territory in the Amazon more than a year before hundreds of…",
-      "source": "Mongabay",
-      "category": "Migration, Climate Justice & Global Economy",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-30T06:00:07Z",
-      "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land"
-    },
-    {
-      "id": "9e317a4645bca4d1",
-      "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
-      "snippet": "Just three years remain to meet the 30 by 30 global commitment to conserve 30% of the planet’s land and oceans by 2030. The world reached a significant milestone in 2026 for ocean conservation, but…",
-      "source": "Mongabay",
-      "category": "Migration, Climate Justice & Global Economy",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2026-12-30T05:32:17Z",
-      "url": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say"
-    },
-    {
-      "id": "28f5cab158892041",
-      "title": "An Australian lizard finds allies in Indigenous rangers",
-      "snippet": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange lizard that…",
-      "source": "Mongabay",
-      "category": "Migration, Climate Justice & Global Economy",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-30T04:59:45Z",
-      "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers"
     },
     {
       "id": "aae0b74149e8e15f",
@@ -4857,66 +4917,6 @@
       "published_at": "2026-12-28T21:13:33Z",
       "url": "https://truthout.org/articles/trumps-unprovoked-attack-on-cuba-met-with-international-condemnation",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "628e37b40e6048e4",
-      "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
-      "snippet": "When its alliance with the Soviet Union brought sophisticated weapons to the island, Cuba – 90 miles off the Florida coast – used to be a military threat to the US. But there’s no evidence it is now.",
-      "source": "The Conversation Global",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-28T21:12:17Z",
-      "url": "https://theconversation.com/is-cuba-a-threat-to-the-us-why-yesterdays-menace-is-not-todays-danger-299655"
-    },
-    {
-      "id": "d2c489824b00cc29",
-      "title": "Putin admits Russian cruise missile entered Finnish airspace",
-      "snippet": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
-      "source": "BBC Europe",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-28T20:03:17Z",
-      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po"
-    },
-    {
-      "id": "c6fda036ae86ee50",
-      "title": "James Talarico faces backlash for his church's use of gender-neutral Christmas carols",
-      "snippet": "Texas Senator-elect James Talarico is once again facing backlash from conservative media outlets and social media users — this time over a holiday church service he didn’t personally attend.",
-      "source": "Advocate",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-28T19:40:50Z",
-      "url": "https://www.advocate.com/news/religion/james-talarico-church-christmas-carols"
-    },
-    {
-      "id": "8a7da14a73ba3f64",
-      "title": "Putin admits Russian missile crossed into Finland",
-      "snippet": "Russia’s President Vladimir Putin confirmed that a Russian cruise missile \"unintentionally\" crossed into Finnish airspace last week.",
-      "source": "Sky News World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-28T18:39:00Z",
-      "url": "https://news.sky.com/story/putin-admits-russian-missile-crossed-into-finland-following-technical-malfunction-13628188"
-    },
-    {
-      "id": "726699ef0763223e",
-      "title": "Trump links Cuba to progressive movements like BLM following airstrikes",
-      "snippet": "President Donald Trump ordered precision airstrikes on Cuba early Monday morning, citing concerns about weaponized drones being stockpiled near Florida. But hours after claiming the attack was…",
-      "source": "Advocate",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-28T18:26:20Z",
-      "url": "https://www.advocate.com/politics/national/trump-justifies-cuba-airstrikes"
     }
   ]
 }
