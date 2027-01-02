@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:52:35Z",
+  "generated_at": "2027-01-02T07:28:58Z",
   "item_count": 400,
   "items": [
     {
@@ -27,45 +27,679 @@
       "url": "https://www.migrationpolicy.org/event/entrenching-first-year-shift-immigration-policy-trumps-second-year"
     },
     {
-      "id": "eaf5a72893860e4e",
-      "title": "Reports: Explosions heard in Baghdad, strikes in Karbala and Babil provinces",
-      "snippet": "Reports: Explosions heard in Baghdad, strikes in Karbala and Babil provinces The sound of explosions has been heard in the Iraqi capital, Baghdad, Al Jazeera reported, adding the nature and location…",
+      "id": "e7c7ebe69d5e58a1",
+      "title": "17 Harry Potter Characters: The Films Vs HBO’s New Cast",
+      "snippet": "See who played the familiar characters in the films and who plays them on HBO, including cast members’ views on LGBTQ+ rights. The post 17 Harry Potter Characters: The Films Vs HBO’s New Cast…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-02T07:25:06Z",
+      "url": "https://www.thepinknews.com/2027/01/02/harry-potter-cast-compared"
+    },
+    {
+      "id": "a2c324bd1b511236",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "snippet": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "source": "BBC Middle East",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T07:20:17Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do"
+    },
+    {
+      "id": "17a65475ef9c5e2a",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "snippet": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "source": "BBC Middle East",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK",
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T07:20:06Z",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+    },
+    {
+      "id": "65a220c24758c497",
+      "title": "'US and Israel trying to subjugate Iran by force': Pezeshkian vows 'crushing response'",
+      "snippet": "'US and Israel trying to subjugate Iran by force': Pezeshkian vows 'crushing response' Iranian President Masoud Pezeshkian accused the United States and Israel of trying to \"subjugate\" his country by…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T07:17:33Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-and-israel-trying-subjugate-iran-force-pezeshkian-vows-crushing",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "a8e0798e57653c62",
+      "title": "The U.S. and Israel launch new joint strikes against Iran on Saturday",
+      "snippet": "The U.S. and Israel launched new joint strikes against Iran on Saturday, targeting the country's supreme leader and other senior officials, as well as military and nuclear sites, marking a return to…",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T07:13:50Z",
+      "url": "http://www.africanews.com/2027/01/02/the-us-and-israel-launch-new-joint-strikes-against-iran-on-saturday"
+    },
+    {
+      "id": "37d5735d75adb194",
+      "title": "Wembanyama shines as Spurs win eight straight, LeBron makes NBA history",
+      "snippet": "Wembanyama scores 24 points as Spurs thrash Wizards; LeBron breaks his own league record in 76ers' win over Bucks.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-02T07:13:47Z",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/victor-wembanyama-san-antonio-spurs-lebron-james-philadelphia-76ers-nba?traffic_source=rss"
+    },
+    {
+      "id": "915c9d1618d0ee73",
+      "title": "What time is the Rose Parade today? How to watch the postponed 2027 parade",
+      "snippet": "It’s a day late, and it’s got Dolly Parton tributes and the first LGBTQ+ community band The post What time is the Rose Parade today? How to watch the postponed 2027 parade appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-02T07:12:53Z",
+      "url": "https://www.thepinknews.com/2027/01/02/what-time-is-the-rose-parade-today-2027-channel"
+    },
+    {
+      "id": "ccc7d987da4783ac",
+      "title": "Condemn loudly, act never: Why the US gets away with striking Cuba",
+      "snippet": "China and Russia's reluctance to challenge Washington is giving Trump a free hand in Latin America.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Americas",
+        "Asia-Pacific"
+      ],
+      "published_at": "2027-01-02T07:00:06Z",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/condemn-loudly-act-never-why-the-us-gets-away-with-striking-cuba?traffic_source=rss"
+    },
+    {
+      "id": "651e280ed9082b18",
+      "title": "‘If we lose humanity, we are done’: The militarization of tech in the age of AI",
+      "snippet": "Technology can only support peace when governance is inclusive and when it reflects the languages, experiences, and realities of the people who use it.",
+      "source": "Global Voices",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-02T06:59:22Z",
+      "url": "https://globalvoices.org/2027/01/02/if-we-lose-humanity-we-are-done-the-militarization-of-tech-in-the-age-of-ai"
+    },
+    {
+      "id": "0c0106544209c2b7",
+      "title": "Debris, projectiles hit Oman sites as IRGC claims radar facilities destroyed",
+      "snippet": "Debris, projectiles hit Oman sites as IRGC claims radar facilities destroyed Iran's Revolutionary Guards say they destroyed radar and satellite communications facilities in Oman, Tasnim news agency…",
       "source": "Middle East Eye",
       "category": "Conflict, Wars & Crises",
       "regions": [
         "Middle East"
       ],
-      "published_at": "2027-01-02T00:51:47Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/reports-explosions-heard-baghdad-strikes-karbala-and-babil-provinces",
+      "published_at": "2027-01-02T06:57:07Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-projectiles-hit-oman-sites-irgc-claims-radar-facilities-destroyed",
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "c835d18072e49042",
-      "title": "Two-year-old child killed, four others critically injured in US-Israel strikes, report says",
-      "snippet": "Two-year-old child killed, four others critically injured in US-Israel strikes, report says A two-year-old child has been killed and several other children wounded in US-Israeli attacks on Iran…",
+      "id": "cbe005a54c5454c6",
+      "title": "Trump wants all of Latin America to do as he says",
+      "snippet": "The bombing of Cuba is the latest attempt to enforce a 200-year-old vision of US dominance over the Americas.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-02T06:55:13Z",
+      "url": "https://www.aljazeera.com/opinions/2027/1/2/trump-wants-all-of-latin-america-to-do-as-he-says?traffic_source=rss"
+    },
+    {
+      "id": "aea5ee5f86e97f37",
+      "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+      "snippet": "The US and Israel launched missile and drone strikes on Friday night against Iran.",
+      "source": "BBC Middle East",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T06:53:12Z",
+      "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o"
+    },
+    {
+      "id": "af9c1a3db5e2dd5b",
+      "title": "Three Iraqi soldiers, 10 PMF fighters killed in attacks across various provinces",
+      "snippet": "Three Iraqi soldiers, 10 PMF fighters killed in attacks across various provinces Three Iraqi soldiers were killed and 14 wounded in three airstrikes on an army site in the Rutba district, Iraq’s…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T06:50:34Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/three-iraqi-soldiers-10-pmf-fighters-killed-attacks-across-various",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "fe3dabca923da83b",
+      "title": "Fars province deputy governor says 13 killed in US-Israeli attacks",
+      "snippet": "Fars province deputy governor says 13 killed in US-Israeli attacks At least 13 people were killed and more than 20 injured so far in US-Israeli strikes on Iran's Fars province, the region's deputy…",
       "source": "Middle East Eye",
       "category": "Conflict, Wars & Crises",
       "regions": [
         "Middle East",
         "Americas"
       ],
-      "published_at": "2027-01-02T00:41:18Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-year-old-child-killed-four-others-critically-injured-us-israel",
+      "published_at": "2027-01-02T06:44:25Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/fars-province-deputy-governor-says-13-killed-us-israeli-attacks",
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "220e0c25115aa825",
-      "title": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains'",
-      "snippet": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains' Here are the latest developments following fresh US-Israeli strikes on Iran: *Several explosions were heard on…",
+      "id": "fd33ba4defc6145e",
+      "title": "Rezaei warns of 'never-before-seen-in-history' blow to enemy",
+      "snippet": "Rezaei warns of 'never-before-seen-in-history' blow to enemy Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, has warned of an unprecdented military response to latest US-Israeli…",
       "source": "Middle East Eye",
       "category": "Conflict, Wars & Crises",
       "regions": [
         "Middle East",
         "Americas"
       ],
-      "published_at": "2027-01-02T00:35:55Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-tel-aviv-eisenkot-claims-strikes-yield-long-term-gains",
+      "published_at": "2027-01-02T06:39:34Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/rezaei-warns-never-seen-history-blow-enemy",
       "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "c4efda2920b40c19",
+      "title": "Sirens sounded across southern Israel for first time amid Iran war, report says",
+      "snippet": "Sirens sounded across southern Israel for first time amid Iran war, report says Sirens were sounded across southern Israel for the first time amid the latest conflict with Iran, the Times of Israel…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T06:19:58Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/sirens-sounded-across-southern-israel-first-time-amid-iran-war-report",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "e9137b91868acf62",
+      "title": "Saudi defence ministry says two missiles intercepted over Al-Kharj province",
+      "snippet": "Saudi defence ministry says two missiles intercepted over Al-Kharj province Saudi Arabia’s Ministry of Defence says its air defences have intercepted and destroyed two ballistic missiles launched…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T06:15:02Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/saudi-defence-ministry-says-two-missiles-intercepted-over-al-kharj",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "708258235a056af8",
+      "title": "IRGC says Israeli Hermes 450 drone shot down",
+      "snippet": "IRGC says Israeli Hermes 450 drone shot down The Islamic Revolutionary Guard Corps (IRGC) says the air defence unit of its Aerospace Force brought down an Israeli Hermes 450 drone, Iranian media…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T06:07:37Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-israeli-hermes-450-drone-shot-down",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "8c59a08e2890a651",
+      "title": "David Miliband says 2027 'shaping up to be year of living dangerously'",
+      "snippet": "The former UK foreign secretary says \"no one is really in charge\", pointing to the US strike against Cuba and Russia's invasion of Ukraine.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK",
+        "Europe",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T06:01:22Z",
+      "url": "https://www.bbc.co.uk/news/articles/cr8661pglw9go"
+    },
+    {
+      "id": "c33b9f84840868c7",
+      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "snippet": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T06:01:19Z",
+      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
+    },
+    {
+      "id": "c33e5952675b3c17",
+      "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+      "snippet": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T05:59:33Z",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss"
+    },
+    {
+      "id": "c41eb783e8ac09f3",
+      "title": "Why did Trump attack Iran now?",
+      "snippet": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T05:47:36Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss"
+    },
+    {
+      "id": "4d16d1b9218a841f",
+      "title": "IRGC bans oil tankers from docking at Gulf, Gulf of Oman terminals",
+      "snippet": "IRGC bans oil tankers from docking at Gulf, Gulf of Oman terminals Iran's Revolutionary Guards said they were prohibiting oil tankers from docking at oil terminals in the Gulf and the Gulf of Oman…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T05:43:16Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-bans-oil-tankers-docking-gulf-gulf-oman-terminals",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "05cdfc4381c465a5",
+      "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "snippet": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-02T05:37:43Z",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss"
+    },
+    {
+      "id": "ec1c78a00b6084ac",
+      "title": "Iran's Qalibaf says Tehran will 'bury its enemies, avenge blood of our brothers'",
+      "snippet": "Iran's Qalibaf says Tehran will 'bury its enemies, avenge blood of our brothers' Iranian Parliament Speaker Mohammad Bagher Qalibaf vows Tehran will “bury its enemies” and \"avenge the innocent blood…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T05:17:15Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irans-qalibaf-says-tehran-will-bury-its-enemies-avenge-blood-our",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "b0b6bc0672e6b491",
+      "title": "Debris from 'air defence interception' falls on Dubai building, one killed",
+      "snippet": "Debris from 'air defence interception' falls on Dubai building, one killed One person has been killed and two others injured after debris from an air defence interception fell on a building in…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T05:06:08Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/debris-air-defence-interception-falls-dubai-building-one-killed",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "d5d194b173215345",
+      "title": "Iran calls for emergency UN Security Council meet to address 'aggression'",
+      "snippet": "Iran calls for emergency UN Security Council meet to address 'aggression' Iran has called for an emergency meeting of the United Nations Security Council after the United States and Israel launched…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T04:49:25Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-calls-emergency-un-security-council-meet-address-aggression",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "25f1b77d75fb59e7",
+      "title": "Live: The US and Israel strike Iran with 'mother of all bombs', Tehran responds",
+      "snippet": "The United States and Israel launched a series of bombings against Iran early Saturday, an attack \"the likes of which has rarely been seen in the Modern Day Military Era\", according to President…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T04:41:36Z",
+      "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds"
+    },
+    {
+      "id": "4d83d0c66eae7b76",
+      "title": "Jordan says seven missiles intercepted as IRGC hits bases in Saudi, UAE",
+      "snippet": "Jordan says seven missiles intercepted as IRGC hits bases in Saudi, UAE Joran says its forces intercepted seven missiles from Iran, while Saudi Arabia issues all-clear in two provinces after danger…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T04:38:53Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/jordan-says-seven-missiles-intercepted-irgc-hits-bases-saudi-uae",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "802fda94a895dc66",
+      "title": "US and Israel attack Iran again: What we know so far",
+      "snippet": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T04:35:53Z",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
+    },
+    {
+      "id": "c8ade9f8801905f3",
+      "title": "IRGC says Israel's ministry of defence, US bases in Qatar and UAE targeted",
+      "snippet": "IRGC says Israel's ministry of defence, US bases in Qatar and UAE targeted The Islamic Revolutionary Guard Corps (IRGC) says its attacks destroyed Israel's Ministry of Defence and fuel depots at the…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T04:13:21Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-israels-ministry-defence-us-bases-qatar-and-uae-targeted",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "2f426653ef519504",
+      "title": "Eyewitness captures moment US-Israel strike hits Iran",
+      "snippet": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T04:03:12Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss"
+    },
+    {
+      "id": "f6356f1fe1b63040",
+      "title": "Ali Bagheri Kani, deputy secretary of Iran's Supreme National Security Council, killed",
+      "snippet": "Ali Bagheri Kani, deputy secretary of Iran's Supreme National Security Council, killed Ali Bagheri Kani, deputy secretary of Iran's Supreme National Security Council, was killed in a US-Israeli…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T03:53:53Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ali-bagheri-kani-deputy-secretary-irans-supreme-national-security",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "e4f9e28fcd30ad20",
+      "title": "US-Israel strikes target Iran’s supreme leader and other officials",
+      "snippet": "Iran’s former chief nuclear negotiator Saeed Jalili is killed in renewed US-Israeli attack.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T03:52:07Z",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-israel-strikes-target-irans-supreme-leader-and-other-officials-reports?traffic_source=rss"
+    },
+    {
+      "id": "6ceebd45cab32180",
+      "title": "US-Israel strikes targeted Iran's Fordow nuclear facility, report says",
+      "snippet": "US-Israel strikes targeted Iran's Fordow nuclear facility, report says Iran’s Atomic Energy Organisation has said the US and Israel have attacked the Fordow nuclear facility. The organisation did not…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T03:44:49Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-strikes-targeted-irans-fordow-nuclear-facility-report-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "7a713a9cca0cdd7a",
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "snippet": "As Havana shows journalists damage from U.S. strikes, U.S. intelligence says Cuba could rapidly expand its drone capabilities if threatened, while acknowledging limited insight into the program.",
+      "source": "NPR World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-02T03:38:24Z",
+      "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+    },
+    {
+      "id": "e6033463de46e291",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "snippet": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "source": "BBC Middle East",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T03:28:53Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo"
+    },
+    {
+      "id": "2e49a0b771379806",
+      "title": "'They will be utterly ruined': Iran's security threatens US, Israeli interests",
+      "snippet": "'They will be utterly ruined': Iran's security threatens US, Israeli interests Mohsen Rezaei, secretary of Iran’s Supreme National Security Council, has said that Iran will \"strike hard at the…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T03:27:45Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/they-will-be-utterly-ruined-irans-security-threatens-us-israeli",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "90f7654796286f9d",
+      "title": "Trump says '50-50, maybe 70-30' chance Iran's supreme leader and IRGC chief killed",
+      "snippet": "Trump says '50-50, maybe 70-30' chance Iran's supreme leader and IRGC chief killed US President Donald Trump has told The New York Times that there was a “50-50, maybe 70-30” chance that Iran's…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T03:19:05Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-50-50-maybe-70-30-chance-irans-supreme-leader-and-irgc-chief",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "427238ea4f7b19a0",
+      "title": "Centcom says 'mother of all bombs' used to target IRGC on Iranian island",
+      "snippet": "Centcom says 'mother of all bombs' used to target IRGC on Iranian island The US forces now attacking Iran used the largest non-nuclear bomb in the American arsenal, known as the “Mother of all Bombs…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T03:06:22Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/centcom-says-mother-all-bombs-used-target-irgc-iranian-island",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "2b89aad2f4d4bc1f",
+      "title": "Qatar, Bahrain, UAE issue security warnings as Emirates suspends check-in temporarily",
+      "snippet": "Qatar, Bahrain, UAE issue security warnings as Emirates suspends check-in temporarily Several Gulf states have issued security warnings and urged residents to take precautions amid escalating…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T02:59:29Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/qatar-bahrain-uae-issue-security-warnings-emirates-suspends-check",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "ddc9c12f34a448db",
+      "title": "Explosions rock Baghdad’s Green Zone after strikes on PMF headquarters",
+      "snippet": "Footage shows smoke rising over Baghdad as explosions and sirens are heard in the Iraqi capital’s Green Zone",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T02:47:19Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-rock-baghdads-green-zone-after-strikes-on-pmf-headquarters?traffic_source=rss"
+    },
+    {
+      "id": "d05fb648a1528cca",
+      "title": "Brighton vs Manchester United: Premier League – teams, prediction, lineups",
+      "snippet": "Man United seek to build on consecutive EPL wins when they travel to Brighton, who are eyeing a surprise title bid.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK"
+      ],
+      "published_at": "2027-01-02T02:43:38Z",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
+    },
+    {
+      "id": "b3602edd062ae562",
+      "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+      "snippet": "The performance has stirred controversy because Myanmar's government has been largely shunned for years.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2027-01-02T02:33:52Z",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo"
+    },
+    {
+      "id": "ccaa2b421828509b",
+      "title": "US and Israel launch strikes on Iran",
+      "snippet": "The United States and Israel have launched major new strikes against Iran, and Tehran says it has responded.",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T02:29:23Z",
+      "url": "https://www.france24.com/en/video/20270102-us-and-israel-launch-strikes-on-iran"
+    },
+    {
+      "id": "b624b4f4109b6d15",
+      "title": "France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power",
+      "snippet": "Three people injured, two of them seriously, as strong winds, heavy rain and snow lash the country.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-02T02:06:00Z",
+      "url": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"
+    },
+    {
+      "id": "4f0cbd8da1432117",
+      "title": "US and Israel launch strikes on Iran, Tehran responds with missiles",
+      "snippet": "The US and Israel launched a major new wave of joint strikes on Iran on Friday, reigniting a conflict that threatens to spiral across the Middle East. Tehran has vowed to retaliate, as explosions are…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T02:04:40Z",
+      "url": "https://www.france24.com/en/middle-east/20270102-us-and-israel-launch-strikes-on-iran-tehran-responds-with-missiles"
+    },
+    {
+      "id": "b279fb5bce26b94b",
+      "title": "'Elbows up': How Carney's Canada is pushing back against Trump",
+      "snippet": "Can Canada resist the pressure from its next-door neighbour, asks Lyse Doucet.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-02T01:47:25Z",
+      "url": "https://www.bbc.co.uk/news/articles/crq8ljw2wx9xo"
+    },
+    {
+      "id": "28e9294cff5010ef",
+      "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
+      "snippet": "Fox News and Axios are reporting the latest attacks by Israel on Iran attempted to assassinate Iran’s Supreme Leader.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T01:30:16Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss"
+    },
+    {
+      "id": "b26c846dca4d22d0",
+      "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+      "snippet": "Iran has fired missiles towards Israel as US-Israeli strikes resume on Iran.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T01:29:08Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss"
+    },
+    {
+      "id": "d5149438be8260e8",
+      "title": "California hit by flash floods on New Year’s Day",
+      "snippet": "A powerful winter storm is wreaking havoc across California, flooding streets in Los Angeles and triggering mudslides.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-02T01:07:09Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss"
+    },
+    {
+      "id": "056aea1532aa772b",
+      "title": "Uganda’s Mount Elgon families fight to keep their land",
+      "snippet": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-02T00:55:24Z",
+      "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss"
     },
     {
       "id": "15f3f2258db7f4fd",
@@ -80,59 +714,29 @@
       "url": "https://allafrica.com/stories/202701020001.html"
     },
     {
-      "id": "3fef920839cf2aff",
-      "title": "US and Israel carry out 'aggressive strike' in Hamadan, report says",
-      "snippet": "US and Israel carry out 'aggressive strike' in Hamadan, report says US and Israel carried out an \"aggressive strike\" on Saturday in Iran's Hamadan province, specifically in Malayer and Kabudarahang…",
-      "source": "Middle East Eye",
+      "id": "258c9fcee13c8dc0",
+      "title": "Explosions reported in Tel Aviv and Jerusalem",
+      "snippet": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+      "source": "Al Jazeera",
       "category": "Conflict, Wars & Crises",
       "regions": [
         "Middle East",
         "Americas"
       ],
-      "published_at": "2027-01-02T00:22:36Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-and-israel-carry-out-aggressive-strike-hamadan-report-says",
-      "editorial_label": "Editorial perspective"
+      "published_at": "2027-01-02T00:24:43Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss"
     },
     {
-      "id": "2ba6ab50eb135128",
-      "title": "Iran experiencing 'near-total internet blackout', Netblocks says",
-      "snippet": "Iran experiencing 'near-total internet blackout', Netblocks says Internet monitor Netblocks has said Iran is experiencing a \"near-total internet blackout. \"Live metrics show #Iran is in the midst of…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
+      "id": "0ba332aa0e1183a1",
+      "title": "Dave Chappelle Draws Backlash Over Homophobic Joke About Andy Cohen’s Engagement",
+      "snippet": "On the same day that Bravo host Andy Cohen publicly announced his engagement to his now-fiancé Kevin Sobieski , comedian Dave Chappelle made a homophobic remark about the proposal during CNN’s annual…",
+      "source": "Them",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
       "regions": [
-        "Middle East"
+        "Global"
       ],
-      "published_at": "2027-01-02T00:15:24Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-experiencing-near-total-internet-blackout-netblocks-says",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "5ef2cb250c341d9e",
-      "title": "Burnham urged Trump to consider 'all alternatives' to resuming war, Downing Street says",
-      "snippet": "Burnham urged Trump to consider 'all alternatives' to resuming war, Downing Street says British Prime Minister Andy Burnham urged President Donald Trump to consider \"all alternatives\" to resuming the…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-02T00:11:14Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/burnham-urged-trump-consider-all-alternatives-resuming-war-downing",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "1242cc644eb89f18",
-      "title": "Explosions heard in Tel Aviv, report says",
-      "snippet": "Explosions heard in Tel Aviv, report says Explosions have been heard in Tel Aviv, Al Jazeera reported. Earlier, the Israeli military said that it had identified missiles launched from Iran toward…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-02T00:02:39Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-tel-aviv-report-says",
-      "editorial_label": "Editorial perspective"
+      "published_at": "2027-01-02T00:10:27Z",
+      "url": "https://www.them.us/entertainment/celebrity/dave-chappelle-andy-cohen-joke"
     },
     {
       "id": "5036e304343a7581",
@@ -160,8 +764,8 @@
     },
     {
       "id": "b66063ef195ff620",
-      "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
-      "snippet": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "title": "Iran war live: Trump’s US, Israel launch attacks on Iran; IRGC hits back",
+      "snippet": "The US and Israel have launched air attacks on Iran, prompting Iranian retaliation against targets across region.",
       "source": "Al Jazeera",
       "category": "Conflict, Wars & Crises",
       "regions": [
@@ -184,34 +788,6 @@
       "url": "https://allafrica.com/stories/202701010257.html"
     },
     {
-      "id": "451f9f962ede9de2",
-      "title": "Abdul El-Sayed condemns 'illegal, immoral' US, Israeli war on Iran",
-      "snippet": "Abdul El-Sayed condemns 'illegal, immoral' US, Israeli war on Iran US Democratic Senator-elect Abdul El-Sayed has condemned the US-Israeli strikes on Iran, saying that the American public \"don’t want…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T23:58:14Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/abdul-el-sayed-condemns-illegal-immoral-us-israeli-war-iran",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "4c5a2913698cab3a",
-      "title": "Iran closes airspace following US, Israeli air strikes",
-      "snippet": "Iran closes airspace following US, Israeli air strikes Iran has closed its airspace until 8 am local time (04:30 GMT) following attacks by the US and Israel, the country’s Civil Aviation Organisation…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T23:49:39Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-closes-airspace-following-us-israeli-air-strikes",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "064f15eaf4db1c61",
       "title": "The U.S. and Israel have launched new strikes against Iran",
       "snippet": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
@@ -223,34 +799,6 @@
       ],
       "published_at": "2027-01-01T23:48:46Z",
       "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
-    },
-    {
-      "id": "10c42c16c885ffac",
-      "title": "Trump says US struck Iran in missile, aerial and drone attack",
-      "snippet": "Trump says US struck Iran in missile, aerial and drone attack US President Donald Trump acknowledged the air strikes on Iran, saying that the US struck Iran in a missile, aerial and drone attack…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T23:43:12Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-struck-iran-missile-aerial-and-drone-attack",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "17a65475ef9c5e2a",
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "snippet": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "source": "BBC Middle East",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T23:42:46Z",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
     },
     {
       "id": "48ac70c1c111ec65",
@@ -277,19 +825,6 @@
       ],
       "published_at": "2027-01-01T23:37:25Z",
       "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
-    },
-    {
-      "id": "6abc566150a68226",
-      "title": "Israeli military says missiles launched from Iran towards Israel",
-      "snippet": "Israeli military says missiles launched from Iran towards Israel The Israeli military said on Saturday that it had identified missiles launched from Iran toward the territory of the state of Israel…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T23:37:17Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-missiles-launched-iran-towards-israel",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "a60dc8344894b1c4",
@@ -486,7 +1021,7 @@
     {
       "id": "6cb6ac013745c82a",
       "title": "‘Deb! Deb! Deb!’: Making history in New Mexico",
-      "snippet": "Haaland takes the reins after getting sworn in as first Native woman governor The post ‘Deb! Deb! Deb!’: Making history in New Mexico appeared first on ICT .",
+      "snippet": "Deb Haaland takes the reins after getting sworn in as first Native woman governor The post ‘Deb! Deb! Deb!’: Making history in New Mexico appeared first on ICT .",
       "source": "ICT (Indigenous news)",
       "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
       "regions": [
@@ -497,8 +1032,8 @@
     },
     {
       "id": "0e73b417719db275",
-      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
-      "snippet": "Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+      "title": "Iran fires missiles in response to new joint US-Israeli attack",
+      "snippet": "Tehran has vowed 'crushing' response as it attacks Israel as well as US defence sites in the Gulf countries.",
       "source": "Al Jazeera",
       "category": "Conflict, Wars & Crises",
       "regions": [
@@ -507,20 +1042,6 @@
       ],
       "published_at": "2027-01-01T23:14:56Z",
       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
-    },
-    {
-      "id": "10a465e81121d209",
-      "title": "US and Israel launch new strikes on Iran as Trump threatens to obliterate infrastructure",
-      "snippet": "US and Israel launch new strikes on Iran as Trump threatens to obliterate infrastructure Submitted by MEE staff on Fri, 01/01/2027 - 22:56 Sirens ring out across Israel as Iran launches retaliatory…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T23:14:50Z",
-      "url": "https://www.middleeasteye.net/news/us-israel-attack-iran-trump-threatens-obliterate-infrastructure",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "ad676ea88323b212",
@@ -557,20 +1078,6 @@
       ],
       "published_at": "2027-01-01T22:52:42Z",
       "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
-    },
-    {
-      "id": "2d0f3c790469aa1a",
-      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
-      "snippet": "US, Israel launch fresh strikes on Iran, Axios reporter says The United States and Israel launched fresh strikes on Iran, an Axios reporter said in a post on X on Friday, citing a US and Israeli…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T22:50:47Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-launch-fresh-strikes-iran-axios-reporter-says",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "76f3236b6853c426",
@@ -682,43 +1189,6 @@
       "url": "https://www.thepinknews.com/2027/01/01/arizona-proposition-318-trans-locker-room-ban-in-force"
     },
     {
-      "id": "bc5f76ca11538716",
-      "title": "Who reloaded the gun in EastEnders? Everything we know so far",
-      "snippet": "All we’ve seen is a pair of washing-up gloves The post Who reloaded the gun in EastEnders? Everything we know so far appeared first on PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news .",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T22:27:19Z",
-      "url": "https://www.thepinknews.com/2027/01/01/who-reloaded-the-gun-eastenders-stacey-slater-returns"
-    },
-    {
-      "id": "d13476446ed7b8f1",
-      "title": "What happened to Mercedes in P-Valley? Season 3, episode 6 explained",
-      "snippet": "Brandee Evans has known what was coming since 2022 The post What happened to Mercedes in P-Valley? Season 3, episode 6 explained appeared first on PinkNews | Latest lesbian, gay, bi and trans news…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T22:27:16Z",
-      "url": "https://www.thepinknews.com/2027/01/01/what-happened-to-mercedes-p-valley-season-3-episode-6"
-    },
-    {
-      "id": "fb73e7f4637be613",
-      "title": "Turkey condemns Israel attacks on Gaza amid ceasefire",
-      "snippet": "Turkey condemns Israel attacks on Gaza amid ceasefire Turkey has condemned Israel’s attacks on Gaza in a statement released by the country’s foreign ministry. “It is unacceptable that, despite the…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T22:26:52Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-condemns-israel-attacks-gaza-amid-ceasefire",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "f712e67b9f040c5b",
       "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
@@ -767,18 +1237,6 @@
       "url": "https://allafrica.com/stories/202701010234.html"
     },
     {
-      "id": "812e4b17031c89fd",
-      "title": "Several injured after truck explodes in New York",
-      "snippet": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T21:49:52Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
-    },
-    {
       "id": "616f10f1997986f9",
       "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
       "snippet": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
@@ -791,31 +1249,6 @@
       "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
     },
     {
-      "id": "30998ff896a4644d",
-      "title": "New year storm hits California",
-      "snippet": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T21:46:06Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss"
-    },
-    {
-      "id": "130e5bc928f5b053",
-      "title": "Palestinian dies in Israeli custody after 19 months without charge or trial",
-      "snippet": "Palestinian dies in Israeli custody after 19 months without charge or trial A 40-year-old Palestinian administrative detainee from al-Ubeidiya, east of Bethlehem in the occupied West Bank, died on…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T21:43:23Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-dies-israeli-custody-after-19-months-without-charge-or-trial",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "dfd117513a157a7b",
       "title": "DR Congo and rebel alliance agree to month-long ceasefire",
       "snippet": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising…",
@@ -826,18 +1259,6 @@
       ],
       "published_at": "2027-01-01T21:31:53Z",
       "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
-    },
-    {
-      "id": "f8233e434cb95d2c",
-      "title": "French police investigate new year explosion that injured dozens",
-      "snippet": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2027-01-01T21:27:54Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss"
     },
     {
       "id": "8d38df8fce62c713",
@@ -864,71 +1285,6 @@
       "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse"
     },
     {
-      "id": "94430611c7272fdf",
-      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
-      "snippet": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T20:41:10Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss"
-    },
-    {
-      "id": "1fb1793e6abdc7a7",
-      "title": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
-      "snippet": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country Submitted by MEE staff on Fri, 01/01/2027 - 16:19 The US president has been fixated on Somalia and Somalis since…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T20:39:04Z",
-      "url": "https://www.middleeasteye.net/news/somalia-warns-humanitarian-crisis-after-trump-bans-us-remittances-country",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "916ac3fdaf0e7bcc",
-      "title": "Truck explosion in New York City injures eight people",
-      "snippet": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T20:38:39Z",
-      "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o"
-    },
-    {
-      "id": "8a7fe8b29e847597",
-      "title": "UK withdraws staff from embassy in Tehran",
-      "snippet": "UK withdraws staff from embassy in Tehran The UK says it has temporarily withdrawn its staff from its embassy in Tehran “due to the security situation”. The Foreign, Commonwealth & Development Office…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T20:28:34Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "bff73eec801992e2",
-      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
-      "snippet": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T20:18:34Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
-    },
-    {
       "id": "c77e631bf6d234d8",
       "title": "Murder of 9-year-old Roma girl shocks Hungary",
       "snippet": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of…",
@@ -939,30 +1295,6 @@
       ],
       "published_at": "2027-01-01T20:03:00Z",
       "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-      "id": "271e063be79f9cfb",
-      "title": "Thousands take part in Dutch new year dive into sea",
-      "snippet": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2027-01-01T20:00:43Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss"
-    },
-    {
-      "id": "83ff28f5888903f1",
-      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "snippet": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2027-01-01T19:59:05Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss"
     },
     {
       "id": "7f0d2f06287d7a4e",
@@ -989,70 +1321,6 @@
       "url": "https://ictnews.org/news/looking-ahead-into-2027-in-indian-country"
     },
     {
-      "id": "d4bac05c3fc0a721",
-      "title": "Tanker reports explosion from unknown projectile off Oman, UKMTO says",
-      "snippet": "Tanker reports explosion from unknown projectile off Oman, UKMTO says A tanker in the Gulf of Oman has reported an explosion after an unknown projectile hit its port side 10 nautical miles (about…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T19:42:08Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-reports-explosion-unknown-projectile-oman-ukmto-says",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "167a388e6e2cccae",
-      "title": "Cuba showed the predator class doesn't always win. It's been punished ever since",
-      "snippet": "Cuba showed the predator class doesn't always win. It's been punished ever since Submitted by Jonathan Cook on Fri, 01/01/2027 - 17:47 Washington engineered a trap for states like Cuba, Venezuela and…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T19:28:21Z",
-      "url": "https://www.middleeasteye.net/opinion/cuba-showed-predator-class-doesnt-always-win-its-been-punished-ever",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "43211e277d4f5b36",
-      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "snippet": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T19:23:44Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss"
-    },
-    {
-      "id": "6e393017d0b10fee",
-      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
-      "snippet": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T19:15:02Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss"
-    },
-    {
-      "id": "d45e63f56bbad54f",
-      "title": "Iran arrests dozens over alleged links to anti-government protests",
-      "snippet": "Iran arrests dozens over alleged links to anti-government protests Iranian authorities have arrested 33 people over alleged links to nationwide protests last year, state media reported Friday, as the…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T19:12:43Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-arrests-dozens-over-alleged-links-anti-government-protests",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "14d50aa2344bb13c",
       "title": "Mamelodi Sundowns striker Sales, 24, dies after suffering head injury in training",
       "snippet": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
@@ -1064,30 +1332,6 @@
       ],
       "published_at": "2027-01-01T19:08:26Z",
       "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no"
-    },
-    {
-      "id": "25677d7d2af22bc1",
-      "title": "What might happen if the global cost of living crisis continues?",
-      "snippet": "Governments grapple with domestic impact of international crises.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:37:02Z",
-      "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss"
-    },
-    {
-      "id": "155d0ce4b682fb35",
-      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "snippet": "Yemen’s army says it has launched a counterattack in Mashraa and Hadnan, in the mountains overlooking Taiz.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T18:19:04Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss"
     },
     {
       "id": "3e31e14a9a7557b8",
@@ -1151,19 +1395,6 @@
       "url": "http://www.africanews.com/2027/01/01/pope-leo-xiv-calls-for-religious-freedom-after-deadly-attack-on-christians-in-mozambique"
     },
     {
-      "id": "a97fed93f81705c3",
-      "title": "Cuba relying on China to develop drones, US intel assessment claims",
-      "snippet": "The new report reveals Havana's growing military ties with Beijing amid growing questions over the US attack.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "published_at": "2027-01-01T17:42:13Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
-    },
-    {
       "id": "f203de9d8dd80aef",
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "snippet": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
@@ -1174,18 +1405,6 @@
       ],
       "published_at": "2027-01-01T17:37:50Z",
       "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o"
-    },
-    {
-      "id": "6fcca62ff033e137",
-      "title": "Rescues continue as 72 die in two avalanches in Indian-administered Kashmir",
-      "snippet": "Many people remain missing after avalanches left Gund Gul Sheikh and Abdulahan villages cut off.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2027-01-01T17:33:51Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/rescues-continue-as-72-die-in-two-avalanches-in-indian-administered-kashmir?traffic_source=rss"
     },
     {
       "id": "03551cc0e83e5f13",
@@ -1210,30 +1429,6 @@
       ],
       "published_at": "2027-01-01T17:12:38Z",
       "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko"
-    },
-    {
-      "id": "713a43538bb5774b",
-      "title": "New Year floods and landslides hit Indonesia",
-      "snippet": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2027-01-01T17:11:11Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss"
-    },
-    {
-      "id": "c72b7d12c142e252",
-      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-      "snippet": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T17:06:40Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss"
     },
     {
       "id": "aba3adb9560963ec",
@@ -1287,18 +1482,6 @@
       "url": "https://www.france24.com/en/uk-enforces-smoke-free-generation-law"
     },
     {
-      "id": "23844ff5e6ad06bb",
-      "title": "Israeli tanks advance in southern Syria on first day of 2027",
-      "snippet": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T16:47:45Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
-    },
-    {
       "id": "47b8b98a56f92e1c",
       "title": "Macron delivers his final New Year's address ahead of departure this spring",
       "snippet": "French President Emmanuel Macron delivered his annual New Year's Eve address on Thursday night, marking his final such speech before leaving office this spring. Simon Moritz looks back at the key…",
@@ -1309,18 +1492,6 @@
       ],
       "published_at": "2027-01-01T16:41:20Z",
       "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring"
-    },
-    {
-      "id": "73799a65b54891a8",
-      "title": "Chinese astronauts ring in 2027 from orbit",
-      "snippet": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2027-01-01T16:30:47Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss"
     },
     {
       "id": "194a0373a87553f9",
@@ -1335,18 +1506,6 @@
       "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf"
     },
     {
-      "id": "cf64cb849d748d46",
-      "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-      "snippet": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T16:00:13Z",
-      "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss"
-    },
-    {
       "id": "5096a019161bb6d9",
       "title": "Congo-Kinshasa: Kinshasa, FRN Agree to Humanitarian Pause",
       "snippet": "[New Times] The government of DR Congo and the Front for the Refoundation of the Nation (FRN) have agreed to a one-month humanitarian pause in hostilities, effective Thursday, December 31.",
@@ -1357,18 +1516,6 @@
       ],
       "published_at": "2027-01-01T15:52:07Z",
       "url": "https://allafrica.com/stories/202701010199.html"
-    },
-    {
-      "id": "8508be10554e92c8",
-      "title": "Burundi: Fact-Checking Ndayishimiye's Remarks On DR Congo and Frn",
-      "snippet": "[New Times] Burundian President Evariste Ndayishimiye's recent denial that his country is fighting the Front for the Refoundation of the Nation (FRN) in eastern DR Congo contradicts the record of…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2027-01-01T15:51:31Z",
-      "url": "https://allafrica.com/stories/202701010198.html"
     },
     {
       "id": "82baccaaf97bfe6d",
@@ -1727,6 +1874,18 @@
       "url": "https://news.un.org/feed/view/en/story/2027/01/1169095"
     },
     {
+      "id": "3a418b03e3631d7d",
+      "title": "DR Congo: UN chief urges all sides to honour one-month ‘humanitarian pause’",
+      "snippet": "The UN’s new Caretaker Secretary-General, Catherine Pollard, on Friday welcomed a one-month “humanitarian pause” in fighting in the Democratic Republic of the Congo (DRC), urging the warring parties…",
+      "source": "UN News - Humanitarian Aid",
+      "category": "Humanitarian, Famine & Health",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-01T12:00:00Z",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169099"
+    },
+    {
       "id": "c69a1d531aee4962",
       "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
       "snippet": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
@@ -1737,18 +1896,6 @@
       ],
       "published_at": "2027-01-01T11:50:49Z",
       "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
-    },
-    {
-      "id": "8dc02889dc5ca1e8",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "snippet": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T11:47:07Z",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo"
     },
     {
       "id": "c083145fa3550e68",
@@ -2006,18 +2153,6 @@
       "url": "https://www.france24.com/en/video/20270101-the-world-ushers-in-2027-with-fireworks-and-festivities"
     },
     {
-      "id": "4391957a5e9869ce",
-      "title": "15 injured since ceasefire began on December 30, Kyiv says",
-      "snippet": "Russians and Ukrainians welcomed the New Year on Friday amid a fragile pause in the fighting, as the two countries entered the second of three planned holiday ceasefires. However, both sides have…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2027-01-01T09:26:15Z",
-      "url": "https://www.france24.com/en/15-injured-since-ceasefire-began-on-december-30-kyiv-says"
-    },
-    {
       "id": "6f8534479cfcb10b",
       "title": "Afghanistan: El-Niño outlook for 2027 (1 January 2027)",
       "snippet": "Country: Afghanistan Source: UN Office for the Coordination of Humanitarian Affairs Please refer to the attached Infographic. What is an El Niño event? El Niño is a climate phenomenon characterized…",
@@ -2030,16 +2165,16 @@
       "url": "https://reliefweb.int/report/afghanistan/afghanistan-el-nino-outlook-2027-1-january-2027"
     },
     {
-      "id": "4baa027e3d13a25f",
-      "title": "Raul Castro says Cuba will 'overcome obstacles' as Trump predicts Castro family's exit",
-      "snippet": "Former Cuban president Raul Castro said in a New Year address on Friday that the Caribbean island could \"overcome all obstacles\" hours after US President Donald Trump said that he expected the family…",
-      "source": "France24 World",
+      "id": "8f196603f0cbd2bc",
+      "title": "US raises tariffs on Canadian vehicles, auto parts",
+      "snippet": "Canada's Prime Minister Mark Carney slammed US President Donald Trump's move, saying the tariff hike violates a trade agreement.",
+      "source": "DW World",
       "category": "Conflict, Wars & Crises",
       "regions": [
         "Americas"
       ],
-      "published_at": "2027-01-01T08:45:27Z",
-      "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave"
+      "published_at": "2027-01-01T08:37:00Z",
+      "url": "https://www.dw.com/en/us-raises-tariffs-on-canadian-vehicles-auto-parts/a-80329986?maca=en-rss-en-world-4025-rdf"
     },
     {
       "id": "f448aef09c2c1cda",
@@ -2188,19 +2323,6 @@
       "url": "https://allafrica.com/stories/202701010012.html"
     },
     {
-      "id": "2820576817b09036",
-      "title": "Nigeria: Nigeria Recalls Its UN Ambassador After He Condemned U.S. Attack On Cuba",
-      "snippet": "[Premium Times] PREMIUM TIMES earlier reported that Nigeria refused to condemn the unprovoked US attack but instead called for dialogue.",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T07:12:34Z",
-      "url": "https://allafrica.com/stories/202701010013.html"
-    },
-    {
       "id": "645d31e07366761f",
       "title": "Nigeria: 14 NDC Kaduna Assembly Candidates Await Court Order for INEC Listing",
       "snippet": "[Daily Trust] The Nigeria Democratic Congress (NDC) in Kaduna State has said 14 of its candidates for the State House of Assembly election are awaiting a court order to compel the Independent…",
@@ -2286,18 +2408,6 @@
       "url": "https://news.mongabay.com/short-article/2027/01/from-tulips-to-giant-water-lilies-four-stories-of-threatened-plants-from-2026"
     },
     {
-      "id": "2664a2b2eeb697c2",
-      "title": "France’s 2027 presidential election has the country and Europe on edge",
-      "snippet": "As the 2027 presidential election approaches, France seems to be considering a major shift in its political course. Between radical new agendas and a rejection of traditional parties, the election…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2027-01-01T06:29:22Z",
-      "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge"
-    },
-    {
       "id": "3465431b8d1611d3",
       "title": "Aid agencies in Burundi struggle to provide for new wave of refugees from South Kivu",
       "snippet": "Thousands of people have fled renewed fighting in the Democratic Republic of Congo's South Kivu province and crossed into neighboring Burundi, where humanitarian agencies are struggling to provide…",
@@ -2358,19 +2468,6 @@
       "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
     },
     {
-      "id": "24809cbc963cae25",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "snippet": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "published_at": "2027-01-01T04:10:27Z",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o"
-    },
-    {
       "id": "754c4412efddc307",
       "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
       "snippet": "Little is known about hunting in Laos, even as data suggest many species are in decline across the country. In an effort to fill this gap, a recent survey of wildlife hunting in three rural provinces…",
@@ -2381,18 +2478,6 @@
       ],
       "published_at": "2027-01-01T03:03:51Z",
       "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos"
-    },
-    {
-      "id": "3135d8fe8a55b45c",
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "snippet": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T02:43:08Z",
-      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo"
     },
     {
       "id": "471dbb2f7518c4fb",
@@ -3183,6 +3268,18 @@
       "url": "https://allafrica.com/stories/202612310396.html"
     },
     {
+      "id": "2c8d7cd16bca2202",
+      "title": "Africa: Refugee and Migrant Deaths At Sea Rise Despite Fewer Crossings",
+      "snippet": "[UN News] At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2026-12-31T12:05:19Z",
+      "url": "https://allafrica.com/stories/202612310382.html"
+    },
+    {
       "id": "d232b4033c258003",
       "title": "Middle East respiratory syndrome (MERS) - China",
       "snippet": "Country: China Source: World Health Organization Since the publication of the previous Disease Outbreak News (DON) on 18 December 2026, the National Disease Control and Prevention Administration…",
@@ -3354,18 +3451,6 @@
       "url": "http://www.africanews.com/2026/12/31/nigeria-can-tinubus-reforms-survive-the-ballot-box-business-africa"
     },
     {
-      "id": "1fe5e51be7a9aa33",
-      "title": "Ethiopia rejects Arab League resolution condemning 'aggression' in Sudan",
-      "snippet": "Ethiopia on Wednesday rejected an Arab League resolution that unanimously condemned what it described as Ethiopia’s “aggression” in Sudan. The resolution was passed after Khartoum called for an…",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-31T10:55:53Z",
-      "url": "http://www.africanews.com/2026/12/31/ethiopia-rejects-arab-league-resolution-condemning-aggression-in-sudan"
-    },
-    {
       "id": "511f6a982e8f7ce6",
       "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
       "snippet": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
@@ -3400,6 +3485,19 @@
       ],
       "published_at": "2026-12-31T10:26:02Z",
       "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko"
+    },
+    {
+      "id": "27d4d9ba594fb41d",
+      "title": "Africa: Floods, Fires and Record Heat Mark a Year of Extremes From Africa to Europe",
+      "snippet": "[RFI] From devastating floods in Africa to record heat and wildfires in Europe, 2026 has been a year of weather extremes. Findings published this week by the World Weather Attribution, drawing on…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Africa"
+      ],
+      "published_at": "2026-12-31T10:25:19Z",
+      "url": "https://allafrica.com/stories/202612310263.html"
     },
     {
       "id": "d2b470348b1f2b8f",
@@ -3473,18 +3571,6 @@
       ],
       "published_at": "2026-12-31T10:00:00Z",
       "url": "https://insideclimatenews.org/news/31122026/sturgeon-population-threatened-by-illegal-caviar"
-    },
-    {
-      "id": "9ef3835bb9c0acd5",
-      "title": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners",
-      "snippet": "Following a 48-hour ceasefire around Christmas last week, another two-day truce started at midnight Moscow time. A third holiday ceasefire is set to last from Jan. 6 to Jan. 8 for Orthodox Christmas.",
-      "source": "NPR World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-31T09:56:52Z",
-      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     },
     {
       "id": "d6ecaac5e9968893",
@@ -3900,18 +3986,6 @@
       "url": "https://www.them.us/entertainment/tv-and-movies/tipping-the-velvet-bbc-miniseries"
     },
     {
-      "id": "a882937a3df68235",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "snippet": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-30T18:49:24Z",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no"
-    },
-    {
       "id": "2eb51e73832d27b7",
       "title": "Former Guantánamo Prisoners Who Were Never Charged May Be Deported to Yemen",
       "snippet": "The 11 men spent over two decades in the U.S. military prison and were transferred to Oman at the end of 2024.",
@@ -4085,8 +4159,20 @@
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo"
     },
     {
-      "id": "b21982bda5e60d26",
-      "title": "Emirati business women hit new record in 2026 ― despite gender bias",
+      "id": "5de84ffff17fbff3",
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "snippet": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-30T16:12:12Z",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
+    },
+    {
+      "id": "5ea0dce38e872174",
+      "title": "Emirati businesswomen hit new record in 2026 ― despite gender bias",
       "snippet": "Even with months of regional tensions and the economic fallout of the wider Iran war, women entrepreneurs across the Gulf have had a remarkable year. What is driving their success across the Middle…",
       "source": "DW World",
       "category": "Conflict, Wars & Crises",
@@ -4094,7 +4180,7 @@
         "Middle East"
       ],
       "published_at": "2026-12-30T16:04:00Z",
-      "url": "https://www.dw.com/en/emirati-business-women-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf"
+      "url": "https://www.dw.com/en/emirati-businesswomen-hit-new-record-in-2026-―-despite-gender-bias/a-80062393?maca=en-rss-en-world-4025-rdf"
     },
     {
       "id": "c8799ae7fa36c54a",
@@ -4222,19 +4308,6 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "1ac9d1eef79a41cc",
-      "title": "African states condemn US strikes on Cuba",
-      "snippet": "African governments have called for de-escalation following the US strikes on Havana. From supporting liberation movements to providing healthcare, Cuba's longstanding ties with Africa continue to…",
-      "source": "DW World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa",
-        "Americas"
-      ],
-      "published_at": "2026-12-30T13:29:00Z",
-      "url": "https://www.dw.com/en/african-states-condemn-us-strikes-on-cuba/a-80319339?maca=en-rss-en-world-4025-rdf"
-    },
-    {
       "id": "dc7f04531e7fe592",
       "title": "The Donroe Doctrine: Trump's Attacks on Cuba & Beyond Undermine Sovereignty in Latin America",
       "snippet": "Members of the United Nations Security Council widely condemned U.S. military strikes on the Port of Havana during a heated emergency meeting held Tuesday at the request of Cuba, Russia and China…",
@@ -4297,18 +4370,6 @@
       ],
       "published_at": "2026-12-30T13:00:00Z",
       "url": "https://ictnews.org/sports/indigenous-sports-wins-of-2026"
-    },
-    {
-      "id": "f689c7e63c01273b",
-      "title": "Pakistan's music finds listeners beyond political borders",
-      "snippet": "India and Pakistan have not played a bilateral cricket series in over a decade, and diplomats barely speak. But Pakistani music continues to find audiences across borders, thanks to streaming…",
-      "source": "DW World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-30T12:51:00Z",
-      "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf"
     },
     {
       "id": "d2a6fa090cbc31e8",
@@ -4503,6 +4564,18 @@
       ],
       "published_at": "2026-12-30T07:04:00Z",
       "url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576"
+    },
+    {
+      "id": "6362897419873351",
+      "title": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+      "snippet": "Alina Fernández, who lives in the US, says she hopes that military action against Cuba will help bring political change in her homeland.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2026-12-30T06:10:02Z",
+      "url": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo"
     },
     {
       "id": "aae0b74149e8e15f",
@@ -4860,71 +4933,6 @@
       ],
       "published_at": "2026-12-29T14:00:20Z",
       "url": "https://msmagazine.com/2026/12/29/dorothy-kenyon-was-a-legal-pioneer-a-lover-of-democracy-and-a-political-target"
-    },
-    {
-      "id": "f44cc89df92f5554",
-      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
-      "snippet": "One survivor was recovered after the plane came down on Monday, authorities say.",
-      "source": "BBC Europe",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Africa"
-      ],
-      "published_at": "2026-12-29T13:52:30Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo"
-    },
-    {
-      "id": "5afa7dfca8043ea1",
-      "title": "\"Wannabe Emperor\": Trump's Attack on Cuba Comes After Decades of Sabotage, Economic Warfare",
-      "snippet": "Many countries, including close U.S. allies, have condemned the Trump administration’s bombing of Havana. Demonstrations against the U.S. strikes also erupted in cities around the world, including in…",
-      "source": "Democracy Now",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-29T13:44:26Z",
-      "url": "http://www.democracynow.org/2026/12/29/cuba_attack_condemnation",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "e6a68b2df66e8d9f",
-      "title": "\"Privatization Was the Goal\": Before Bombing Havana, Trump Pushed Cuba to Give Up Control of Economy",
-      "snippet": "In the months leading up to U.S. strikes on Havana, the Trump administration sought to take over much of Cuba’s economy, according to a USA Today investigation. The newspaper reports that Washington…",
-      "source": "Democracy Now",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-29T13:36:22Z",
-      "url": "http://www.democracynow.org/2026/12/29/cuba_usa_today_investigation",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "f328879a891336a9",
-      "title": "\"Show Us the Drones\": Robert Pape Challenges Trump's Pretext for Bombing Cuba",
-      "snippet": "Political scientist Robert Pape says the Trump administration has yet to substantiate its claims of a drone threat from Cuba to justify this week’s shocking attack on Havana. The White House has…",
-      "source": "Democracy Now",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-29T13:27:22Z",
-      "url": "http://www.democracynow.org/2026/12/29/cuba_robert_pape",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "451b9baf76b32302",
-      "title": "Report from Havana: Cubans \"Terrified\" of Further U.S. Bombing as Economic Strangulation Continues",
-      "snippet": "Cuba’s government has cut off diplomatic relations with the United States in response to President Donald Trump’s airstrikes on the Port of Havana early on Monday. President Miguel Díaz-Canel joined…",
-      "source": "Democracy Now",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-29T13:14:39Z",
-      "url": "http://www.democracynow.org/2026/12/29/report_from_havana_daniel_montero",
-      "editorial_label": "Editorial perspective"
     }
   ]
 }
