@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:25:53Z",
+  "generated_at": "2027-01-02T00:52:35Z",
   "item_count": 400,
   "items": [
     {
@@ -27,16 +27,1017 @@
       "url": "https://www.migrationpolicy.org/event/entrenching-first-year-shift-immigration-policy-trumps-second-year"
     },
     {
-      "id": "916ac3fdaf0e7bcc",
-      "title": "Truck explosion in New York City injures eight people",
-      "snippet": "The blast happened in the East Village neighbourhood at midday and could be heard blocks away.",
+      "id": "eaf5a72893860e4e",
+      "title": "Reports: Explosions heard in Baghdad, strikes in Karbala and Babil provinces",
+      "snippet": "Reports: Explosions heard in Baghdad, strikes in Karbala and Babil provinces The sound of explosions has been heard in the Iraqi capital, Baghdad, Al Jazeera reported, adding the nature and location…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T00:51:47Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/reports-explosions-heard-baghdad-strikes-karbala-and-babil-provinces",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "c835d18072e49042",
+      "title": "Two-year-old child killed, four others critically injured in US-Israel strikes, report says",
+      "snippet": "Two-year-old child killed, four others critically injured in US-Israel strikes, report says A two-year-old child has been killed and several other children wounded in US-Israeli attacks on Iran…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T00:41:18Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/two-year-old-child-killed-four-others-critically-injured-us-israel",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "220e0c25115aa825",
+      "title": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains'",
+      "snippet": "Explosions heard in Tel Aviv as Eisenkot claims strikes to yield 'long-term gains' Here are the latest developments following fresh US-Israeli strikes on Iran: *Several explosions were heard on…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T00:35:55Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-tel-aviv-eisenkot-claims-strikes-yield-long-term-gains",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "15f3f2258db7f4fd",
+      "title": "Central Africa: 'Humanitarian Pause' in DR Congo Expected to Aid Relief Efforts But Miss Some Ebola Areas",
+      "snippet": "[allAfrica] A one-month humanitarian pause took effect late Thursday in parts of North and South Kivu provinces in the Democratic Republic of the Congo. The ceasefire follows an agreement between the…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-02T00:26:39Z",
+      "url": "https://allafrica.com/stories/202701020001.html"
+    },
+    {
+      "id": "3fef920839cf2aff",
+      "title": "US and Israel carry out 'aggressive strike' in Hamadan, report says",
+      "snippet": "US and Israel carry out 'aggressive strike' in Hamadan, report says US and Israel carried out an \"aggressive strike\" on Saturday in Iran's Hamadan province, specifically in Malayer and Kabudarahang…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T00:22:36Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-and-israel-carry-out-aggressive-strike-hamadan-report-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "2ba6ab50eb135128",
+      "title": "Iran experiencing 'near-total internet blackout', Netblocks says",
+      "snippet": "Iran experiencing 'near-total internet blackout', Netblocks says Internet monitor Netblocks has said Iran is experiencing a \"near-total internet blackout. \"Live metrics show #Iran is in the midst of…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T00:15:24Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-experiencing-near-total-internet-blackout-netblocks-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "5ef2cb250c341d9e",
+      "title": "Burnham urged Trump to consider 'all alternatives' to resuming war, Downing Street says",
+      "snippet": "Burnham urged Trump to consider 'all alternatives' to resuming war, Downing Street says British Prime Minister Andy Burnham urged President Donald Trump to consider \"all alternatives\" to resuming the…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK",
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T00:11:14Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/burnham-urged-trump-consider-all-alternatives-resuming-war-downing",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "1242cc644eb89f18",
+      "title": "Explosions heard in Tel Aviv, report says",
+      "snippet": "Explosions heard in Tel Aviv, report says Explosions have been heard in Tel Aviv, Al Jazeera reported. Earlier, the Israeli military said that it had identified missiles launched from Iran toward…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-02T00:02:39Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/explosions-heard-tel-aviv-report-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "5036e304343a7581",
+      "title": "Is SNL new tonight? What’s on instead, and when it’s back",
+      "snippet": "There’s no new episode on 2 January, but Scarlett Johansson is keeping the seat warm The post Is SNL new tonight? What’s on instead, and when it’s back appeared first on PinkNews | Latest lesbian…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-02T00:02:12Z",
+      "url": "https://www.thepinknews.com/2027/01/02/is-snl-new-tonight-january-2-2027"
+    },
+    {
+      "id": "ae7390050cf3b432",
+      "title": "What time is The Rockford Files on tonight? NBC start time and how to stream it",
+      "snippet": "It’s on straight after the football, so you might want to keep an eye on the score The post What time is The Rockford Files on tonight? NBC start time and how to stream it appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-02T00:02:08Z",
+      "url": "https://www.thepinknews.com/2027/01/02/what-time-is-the-rockford-files-on-nbc-tonight"
+    },
+    {
+      "id": "b66063ef195ff620",
+      "title": "Iran war live: US, Israel launch fresh air strikes as blasts rock Iran",
+      "snippet": "The US and Israel launch fresh air strikes on Iran as explosions rock cities across the country, including Tehran.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-02T00:00:00Z",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss"
+    },
+    {
+      "id": "b079064c1ad03a69",
+      "title": "Congo-Kinshasa: DR Congo - UN Chief Urges All Sides to Honour One-Month 'Humanitarian Pause'",
+      "snippet": "[UN News] The UN's new Caretaker Secretary-General, Catherine Pollard, on Friday welcomed a one-month \"humanitarian pause\" in fighting in the Democratic Republic of the Congo (DRC), urging the…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-01T23:58:36Z",
+      "url": "https://allafrica.com/stories/202701010257.html"
+    },
+    {
+      "id": "451f9f962ede9de2",
+      "title": "Abdul El-Sayed condemns 'illegal, immoral' US, Israeli war on Iran",
+      "snippet": "Abdul El-Sayed condemns 'illegal, immoral' US, Israeli war on Iran US Democratic Senator-elect Abdul El-Sayed has condemned the US-Israeli strikes on Iran, saying that the American public \"don’t want…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:58:14Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/abdul-el-sayed-condemns-illegal-immoral-us-israeli-war-iran",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "4c5a2913698cab3a",
+      "title": "Iran closes airspace following US, Israeli air strikes",
+      "snippet": "Iran closes airspace following US, Israeli air strikes Iran has closed its airspace until 8 am local time (04:30 GMT) following attacks by the US and Israel, the country’s Civil Aviation Organisation…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:49:39Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/iran-closes-airspace-following-us-israeli-air-strikes",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "064f15eaf4db1c61",
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "snippet": "The United States and Israel launched new military strikes against Iran on Friday, prompting a wave of Iranian attacks in response.",
+      "source": "NPR World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:48:46Z",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+    },
+    {
+      "id": "10c42c16c885ffac",
+      "title": "Trump says US struck Iran in missile, aerial and drone attack",
+      "snippet": "Trump says US struck Iran in missile, aerial and drone attack US President Donald Trump acknowledged the air strikes on Iran, saying that the US struck Iran in a missile, aerial and drone attack…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:43:12Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-us-struck-iran-missile-aerial-and-drone-attack",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "17a65475ef9c5e2a",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "snippet": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "source": "BBC Middle East",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK",
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:42:46Z",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+    },
+    {
+      "id": "48ac70c1c111ec65",
+      "title": "Trump says US and Israel have resumed strikes on Iran",
+      "snippet": "US President Donald Trump says the US and Israel have resumed strikes on Iran.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:42:40Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+    },
+    {
+      "id": "f2224ab3d19299e5",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "snippet": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:37:25Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+    },
+    {
+      "id": "6abc566150a68226",
+      "title": "Israeli military says missiles launched from Iran towards Israel",
+      "snippet": "Israeli military says missiles launched from Iran towards Israel The Israeli military said on Saturday that it had identified missiles launched from Iran toward the territory of the state of Israel…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T23:37:17Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-military-says-missiles-launched-iran-towards-israel",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "a60dc8344894b1c4",
+      "title": "Who’s leaving The Young and the Restless? All the exits and returns so far",
+      "snippet": "Holden hasn’t been seen since August, and Matt Clark won’t stay away The post Who’s leaving The Young and the Restless? All the exits and returns so far appeared first on PinkNews | Latest lesbian…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:37:12Z",
+      "url": "https://www.thepinknews.com/2027/01/01/who-is-leaving-the-young-and-the-restless-2027"
+    },
+    {
+      "id": "928361ebfef2333a",
+      "title": "The L Word star Jacqueline Toboni is engaged to Kathryn Gallagher",
+      "snippet": "Finley’s getting married, and Sandy Cohen from The O.C. is going to be her father-in-law The post The L Word star Jacqueline Toboni is engaged to Kathryn Gallagher appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:37:08Z",
+      "url": "https://www.thepinknews.com/2027/01/01/jacqueline-toboni-kathryn-gallagher-engaged-l-word"
+    },
+    {
+      "id": "3099f50bfe8916ab",
+      "title": "When are Chicago Fire, Chicago Med and Chicago P.D. back? 2027 return date",
+      "snippet": "They’re all on the same night, and there’s a three-hour crossover a week later The post When are Chicago Fire, Chicago Med and Chicago P.D. back? 2027 return date appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:36:32Z",
+      "url": "https://www.thepinknews.com/2027/01/01/when-are-chicago-fire-med-pd-back-2027-crossover"
+    },
+    {
+      "id": "7ac494ec94684cca",
+      "title": "When is the RHOSLC finale? Season 7 end date, and what we know about the reunion",
+      "snippet": "Whitney’s throwing a 90s prom, and nobody’s in the mood for a slow dance The post When is the RHOSLC finale? Season 7 end date, and what we know about the reunion appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:36:29Z",
+      "url": "https://www.thepinknews.com/2027/01/01/when-is-rhoslc-season-7-finale-reunion-date"
+    },
+    {
+      "id": "b5e2b7fb1edd0f36",
+      "title": "Who has the love child on Southern Charm? What we know so far",
+      "snippet": "There’s a photo, there’s a lot of shouting and there’s a comparison to Winston Churchill The post Who has the love child on Southern Charm? What we know so far appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:36:26Z",
+      "url": "https://www.thepinknews.com/2027/01/01/who-has-love-child-southern-charm-season-12"
+    },
+    {
+      "id": "277f71d5b6732051",
+      "title": "Why is Scott Clifton leaving The Bold and the Beautiful?",
+      "snippet": "Liam’s days are numbered, and the man who plays him got a bit teary about it The post Why is Scott Clifton leaving The Bold and the Beautiful? appeared first on PinkNews | Latest lesbian, gay, bi and…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:36:23Z",
+      "url": "https://www.thepinknews.com/2027/01/01/why-is-scott-clifton-leaving-the-bold-and-the-beautiful"
+    },
+    {
+      "id": "b9bee5bf0c62c9b5",
+      "title": "Who’s leaving General Hospital? All the recent exits, and who’s coming back",
+      "snippet": "Nobody’s confirmed for 2027 yet, but Port Charles has lost a lot of people lately The post Who’s leaving General Hospital? All the recent exits, and who’s coming back appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:36:20Z",
+      "url": "https://www.thepinknews.com/2027/01/01/who-is-leaving-general-hospital-2027"
+    },
+    {
+      "id": "8d1ea156cc22b3d9",
+      "title": "Who’s leaving Days of Our Lives? All the exits, and the new Chloe",
+      "snippet": "Four of Salem’s younger residents have moved to Europe, and a diva is on her way home The post Who’s leaving Days of Our Lives? All the exits, and the new Chloe appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-01T23:36:17Z",
+      "url": "https://www.thepinknews.com/2027/01/01/who-is-leaving-days-of-our-lives-2027-new-chloe"
+    },
+    {
+      "id": "9c23f6a5bbb51c75",
+      "title": "Is David Hasselhoff in the new Baywatch? Who’s in the cast and when it starts",
+      "snippet": "There’s a TikTok star, a gymnast, Megan Thee Stallion and four of the originals The post Is David Hasselhoff in the new Baywatch? Who’s in the cast and when it starts appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:36:14Z",
+      "url": "https://www.thepinknews.com/2027/01/01/is-david-hasselhoff-in-new-baywatch-2027-cast"
+    },
+    {
+      "id": "89b01267871d9d8f",
+      "title": "Did Athena die in 9-1-1? What we know before the show comes back",
+      "snippet": "Angela Bassett’s character collapsed in the last episode, and we’ve been left hanging The post Did Athena die in 9-1-1? What we know before the show comes back appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:36:10Z",
+      "url": "https://www.thepinknews.com/2027/01/01/did-athena-die-9-1-1-season-10"
+    },
+    {
+      "id": "f4232c0f2676cfbd",
+      "title": "Why is Alex Cabot back in SVU, and were she and Benson ever together?",
+      "snippet": "Lesbians have been waiting for this since 2018. Or since 2003, really The post Why is Alex Cabot back in SVU, and were she and Benson ever together? appeared first on PinkNews | Latest lesbian, gay…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:36:07Z",
+      "url": "https://www.thepinknews.com/2027/01/01/alex-cabot-svu-return-olivia-benson-stephanie-march"
+    },
+    {
+      "id": "6409ef45eb32c890",
+      "title": "Woman sprinkles her dad’s ashes into a plant at a Michelin-starred restaurant",
+      "snippet": "He was a chef, and she wanted him to ‘taste and rate the food in the afterlife’ The post Woman sprinkles her dad’s ashes into a plant at a Michelin-starred restaurant appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:36:04Z",
+      "url": "https://www.thepinknews.com/2027/01/01/woman-dad-ashes-plant-michelin-restaurant-nari"
+    },
+    {
+      "id": "eff4e932831d6fab",
+      "title": "Justin Bieber appears to push a photographer after New Year’s Eve dinner",
+      "snippet": "He was leaving a sushi restaurant in Aspen with Hailey when it all kicked off The post Justin Bieber appears to push a photographer after New Year’s Eve dinner appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:36:00Z",
+      "url": "https://www.thepinknews.com/2027/01/01/justin-bieber-photographer-aspen-new-years-eve"
+    },
+    {
+      "id": "513eb87b4e2d23e2",
+      "title": "Trans darts player Noa-Lynn van Leuven shares that she’s on a psychiatric ward",
+      "snippet": "‘One day at a time is more than enough,’ she told fans on New Year’s Day The post Trans darts player Noa-Lynn van Leuven shares that she’s on a psychiatric ward appeared first on PinkNews | Latest…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T23:35:56Z",
+      "url": "https://www.thepinknews.com/2027/01/01/noa-lynn-van-leuven-psychiatric-ward-new-year"
+    },
+    {
+      "id": "8a53696a026010fc",
+      "title": "Oakland Queer Bar Announces 20% Auto Gratuity After Customers Sneak in Liquor Store Battles, Refuse to Tip",
+      "snippet": "An Oakland, California queer bar is being met with mixed reactions online after announcing an automatic gratuity of 20% on all checks as of the new year. There/There , which opened earlier this year…",
+      "source": "Them",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:33:50Z",
+      "url": "https://www.them.us/community/there-there-oakland-gratuity-policy"
+    },
+    {
+      "id": "da899d9f3a29e17b",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "snippet": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:32:57Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
+    },
+    {
+      "id": "6cb6ac013745c82a",
+      "title": "‘Deb! Deb! Deb!’: Making history in New Mexico",
+      "snippet": "Haaland takes the reins after getting sworn in as first Native woman governor The post ‘Deb! Deb! Deb!’: Making history in New Mexico appeared first on ICT .",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:18:11Z",
+      "url": "https://ictnews.org/news/southwest-bureau/deb-deb-deb-making-history-in-new-mexico"
+    },
+    {
+      "id": "0e73b417719db275",
+      "title": "US and Israel launch joint attack on Iran, Tehran retaliates with missiles",
+      "snippet": "Trump says 'the long wait is over' as explosions are heard in Iran, Jerusalem and Tel Aviv.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:14:56Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+    },
+    {
+      "id": "10a465e81121d209",
+      "title": "US and Israel launch new strikes on Iran as Trump threatens to obliterate infrastructure",
+      "snippet": "US and Israel launch new strikes on Iran as Trump threatens to obliterate infrastructure Submitted by MEE staff on Fri, 01/01/2027 - 22:56 Sirens ring out across Israel as Iran launches retaliatory…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:14:50Z",
+      "url": "https://www.middleeasteye.net/news/us-israel-attack-iran-trump-threatens-obliterate-infrastructure",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "ad676ea88323b212",
+      "title": "Avalanches kill dozens in the Indian Himalayas",
+      "snippet": "Dozens of people have died or gone missing after avalanches buried a remote village in the Gurez valley this week.",
+      "source": "NPR World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2027-01-01T23:13:48Z",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas"
+    },
+    {
+      "id": "e7b12ef78d88f35d",
+      "title": "Tribal leaders look to work with new Michigan governor",
+      "snippet": "Gaming and pipeline issue on front burner Jocelyn Benson takes the helm in the state The post Tribal leaders look to work with new Michigan governor appeared first on ICT .",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T23:13:34Z",
+      "url": "https://ictnews.org/news/tribal-leaders-look-to-work-with-new-michigan-governor"
+    },
+    {
+      "id": "1901c2b0aa43b24e",
+      "title": "UK migrant crossings fall to lowest level in six years in 2026",
+      "snippet": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK"
+      ],
+      "published_at": "2027-01-01T22:52:42Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
+    },
+    {
+      "id": "2d0f3c790469aa1a",
+      "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
+      "snippet": "US, Israel launch fresh strikes on Iran, Axios reporter says The United States and Israel launched fresh strikes on Iran, an Axios reporter said in a post on X on Friday, citing a US and Israeli…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T22:50:47Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/us-israel-launch-fresh-strikes-iran-axios-reporter-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "76f3236b6853c426",
+      "title": "For decades, this sculptor has carved the faces of famous Georgians in huge boulders",
+      "snippet": "Near the Republic of Georgia's border with Russia, a sculptor has been spent 40 years carving monumental statues of his eminent countrymen in stone.",
+      "source": "NPR World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-01T22:42:49Z",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6085668/for-decades-this-sculptor-has-carved-the-faces-of-famous-georgians-in-huge-boulders"
+    },
+    {
+      "id": "45b76b737b868a8d",
+      "title": "Doctor Foster ending explained: what happened in series 3, episode 1?",
+      "snippet": "It’s been 10 years, and Gemma still can’t have a quiet day The post Doctor Foster ending explained: what happened in series 3, episode 1? appeared first on PinkNews | Latest lesbian, gay, bi and…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T22:42:45Z",
+      "url": "https://www.thepinknews.com/2027/01/01/doctor-foster-series-3-episode-1-ending-explained"
+    },
+    {
+      "id": "debe8cc48d5856d8",
+      "title": "Did Iran supply Cuba with drones? What we know about US claims",
+      "snippet": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T22:32:50Z",
+      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
+    },
+    {
+      "id": "792f4e3a429aa927",
+      "title": "Nick Cannon’s new tattoo has started a row between Bre Tiesi and Alyssa Scott",
+      "snippet": "‘Why are we so mad?’ Scott asked The post Nick Cannon’s new tattoo has started a row between Bre Tiesi and Alyssa Scott appeared first on PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T22:27:38Z",
+      "url": "https://www.thepinknews.com/2027/01/01/nick-cannon-tattoo-bre-tiesi-alyssa-scott"
+    },
+    {
+      "id": "621c6754d010dd9e",
+      "title": "Who’s leaving When Calls the Heart? Season 14 cast changes explained",
+      "snippet": "Two stars are out, and Lori Loughlin is back The post Who’s leaving When Calls the Heart? Season 14 cast changes explained appeared first on PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T22:27:35Z",
+      "url": "https://www.thepinknews.com/2027/01/01/who-is-leaving-when-calls-the-heart-season-14-cast"
+    },
+    {
+      "id": "7eb7a96868080d68",
+      "title": "Why is the new Harry Potter called Philosopher’s Stone and not Sorcerer’s Stone?",
+      "snippet": "One of them was made up for the US, and JK Rowling has said that she regretted it The post Why is the new Harry Potter called Philosopher’s Stone and not Sorcerer’s Stone? appeared first on PinkNews…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T22:27:31Z",
+      "url": "https://www.thepinknews.com/2027/01/01/harry-potter-philosophers-stone-sorcerers-stone-why"
+    },
+    {
+      "id": "0f46c924e8a69018",
+      "title": "Anne Hathaway knows when they want to make The Devil Wears Prada 3",
+      "snippet": "It hasn’t been given the go-ahead yet, but she’s been looking at her diary The post Anne Hathaway knows when they want to make The Devil Wears Prada 3 appeared first on PinkNews | Latest lesbian…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T22:27:28Z",
+      "url": "https://www.thepinknews.com/2027/01/01/anne-hathaway-devil-wears-prada-3-when"
+    },
+    {
+      "id": "db5fced99645fdf3",
+      "title": "Holly Willoughby says it was her husband who spotted her naked reflection in the bath taps",
+      "snippet": "Gregg Wallace isn’t the first TV star to be caught out by something shiny The post Holly Willoughby says it was her husband who spotted her naked reflection in the bath taps appeared first on…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T22:27:25Z",
+      "url": "https://www.thepinknews.com/2027/01/01/holly-willoughby-bath-photo-taps-michael-mcintyre"
+    },
+    {
+      "id": "59c1093ef3e82deb",
+      "title": "Arizona’s ban on trans people using sports locker rooms has come into force",
+      "snippet": "It covers private leagues as well as schools, and people can sue The post Arizona’s ban on trans people using sports locker rooms has come into force appeared first on PinkNews | Latest lesbian, gay…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T22:27:22Z",
+      "url": "https://www.thepinknews.com/2027/01/01/arizona-proposition-318-trans-locker-room-ban-in-force"
+    },
+    {
+      "id": "bc5f76ca11538716",
+      "title": "Who reloaded the gun in EastEnders? Everything we know so far",
+      "snippet": "All we’ve seen is a pair of washing-up gloves The post Who reloaded the gun in EastEnders? Everything we know so far appeared first on PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news .",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T22:27:19Z",
+      "url": "https://www.thepinknews.com/2027/01/01/who-reloaded-the-gun-eastenders-stacey-slater-returns"
+    },
+    {
+      "id": "d13476446ed7b8f1",
+      "title": "What happened to Mercedes in P-Valley? Season 3, episode 6 explained",
+      "snippet": "Brandee Evans has known what was coming since 2022 The post What happened to Mercedes in P-Valley? Season 3, episode 6 explained appeared first on PinkNews | Latest lesbian, gay, bi and trans news…",
+      "source": "PinkNews",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T22:27:16Z",
+      "url": "https://www.thepinknews.com/2027/01/01/what-happened-to-mercedes-p-valley-season-3-episode-6"
+    },
+    {
+      "id": "fb73e7f4637be613",
+      "title": "Turkey condemns Israel attacks on Gaza amid ceasefire",
+      "snippet": "Turkey condemns Israel attacks on Gaza amid ceasefire Turkey has condemned Israel’s attacks on Gaza in a statement released by the country’s foreign ministry. “It is unacceptable that, despite the…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T22:26:52Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/turkey-condemns-israel-attacks-gaza-amid-ceasefire",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "f712e67b9f040c5b",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
+      "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "source": "BBC Middle East",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T22:20:53Z",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
+    },
+    {
+      "id": "c7df1893663bab5e",
+      "title": "Ted Cruz asks SCOTUS to force Maine to fund anti-LGBTQ+ religious schools",
+      "snippet": "U.S. Sen. Ted Cruz is urging the Supreme Court to decide whether Maine can legally deny tuition assistance funding for religious schools that discriminate against LGBTQ+ students and staff.",
+      "source": "Advocate",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T22:00:56Z",
+      "url": "https://www.advocate.com/news/religion/ted-cruz-maine-lgbtq-discrimination"
+    },
+    {
+      "id": "b08372690d51d7a9",
+      "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
+      "snippet": "Ukraine and Russia accused each other on Friday of violating a New Year ceasefire thousands of times with drone attacks and shelling, though there were no reports of major airstrikes during the…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-01T21:59:01Z",
+      "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends"
+    },
+    {
+      "id": "7b45df163625e3e6",
+      "title": "Rwanda: Kagame - No Amount of Pressure Will Weaken Rwanda's Resolve",
+      "snippet": "[New Times] President Paul Kagame has said Rwanda will not abandon its security concerns despite what he described as pressure and intimidation tactics, insisting that no amount of pressure will…",
+      "source": "allAfrica",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-01T21:51:23Z",
+      "url": "https://allafrica.com/stories/202701010234.html"
+    },
+    {
+      "id": "812e4b17031c89fd",
+      "title": "Several injured after truck explodes in New York",
+      "snippet": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T21:49:52Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
+    },
+    {
+      "id": "616f10f1997986f9",
+      "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
+      "snippet": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
       "source": "BBC World",
       "category": "Conflict, Wars & Crises",
       "regions": [
         "Americas"
       ],
-      "published_at": "2027-01-01T19:12:43Z",
+      "published_at": "2027-01-01T21:48:47Z",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
+    },
+    {
+      "id": "30998ff896a4644d",
+      "title": "New year storm hits California",
+      "snippet": "Flood alerts remain in place across southern California due to a winter storm that has lasted several days",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T21:46:06Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-storm-hits-california?traffic_source=rss"
+    },
+    {
+      "id": "130e5bc928f5b053",
+      "title": "Palestinian dies in Israeli custody after 19 months without charge or trial",
+      "snippet": "Palestinian dies in Israeli custody after 19 months without charge or trial A 40-year-old Palestinian administrative detainee from al-Ubeidiya, east of Bethlehem in the occupied West Bank, died on…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T21:43:23Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-dies-israeli-custody-after-19-months-without-charge-or-trial",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "dfd117513a157a7b",
+      "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+      "snippet": "In eastern DR Congo, the government and Rwanda-backed rebels agree to a month-long humanitarian truce aimed at allowing aid to reach civilians caught in the conflict. Meanwhile, in Mauritania, rising…",
+      "source": "France24 World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-01T21:31:53Z",
+      "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire"
+    },
+    {
+      "id": "f8233e434cb95d2c",
+      "title": "French police investigate new year explosion that injured dozens",
+      "snippet": "French police are examining the wreckage after a New Year’s Eve explosion in northern France left 36 people injured",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-01T21:27:54Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss"
+    },
+    {
+      "id": "8d38df8fce62c713",
+      "title": "Senegal president wishes for 'less difficult' 2027 in New Year's address",
+      "snippet": "Senegal's President Bassirou Diomaye Faye said he had \"reasons to believe\" 2027 would be \"less difficult\" than 2026, in his New Year's address to the nation on Thursday.",
+      "source": "Africanews",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-01T21:22:45Z",
+      "url": "http://www.africanews.com/2027/01/01/senegal-president-wishes-for-less-difficult-2027-in-new-years-address"
+    },
+    {
+      "id": "3b2d65b48cdde0fe",
+      "title": "South African journalist Paula Slier discusses gender-based harassment and online abuse",
+      "snippet": "A 2020 survey by UNESCO and the International Center for Journalists (ICFJ) found that nearly one in five women journalists surveyed said they'd received threats of sexual violence.",
+      "source": "Global Voices",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-01T20:51:15Z",
+      "url": "https://globalvoices.org/2027/01/01/south-african-journalist-paula-slier-discusses-gender-based-harassment-and-online-abuse"
+    },
+    {
+      "id": "94430611c7272fdf",
+      "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
+      "snippet": "Goma residents welcomed 2027 with hope for peace despite ongoing conflict and a deepening humanitarian crisis.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T20:41:10Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss"
+    },
+    {
+      "id": "1fb1793e6abdc7a7",
+      "title": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country",
+      "snippet": "Somalia warns of humanitarian crisis after Trump bans US remittances to the country Submitted by MEE staff on Fri, 01/01/2027 - 16:19 The US president has been fixated on Somalia and Somalis since…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Africa",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T20:39:04Z",
+      "url": "https://www.middleeasteye.net/news/somalia-warns-humanitarian-crisis-after-trump-bans-us-remittances-country",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "916ac3fdaf0e7bcc",
+      "title": "Truck explosion in New York City injures eight people",
+      "snippet": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T20:38:39Z",
       "url": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o"
+    },
+    {
+      "id": "8a7fe8b29e847597",
+      "title": "UK withdraws staff from embassy in Tehran",
+      "snippet": "UK withdraws staff from embassy in Tehran The UK says it has temporarily withdrawn its staff from its embassy in Tehran “due to the security situation”. The Foreign, Commonwealth & Development Office…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "UK",
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T20:28:34Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/uk-withdraws-staff-embassy-tehran",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "bff73eec801992e2",
+      "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
+      "snippet": "Since 1978, UNIFIL peacekeepers have acted as a buffer between Israel and Lebanon.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T20:18:34Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"
+    },
+    {
+      "id": "c77e631bf6d234d8",
+      "title": "Murder of 9-year-old Roma girl shocks Hungary",
+      "snippet": "The murder of a Roma girl in Hungary has brought back memories of a previous series of murders committed by right-wing terrorists. Prime Minister Peter Magyar is now addressing the issue of…",
+      "source": "DW World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-01T20:03:00Z",
+      "url": "https://www.dw.com/en/murder-of-9-year-old-roma-girl-shocks-hungary/a-80332706?maca=en-rss-en-world-4025-rdf"
+    },
+    {
+      "id": "271e063be79f9cfb",
+      "title": "Thousands take part in Dutch new year dive into sea",
+      "snippet": "More than 10,000 people have welcomed the new year by diving into the North Sea as part of an annual tradition.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2027-01-01T20:00:43Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss"
+    },
+    {
+      "id": "83ff28f5888903f1",
+      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+      "snippet": "Khartoum has accused Ethiopia of attacking Sudan through the paramilitary RSF - an accusation Addis Ababa rejects.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Africa"
+      ],
+      "published_at": "2027-01-01T19:59:05Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss"
+    },
+    {
+      "id": "7f0d2f06287d7a4e",
+      "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+      "snippet": "The series of shootings across Texas included several children being hurt by gunfire that fell from the sky.",
+      "source": "BBC World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T19:52:32Z",
+      "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko"
+    },
+    {
+      "id": "d76ce9fa6d94611f",
+      "title": "Looking ahead into 2027 in Indian Country",
+      "snippet": "From data centers to entertainment, there is so much to look forward to in the new year The post Looking ahead into 2027 in Indian Country appeared first on ICT .",
+      "source": "ICT (Indigenous news)",
+      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
+      "regions": [
+        "Asia-Pacific"
+      ],
+      "published_at": "2027-01-01T19:51:59Z",
+      "url": "https://ictnews.org/news/looking-ahead-into-2027-in-indian-country"
+    },
+    {
+      "id": "d4bac05c3fc0a721",
+      "title": "Tanker reports explosion from unknown projectile off Oman, UKMTO says",
+      "snippet": "Tanker reports explosion from unknown projectile off Oman, UKMTO says A tanker in the Gulf of Oman has reported an explosion after an unknown projectile hit its port side 10 nautical miles (about…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T19:42:08Z",
+      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/tanker-reports-explosion-unknown-projectile-oman-ukmto-says",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "167a388e6e2cccae",
+      "title": "Cuba showed the predator class doesn't always win. It's been punished ever since",
+      "snippet": "Cuba showed the predator class doesn't always win. It's been punished ever since Submitted by Jonathan Cook on Fri, 01/01/2027 - 17:47 Washington engineered a trap for states like Cuba, Venezuela and…",
+      "source": "Middle East Eye",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East",
+        "Americas"
+      ],
+      "published_at": "2027-01-01T19:28:21Z",
+      "url": "https://www.middleeasteye.net/opinion/cuba-showed-predator-class-doesnt-always-win-its-been-punished-ever",
+      "editorial_label": "Editorial perspective"
+    },
+    {
+      "id": "43211e277d4f5b36",
+      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "snippet": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Middle East"
+      ],
+      "published_at": "2027-01-01T19:23:44Z",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss"
+    },
+    {
+      "id": "6e393017d0b10fee",
+      "title": "Venezuelan opposition leader Machado calls for protests demanding elections",
+      "snippet": "Maria Corina Machado is seeking to pressure the country's interim government to commit to a presidential vote.",
+      "source": "Al Jazeera",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Global"
+      ],
+      "published_at": "2027-01-01T19:15:02Z",
+      "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections?traffic_source=rss"
     },
     {
       "id": "d45e63f56bbad54f",
@@ -52,20 +1053,6 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "17a65475ef9c5e2a",
-      "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
-      "snippet": "US President Donald Trump has said there was \"nothing imminent\" planned against Iran following reports he was considering renewed strikes against the country.",
-      "source": "BBC Middle East",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T19:10:11Z",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
-    },
-    {
       "id": "14d50aa2344bb13c",
       "title": "Mamelodi Sundowns striker Sales, 24, dies after suffering head injury in training",
       "snippet": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
@@ -79,20 +1066,6 @@
       "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no"
     },
     {
-      "id": "a28fbd530f3f9330",
-      "title": "Palestinian American held at notorious Ofer prison begins hunger strike",
-      "snippet": "Palestinian American held at notorious Ofer prison begins hunger strike A Palestinian American held at Israel's notorious Ofer military prison in the occupied West bank has begun a hunger strike…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T18:58:49Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/palestinian-american-held-notorious-ofer-prison-begins-hunger-strike",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "25677d7d2af22bc1",
       "title": "What might happen if the global cost of living crisis continues?",
       "snippet": "Governments grapple with domestic impact of international crises.",
@@ -103,115 +1076,6 @@
       ],
       "published_at": "2027-01-01T18:37:02Z",
       "url": "https://www.aljazeera.com/video/inside-story/2027/1/1/what-might-happen-if-the-global-cost-of-living-crisis-continues?traffic_source=rss"
-    },
-    {
-      "id": "bd7f0523054ce6ac",
-      "title": "Who’s in the Christmas University Challenge final tonight?",
-      "snippet": "What time it’s on, and how the two teams got there The post Who’s in the Christmas University Challenge final tonight? appeared first on PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:26:50Z",
-      "url": "https://www.thepinknews.com/2027/01/01/christmas-university-challenge-2026-final-teams-time"
-    },
-    {
-      "id": "18d51b0ad31f4f0c",
-      "title": "What time is The 1% Club New Year’s Special on tonight?",
-      "snippet": "There are 100 players, and they’ve all brought their family The post What time is The 1% Club New Year’s Special on tonight? appeared first on PinkNews | Latest lesbian, gay, bi and trans news…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:26:01Z",
-      "url": "https://www.thepinknews.com/2027/01/01/the-1-percent-club-new-years-special-2027-what-time"
-    },
-    {
-      "id": "e1069c54759ee195",
-      "title": "What time is The Big Fat Quiz of the Year on tonight, and who’s on it?",
-      "snippet": "It’s on after Gogglebox, and yes, it’s a repeat The post What time is The Big Fat Quiz of the Year on tonight, and who’s on it? appeared first on PinkNews | Latest lesbian, gay, bi and trans news…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:25:57Z",
-      "url": "https://www.thepinknews.com/2027/01/01/big-fat-quiz-of-the-year-2026-tonight-time-line-up"
-    },
-    {
-      "id": "3e2fdfb77d7a9143",
-      "title": "Is General Hospital new today, or is it a repeat?",
-      "snippet": "What ABC is showing on New Year’s Day, and when the soaps are back The post Is General Hospital new today, or is it a repeat? appeared first on PinkNews | Latest lesbian, gay, bi and trans news…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:25:55Z",
-      "url": "https://www.thepinknews.com/2027/01/01/is-general-hospital-new-today-january-1-2027"
-    },
-    {
-      "id": "dd6c5b2f763bfcf7",
-      "title": "Is SmackDown live tonight, or was it taped?",
-      "snippet": "What time it’s on, who’s fighting and no spoilers The post Is SmackDown live tonight, or was it taped? appeared first on PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news .",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:25:50Z",
-      "url": "https://www.thepinknews.com/2027/01/01/is-smackdown-live-tonight-january-1-2027"
-    },
-    {
-      "id": "6ad1ada41c55ac8d",
-      "title": "World’s Strongest Man 2026 final: what time is it on, and who’s in it?",
-      "snippet": "And why you won’t see Tom Stoltman. No spoilers for the final The post World’s Strongest Man 2026 final: what time is it on, and who’s in it? appeared first on PinkNews | Latest lesbian, gay, bi and…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:25:46Z",
-      "url": "https://www.thepinknews.com/2027/01/01/worlds-strongest-man-2026-final-time-channel-5-finalists"
-    },
-    {
-      "id": "2eea45df8040e080",
-      "title": "What time is U2 at Tate Modern on tonight, and what songs do they play?",
-      "snippet": "Bono, Brian Eno, some art students and a few beanbags The post What time is U2 at Tate Modern on tonight, and what songs do they play? appeared first on PinkNews | Latest lesbian, gay, bi and trans…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:25:43Z",
-      "url": "https://www.thepinknews.com/2027/01/01/u2-tate-modern-bbc-one-tonight-setlist-time"
-    },
-    {
-      "id": "57f3dc6ad2e59641",
-      "title": "Is Gogglebox on tonight, and is it a new episode?",
-      "snippet": "It’s on for an hour and a half, so get the good crisps The post Is Gogglebox on tonight, and is it a new episode? appeared first on PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+ news .",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:24:19Z",
-      "url": "https://www.thepinknews.com/2027/01/01/is-gogglebox-on-tonight-new-years-day-2027"
-    },
-    {
-      "id": "c9e57457e041efc5",
-      "title": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah",
-      "snippet": "Israeli drone strike kills Palestinian in Gaza’s Deir al-Balah A Palestinian has been killed and several others injured in an Israeli drone strike south of Deir al-Balah in the central Gaza Strip, Al…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T18:21:27Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-drone-strike-kills-palestinian-gazas-deir-al-balah",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "155d0ce4b682fb35",
@@ -236,42 +1100,6 @@
       ],
       "published_at": "2027-01-01T18:18:02Z",
       "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo"
-    },
-    {
-      "id": "9775ddb983e9a2c7",
-      "title": "What time are Emmerdale and Coronation Street on tonight?",
-      "snippet": "They clash with The Traitors, but there’s a way round it The post What time are Emmerdale and Coronation Street on tonight? appeared first on PinkNews | Latest lesbian, gay, bi and trans news…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:17:41Z",
-      "url": "https://www.thepinknews.com/2027/01/01/what-time-are-emmerdale-and-coronation-street-on-tonight-new-years-day"
-    },
-    {
-      "id": "7701be85d0840256",
-      "title": "What time is The Traitors on tonight, and when does it finish?",
-      "snippet": "Plus when Uncloaked is on, and how long you’ll wait for episode two The post What time is The Traitors on tonight, and when does it finish? appeared first on PinkNews | Latest lesbian, gay, bi and…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T18:17:33Z",
-      "url": "https://www.thepinknews.com/2027/01/01/what-time-is-the-traitors-on-tonight-finish"
-    },
-    {
-      "id": "36f310aa8e80fa9e",
-      "title": "Bisexual singer Jamie Miller has the first UK number one of 2027 with Babydoll",
-      "snippet": "The Cardiff singer almost quit music last year. Now his viral hit is back at the top for a seventh week The post Bisexual singer Jamie Miller has the first UK number one of 2027 with Babydoll…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2027-01-01T18:02:56Z",
-      "url": "https://www.thepinknews.com/2027/01/01/jamie-miller-babydoll-first-number-one-2027"
     },
     {
       "id": "eff78115a1437599",
@@ -336,175 +1164,6 @@
       "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
     },
     {
-      "id": "1a1ddcc6603aa562",
-      "title": "Carol Vorderman did the Babydoll dance on the Hootenanny, and some viewers hated it",
-      "snippet": "She’d said learning it was the best thing she did all year The post Carol Vorderman did the Babydoll dance on the Hootenanny, and some viewers hated it appeared first on PinkNews | Latest lesbian…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:35Z",
-      "url": "https://www.thepinknews.com/2027/01/01/carol-vorderman-babydoll-dance-jamie-miller-hootenanny"
-    },
-    {
-      "id": "d1ba1cb4e364e865",
-      "title": "Lauren Boebert says people on Cameo keep asking for feet pics, and no, she’s not joining OnlyFans",
-      "snippet": "The former congresswoman has blamed ‘weirdo liberal perverts’ The post Lauren Boebert says people on Cameo keep asking for feet pics, and no, she’s not joining OnlyFans appeared first on PinkNews…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:31Z",
-      "url": "https://www.thepinknews.com/2027/01/01/lauren-boebert-onlyfans-cameo-feet-pics"
-    },
-    {
-      "id": "03407ac521ef8770",
-      "title": "Who is Mackenzie Testa? Summer House’s Carl Radke cuddles up to fitness trainer on New Year’s Eve",
-      "snippet": "He’s been single since he called off his wedding in 2023 The post Who is Mackenzie Testa? Summer House’s Carl Radke cuddles up to fitness trainer on New Year’s Eve appeared first on PinkNews | Latest…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:31Z",
-      "url": "https://www.thepinknews.com/2027/01/01/who-is-mackenzie-testa-carl-radke-summer-house"
-    },
-    {
-      "id": "0898f2729c502fff",
-      "title": "Love Island’s Belle Hassan kisses Milo Westwood, 19, at New Year and says they’re ‘just friends’",
-      "snippet": "Her followers aren’t having it The post Love Island’s Belle Hassan kisses Milo Westwood, 19, at New Year and says they’re ‘just friends’ appeared first on PinkNews | Latest lesbian, gay, bi and trans…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:28Z",
-      "url": "https://www.thepinknews.com/2027/01/01/belle-hassan-milo-westwood-kiss-love-island-new-year"
-    },
-    {
-      "id": "0b0ff58f80475f71",
-      "title": "Hailey Bieber strips down to a tiny bikini in the snow to say goodbye to 2026",
-      "snippet": "‘Global warming,’ joked one of her friends The post Hailey Bieber strips down to a tiny bikini in the snow to say goodbye to 2026 appeared first on PinkNews | Latest lesbian, gay, bi and trans news…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:27Z",
-      "url": "https://www.thepinknews.com/2027/01/01/hailey-bieber-bikini-snow-aspen-new-year"
-    },
-    {
-      "id": "bd6aa763a4614d84",
-      "title": "The LGBTQ+ films and TV shows to stream in the US in January 2027",
-      "snippet": "Kristen Stewart gets stoned, Drag Race is back and there’s a very good cowboy film The post The LGBTQ+ films and TV shows to stream in the US in January 2027 appeared first on PinkNews | Latest…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T17:39:24Z",
-      "url": "https://www.thepinknews.com/2027/01/01/lgbtq-films-tv-shows-streaming-january-2027"
-    },
-    {
-      "id": "b120fa9720f3fa43",
-      "title": "Dancing With The Stars’ Val Chmerkovskiy chased two intruders off his property while naked",
-      "snippet": "‘I sleep commando,’ he explained The post Dancing With The Stars’ Val Chmerkovskiy chased two intruders off his property while naked appeared first on PinkNews | Latest lesbian, gay, bi and trans…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:21Z",
-      "url": "https://www.thepinknews.com/2027/01/01/val-chmerkovskiy-naked-intruders-home-dancing-with-the-stars"
-    },
-    {
-      "id": "8e4c9a5208d0d275",
-      "title": "Evangeline Lilly splits from Norman Kali after ‘sixteen beautiful years’",
-      "snippet": "The Lost and Ant-Man star says they never fought, and that made it harder The post Evangeline Lilly splits from Norman Kali after ‘sixteen beautiful years’ appeared first on PinkNews | Latest…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:19Z",
-      "url": "https://www.thepinknews.com/2027/01/01/evangeline-lilly-norman-kali-split-divorce"
-    },
-    {
-      "id": "8939d2a36257bd98",
-      "title": "Who is Laure Ferrari? Meet Nigel Farage’s new wife, the French politician he’s married in secret",
-      "snippet": "She’s the Reform UK leader’s third wife, and hardly anybody at the wedding knew it was a wedding The post Who is Laure Ferrari? Meet Nigel Farage’s new wife, the French politician he’s married in…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "UK",
-        "Europe"
-      ],
-      "published_at": "2027-01-01T17:39:18Z",
-      "url": "https://www.thepinknews.com/2027/01/01/who-is-laure-ferrari-nigel-farage-wife-wedding"
-    },
-    {
-      "id": "bcf5c1ef421b3c62",
-      "title": "Ted Lasso’s James Lance, who plays gay journalist Trent Crimm, got married in secret",
-      "snippet": "He and producer Lavinia Jones Wright did it on a roof in New York, and a cowboy married them The post Ted Lasso’s James Lance, who plays gay journalist Trent Crimm, got married in secret appeared…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T17:39:15Z",
-      "url": "https://www.thepinknews.com/2027/01/01/james-lance-ted-lasso-trent-crimm-married-lavinia-jones-wright"
-    },
-    {
-      "id": "547c8fa6884225a5",
-      "title": "Noah Schnapp faces backlash after touring the Harry Potter set: ‘Can’t you read the room?’",
-      "snippet": "The Stranger Things star says it was ‘a childhood dream’. A lot of people think he should have stayed at home The post Noah Schnapp faces backlash after touring the Harry Potter set: ‘Can’t you read…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:14Z",
-      "url": "https://www.thepinknews.com/2027/01/01/noah-schnapp-harry-potter-set-backlash"
-    },
-    {
-      "id": "238d5a0ed2636990",
-      "title": "Who is Beto Montenegro? Ana de Armas calls 2026 her ‘best year yet’ with her new boyfriend",
-      "snippet": "He’s got a Grammy, and she’s got a purple wig The post Who is Beto Montenegro? Ana de Armas calls 2026 her ‘best year yet’ with her new boyfriend appeared first on PinkNews | Latest lesbian, gay, bi…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2027-01-01T17:39:11Z",
-      "url": "https://www.thepinknews.com/2027/01/01/who-is-beto-montenegro-ana-de-armas-boyfriend"
-    },
-    {
-      "id": "fdb0cd390a23e81a",
-      "title": "Who is gay on The Traitors 2027? Meet the player who hid it for years",
-      "snippet": "And why LGBTQ+ people keep winning the show The post Who is gay on The Traitors 2027? Meet the player who hid it for years appeared first on PinkNews | Latest lesbian, gay, bi and trans news | LGBTQ+…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:10Z",
-      "url": "https://www.thepinknews.com/2027/01/01/who-is-gay-on-the-traitors-2027"
-    },
-    {
-      "id": "f120409419d84aa7",
-      "title": "What time is EastEnders on tonight, and why isn’t it on iPlayer yet?",
-      "snippet": "It’s New Year’s Day in Walford at last, and you can’t skip ahead The post What time is EastEnders on tonight, and why isn’t it on iPlayer yet? appeared first on PinkNews | Latest lesbian, gay, bi and…",
-      "source": "PinkNews",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T17:39:07Z",
-      "url": "https://www.thepinknews.com/2027/01/01/what-time-is-eastenders-on-tonight-new-years-day-2027"
-    },
-    {
       "id": "f203de9d8dd80aef",
       "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
       "snippet": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
@@ -541,20 +1200,6 @@
       "url": "http://www.africanews.com/2027/01/01/ethiopians-flee-border-town-after-deadly-bombardments-amid-sudan-conflict"
     },
     {
-      "id": "f54222ddd75aa4e5",
-      "title": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
-      "snippet": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks US President Donald Trump said that there was \"nothing imminent\" planned against Iran as his top security officials…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T17:26:05Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/trump-says-nothing-imminent-iran-strikes-tehran-seeks-regional-talks",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "721eca1f7a1b1f8e",
       "title": "Inside Havana shipyard targeted by US strikes",
       "snippet": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
@@ -589,19 +1234,6 @@
       ],
       "published_at": "2027-01-01T17:06:40Z",
       "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss"
-    },
-    {
-      "id": "85c13e8d9f0aede0",
-      "title": "Israeli fire wounds child in southern Gaza Strip",
-      "snippet": "Israeli fire wounds child in southern Gaza Strip Israeli army fire injured a Palestinian girl in Khan Younis in the southern Gaza Strip, according to the Wafa news agency. The agency said Israeli…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T16:55:03Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-fire-wounds-child-southern-gaza-strip",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "aba3adb9560963ec",
@@ -679,31 +1311,6 @@
       "url": "https://www.france24.com/en/macron-delivers-his-final-new-year-s-address-ahead-of-departure-this-spring"
     },
     {
-      "id": "675cf57188bdd71c",
-      "title": "Israeli army arrests Palestinian after settler attack",
-      "snippet": "Israeli army arrests Palestinian after settler attack Israeli settlers attacked a Palestinian’s house in al-Yamoun town, west of the occupied West Bank city of Jenin, Wafa news agency reported…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T16:40:38Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-army-arrests-palestinian-after-settler-attack",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "616f10f1997986f9",
-      "title": "Powerful storm threatens second tornado near Los Angeles",
-      "snippet": "Southern California grappling with excessive rainfall, high winds, and potential flooding.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T16:37:30Z",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o"
-    },
-    {
       "id": "73799a65b54891a8",
       "title": "Chinese astronauts ring in 2027 from orbit",
       "snippet": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
@@ -714,32 +1321,6 @@
       ],
       "published_at": "2027-01-01T16:30:47Z",
       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss"
-    },
-    {
-      "id": "334793c27a9c97b3",
-      "title": "Kashmir's villagers left stranded for days by Indian authorities after devastating avalanche",
-      "snippet": "Kashmir's villagers left stranded for days by Indian authorities after devastating avalanche Submitted by MEE and agencies on Fri, 01/01/2027 - 13:22 Villagers in Gurez searched for survivors, as…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Asia-Pacific"
-      ],
-      "published_at": "2027-01-01T16:30:46Z",
-      "url": "https://www.middleeasteye.net/news/authorities-indian-kashmir-accused-evacuating-tourists-locals-lay-buried-under-snow-days",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "f712e67b9f040c5b",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-      "snippet": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-      "source": "BBC Middle East",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T16:22:45Z",
-      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o"
     },
     {
       "id": "194a0373a87553f9",
@@ -754,19 +1335,6 @@
       "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf"
     },
     {
-      "id": "037a0aaccbf7d57b",
-      "title": "UK staff in Iran temporarily withdrawn",
-      "snippet": "UK staff in Iran have been temporarily withdrawn, the Foreign Office has said.",
-      "source": "Sky News World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T16:08:00Z",
-      "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110"
-    },
-    {
       "id": "cf64cb849d748d46",
       "title": "Franklin expedition wreck dives paused: What it means for the mystery",
       "snippet": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
@@ -777,19 +1345,6 @@
       ],
       "published_at": "2027-01-01T16:00:13Z",
       "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss"
-    },
-    {
-      "id": "c38e307c149cdcd8",
-      "title": "Israeli forces open fire in southern Syria’s Quneitra",
-      "snippet": "Israeli forces open fire in southern Syria’s Quneitra Israeli troops have fired towards the outskirts of al-Mushayrifah village and the Al-Mantara Dam in southern Syria’s Quneitra governorate…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T15:59:06Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-forces-open-fire-southern-syrias-quneitra",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "5096a019161bb6d9",
@@ -814,55 +1369,6 @@
       ],
       "published_at": "2027-01-01T15:51:31Z",
       "url": "https://allafrica.com/stories/202701010198.html"
-    },
-    {
-      "id": "a0db369c3d051083",
-      "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-      "snippet": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T15:48:31Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss"
-    },
-    {
-      "id": "7d95a6f7658c4a1b",
-      "title": "Kashmiri man mourns 28 family members killed in avalanche",
-      "snippet": "At least 73 people are feared dead after avalanches hit Indian-administered Kashmir’s Gurez Valley.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2027-01-01T15:42:13Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/1-1-sv-gurez-avalanche-family-loss?traffic_source=rss"
-    },
-    {
-      "id": "c982243e4a7566ad",
-      "title": "Ben Gvir, who praised killing and torture of Palestinian children, now heads children's rights panel",
-      "snippet": "Ben Gvir, who praised killing and torture of Palestinian children, now heads children's rights panel Former Israeli National Security Minister Itamar Ben Gvir, who has celebrated the killing and…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T15:36:04Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ben-gvir-who-praised-killing-and-torture-palestinian-children-now-heads",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "297b78062d696965",
-      "title": "Cuba’s Castro makes first address since US attack",
-      "snippet": "Castro stepped down as Communist Party leader in 2021 but remains influential in Cuba's political sphere.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T15:30:23Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss"
     },
     {
       "id": "82baccaaf97bfe6d",
@@ -940,18 +1446,6 @@
       "url": "http://www.africanews.com/2027/01/01/iran-denies-sending-weapons-to-cuba-following-us-claim"
     },
     {
-      "id": "397bc49ce8996995",
-      "title": "Tens of thousands rally in Istanbul in support of Palestine",
-      "snippet": "Fourth New Year's Day rally in Turkiye calls for end to Israel's genocidal war in Gaza.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T15:14:24Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/tens-of-thousands-rally-in-istanbul-in-support-of-palestine?traffic_source=rss"
-    },
-    {
       "id": "5592f3d11670b982",
       "title": "Congo-Kinshasa: DR Congo and Kabila's Rebels Begin Month of Truce After Fighting in East",
       "snippet": "[RFI] A one-month humanitarian truce between the Congolese government and rebels led by former president Joseph Kabila has come into force across the front lines in the eastern Democratic Republic of…",
@@ -988,31 +1482,6 @@
       "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs"
     },
     {
-      "id": "580775b75de3944f",
-      "title": "UN peacekeepers begin withdrawing from southern Lebanon after nearly 50 years despite continued Israeli occupation",
-      "snippet": "UN peacekeepers begin withdrawing from southern Lebanon after nearly 50 years despite continued Israeli occupation The UN Interim Force in Lebanon (Unifil) has begun a “safe and orderly” withdrawal…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T15:04:43Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/un-peacekeepers-begin-withdrawing-southern-lebanon-after-nearly-50-years",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "a0071b49a6ec6d0d",
-      "title": "Chaos erupts during Netherlands’ first NYE under fireworks ban",
-      "snippet": "Dozens were arrested in Rotterdam on NYE as people attacked police with fireworks.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2027-01-01T14:57:25Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chaos-erupts-during-netherlands-first-nye-under-fireworks-ban?traffic_source=rss"
-    },
-    {
       "id": "9cba818e0d25d032",
       "title": "Journalists flee as gunfire erupts during police operation in Somaliland",
       "snippet": "Deputy association chairperson Sagal Beeldeeq Ahmed said she and other journalists were held at a police station for about 90 minutes.",
@@ -1023,18 +1492,6 @@
       ],
       "published_at": "2027-01-01T14:57:04Z",
       "url": "http://www.africanews.com/2027/01/01/journalists-flee-as-gunfire-erupts-during-police-operation-in-somaliland"
-    },
-    {
-      "id": "cd757636e75bdf68",
-      "title": "Doctors Without Borders calls out Israel’s UNICEF board appointment",
-      "snippet": "Doctors Without Borders President Isabelle Defourny has criticised Israel's appointment to UNICEF's executive board.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T14:51:36Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/doctors-without-borders-calls-out-israels-unicef-board-appointment?traffic_source=rss"
     },
     {
       "id": "226d2bc531adbbd4",
@@ -1048,18 +1505,6 @@
       "published_at": "2027-01-01T14:48:25Z",
       "url": "https://truthout.org/articles/trump-admin-may-use-red-scare-era-law-to-target-dsa-for-condemning-cuba-attack",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "97ea3580afa75698",
-      "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
-      "snippet": "Lebanese army says two people were arrested in connection with Thursday's Hezbollah protests in Beirut.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T14:47:35Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss"
     },
     {
       "id": "85b83bcf5641eb97",
@@ -1084,18 +1529,6 @@
       ],
       "published_at": "2027-01-01T14:39:32Z",
       "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow"
-    },
-    {
-      "id": "d5338e9ce0d0bd73",
-      "title": "Family rush to rescue coffin as floods sweep away funeral vehicle in Peru",
-      "snippet": "Relatives and neighbours waded through waist-deep floodwaters in Tambogrande, northern Peru, to retrieve a coffin",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T14:35:31Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/family-rush-to-rescue-coffin-as-floods-sweep-away-funeral-vehicle-in-peru?traffic_source=rss"
     },
     {
       "id": "685b4655ed9e2502",
@@ -1123,18 +1556,6 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "f9a914f6df5bcf6b",
-      "title": "Trump raises Canada car tariffs: Why it’s a major escalation of trade war",
-      "snippet": "Parts once shielded by a trade deal will now be taxed, adding to the strain on Canada's struggling car plants.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T14:16:47Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"
-    },
-    {
       "id": "98454206e1cca64b",
       "title": "US intelligence did not believe there was imminent threat from Cuban drones before airstrike",
       "snippet": "US Intelligence agencies stopped short of warning of an imminent threat from Cuban drones before the Havana airstrike, a letter to Congress has said.",
@@ -1147,19 +1568,6 @@
       "url": "https://news.sky.com/story/us-intelligence-did-not-believe-there-was-imminent-threat-from-cuban-drones-before-havana-airstrike-13629086"
     },
     {
-      "id": "080a9c1e14924c48",
-      "title": "IRGC chief says ‘enemy’ counting on Iran’s economic collapse after military defeat",
-      "snippet": "IRGC chief says ‘enemy’ counting on Iran’s economic collapse after military defeat Iran’s Islamic Revolutionary Guard Corps (IRGC) commander, Major-General Ahmad Vahidi, says the “enemy” is pinning…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T14:03:42Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/irgc-chief-says-enemy-counting-irans-economic-collapse-after-military",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "b6b93b2cdec4c31d",
       "title": "Nancy Pelosi Looks Ahead: The Ms. Q&A",
       "snippet": "When Nancy Pelosi first ran for Congress in 1987, only 23 of the U.S. House of Representatives’ 435 members were women. Pelosi was entering a world where men made the rules, controlled the committees…",
@@ -1170,18 +1578,6 @@
       ],
       "published_at": "2027-01-01T14:00:00Z",
       "url": "https://msmagazine.com/2027/01/01/nancy-pelosi-looks-ahead-the-ms-qa"
-    },
-    {
-      "id": "5cc433e592a9e197",
-      "title": "Hundreds of thousands march in Istanbul in solidarity with Gaza",
-      "snippet": "Hundreds of thousands of people gathered in Istanbul on New Year’s Day to demand an end to Israel’s war on Gaza.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T13:54:17Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hundreds-of-thousands-march-in-istanbul-in-solidarity-with-gaza-2?traffic_source=rss"
     },
     {
       "id": "62c336693ec6d787",
@@ -1197,47 +1593,9 @@
       "editorial_label": "Editorial perspective"
     },
     {
-      "id": "b21f36e5710181df",
-      "title": "Israeli attacks kill at least 18 Palestinians in Gaza since dawn",
-      "snippet": "Israeli attacks kill at least 18 Palestinians in Gaza since dawn An Israeli strike has killed another Palestinian in the Mawasi area of al-Qarara, near Khan Younis in southern Gaza, according to…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T13:49:24Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israeli-attacks-kill-least-18-palestinians-gaza-dawn",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "979883e1a506823c",
-      "title": "UK labour law reforms go ahead, but ‘zero-hours’ contracts remain – for now",
-      "snippet": "UK’s Labour government continues to implement sweeping employment law reforms, but stalls on flagship zero-hours reform.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK"
-      ],
-      "published_at": "2027-01-01T13:46:44Z",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/uk-labour-law-reforms-go-ahead-but-hated-zero-hours-contracts-remain?traffic_source=rss"
-    },
-    {
-      "id": "efb24b12eb368b49",
-      "title": "Istanbul Gaza march: Thousands rally for Palestine on New Year's Day",
-      "snippet": "Istanbul Gaza march: Thousands rally for Palestine on New Year's Day Thousands of people demonstrated in support of Palestine in Istanbul on Friday, the fourth year in a row that such a march has…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T13:40:41Z",
-      "url": "https://www.middleeasteye.net/live-blog/live-blog-update/istanbul-gaza-march-thousands-rally-palestine-new-years-day",
-      "editorial_label": "Editorial perspective"
-    },
-    {
       "id": "81504489fa2b019e",
-      "title": "Israeli strikes in Gaza kill 20, including two children, in grisly start to 2027",
-      "snippet": "Health officials in Gaza said Israeli forces killed at least 20 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the…",
+      "title": "Israeli strikes in Gaza kill at least 18, including two children, in grisly start to 2027",
+      "snippet": "Health officials in Gaza said Israeli forces killed at least 18 people across the Palestinian enclave on Friday, including seven members of the same family, in the deadliest day of strikes since the…",
       "source": "France24 World",
       "category": "Conflict, Wars & Crises",
       "regions": [
@@ -1258,55 +1616,6 @@
       "published_at": "2027-01-01T13:30:00Z",
       "url": "http://www.democracynow.org/2027/1/1/empire_of_ai_karen_hao_on",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "8d42e3738ef9cea0",
-      "title": "Pope Leo warns against ‘worship of power’ in New Year address",
-      "snippet": "Celebrating Mass at St Peter’s Basilica, Pope Leo warned against the ‘worship of power’ in his New Year’s Day address.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T13:25:57Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/pope-leo-warns-against-worship-of-power-in-new-year-address?traffic_source=rss"
-    },
-    {
-      "id": "63b390673cf8927d",
-      "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
-      "snippet": "Millions of Americans are in line for higher wages and tax relief, while others face new healthcare restrictions.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2027-01-01T13:22:14Z",
-      "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss"
-    },
-    {
-      "id": "2748280c01cde0da",
-      "title": "2026: Al Jazeera’s year in numbers",
-      "snippet": "Al Jazeera published over 19,000 articles and recorded tens of billions of views.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Global"
-      ],
-      "published_at": "2027-01-01T13:20:49Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/2026-al-jazeeras-year-in-numbers?traffic_source=rss"
-    },
-    {
-      "id": "f97526023dfecb30",
-      "title": "Iran to host meeting with five regional countries: Why it matters",
-      "snippet": "Qatar’s Emir spoke with Trump on Thursday as Washington sent mixed messages about renewed strikes on Iran.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T13:20:02Z",
-      "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-meeting-with-five-regional-countries-why-it-matters?traffic_source=rss"
     },
     {
       "id": "8c34f32a775fc556",
@@ -1343,18 +1652,6 @@
       ],
       "published_at": "2027-01-01T12:59:00Z",
       "url": "http://www.africanews.com/2027/01/01/niger-extends-deadline-for-expelled-mahamid-arabs-departure"
-    },
-    {
-      "id": "74905583c3cd5f59",
-      "title": "New Year attacks kill seven relatives of Al Jazeera reporter in Gaza",
-      "snippet": "Israel killed at least 17 people in Gaza as 2027 began, including 7 relatives of Al Jazeera reporter Ibrahim al-Khalili.",
-      "source": "Al Jazeera",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T12:54:02Z",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
     },
     {
       "id": "86e1769980e931af",
@@ -1416,6 +1713,18 @@
       ],
       "published_at": "2027-01-01T12:00:00Z",
       "url": "https://msmagazine.com/2027/01/01/winter-2027-cover-reveal-sneak-peek-women-politics"
+    },
+    {
+      "id": "92c80d92e0eab2f4",
+      "title": "The tour guides who open the UN’s doors to the world",
+      "snippet": "In 1962, a visitor to the UN Headquarters named Ray sent a postcard from New York to Freddie Harrington in Massachusetts, writing “This is the United Nations, where people from all over the world…",
+      "source": "UN News - All",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Americas"
+      ],
+      "published_at": "2027-01-01T12:00:00Z",
+      "url": "https://news.un.org/feed/view/en/story/2027/01/1169095"
     },
     {
       "id": "c69a1d531aee4962",
@@ -1501,20 +1810,6 @@
       ],
       "published_at": "2027-01-01T11:36:03Z",
       "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river"
-    },
-    {
-      "id": "12df19b43773fd84",
-      "title": "Iranian press review: Tehran seeks to break US oil siege as hardliners demand retaliation",
-      "snippet": "Iranian press review: Tehran seeks to break US oil siege as hardliners demand retaliation Submitted by MEE correspondent on Fri, 01/01/2027 - 09:26 Iranian newspapers portray the attack on Cuba as an…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East",
-        "Americas"
-      ],
-      "published_at": "2027-01-01T11:21:45Z",
-      "url": "https://www.middleeasteye.net/news/iranian-press-review-tehran-sanctions-oil-exports-gulf",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "23d61ee2cc261924",
@@ -1625,20 +1920,6 @@
       ],
       "published_at": "2027-01-01T09:49:38Z",
       "url": "http://www.africanews.com/2026/12/31/uvira-residents-describe-panic-after-overnight-gunfire-in-eastern-dr-congo"
-    },
-    {
-      "id": "c3a85dd828c3bd1c",
-      "title": "Can the Burnham bounce survive Britain's 2027 cost-of-living crisis?",
-      "snippet": "Can the Burnham bounce survive Britain's 2027 cost-of-living crisis? Submitted by John Rees on Wed, 12/30/2026 - 03:26 The energy price cap rises by 26 percent on New Year's Day, but Labour's…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "UK",
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T09:45:40Z",
-      "url": "https://www.middleeasteye.net/opinion/uk-burnham-bounce-labour-10-year-plan-2027-price-rises",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "95e6252d48c37754",
@@ -1759,32 +2040,6 @@
       ],
       "published_at": "2027-01-01T08:45:27Z",
       "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave"
-    },
-    {
-      "id": "d28b183b557abbe3",
-      "title": "Analysis: Our votes helped oust Netanyahu. Don’t use us to rehabilitate Israel",
-      "snippet": "Analysis: Our votes helped oust Netanyahu. Don’t use us to rehabilitate Israel Submitted by Samah Watad on Thu, 12/31/2026 - 11:35 For three years, Israel’s media helped demonise Palestinian citizens…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T08:45:09Z",
-      "url": "https://www.middleeasteye.net/news/our-votes-helped-oust-netanyahu-dont-use-us-rehabilitate-israel",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "21e21e7e01d1d773",
-      "title": "As world welcomes New Year, Israel kills 18 in Gaza including children",
-      "snippet": "As world welcomes New Year, Israel kills 18 in Gaza including children Submitted by MEE staff on Fri, 01/01/2027 - 08:10 Air strikes hit residential areas and displacement tents as Palestinians enter…",
-      "source": "Middle East Eye",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2027-01-01T08:16:32Z",
-      "url": "https://www.middleeasteye.net/news/israel-kills-10-gaza-including-children-world-welcomes-new-year",
-      "editorial_label": "Editorial perspective"
     },
     {
       "id": "f448aef09c2c1cda",
@@ -2043,18 +2298,6 @@
       "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge"
     },
     {
-      "id": "34336453e4452877",
-      "title": "Live: Russia and Ukraine mark New Year as truce appears to hold",
-      "snippet": "A 48-hour truce between Russia and Ukraine largely appeared to hold overnight on Thursday as both countries marked the New Year, despite some reports of violations on both sides. Follow our liveblog…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2027-01-01T06:10:28Z",
-      "url": "https://www.france24.com/en/europe/20270101-live-russia-and-ukraine-mark-new-year-as-truce-appears-to-hold"
-    },
-    {
       "id": "3465431b8d1611d3",
       "title": "Aid agencies in Burundi struggle to provide for new wave of refugees from South Kivu",
       "snippet": "Thousands of people have fled renewed fighting in the Democratic Republic of Congo's South Kivu province and crossed into neighboring Burundi, where humanitarian agencies are struggling to provide…",
@@ -2089,19 +2332,6 @@
       ],
       "published_at": "2027-01-01T06:00:00Z",
       "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf"
-    },
-    {
-      "id": "35d8b08a82813619",
-      "title": "Beijing vows 'countermeasures' after Trump announces 15-year ban on Chinese car sales",
-      "snippet": "China on Friday vowed to implement countermeasures after US President Donald Trump announded a 15-year ban on the sale of Chinese vehicles in the US domestic market. Beijing said the new US…",
-      "source": "France24 World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas",
-        "Asia-Pacific"
-      ],
-      "published_at": "2027-01-01T05:44:02Z",
-      "url": "https://www.france24.com/en/asia-pacific/20270101-beijing-vows-countermeasures-after-trump-announces-15-year-ban-on-chinese-car-sales"
     },
     {
       "id": "8fdefade090d6066",
@@ -2940,18 +3170,6 @@
       "url": "http://www.africanews.com/2026/12/31/cuba-some-flights-to-havana-resume-after-us-military-strikes"
     },
     {
-      "id": "f9b0e75a0812f867",
-      "title": "South Africa: President Ramaphosa Urges South Africans to Enter 2027 With Hope and Determination",
-      "snippet": "[SAnews.gov.za] President Cyril Ramaphosa has urged South Africans to enter 2027 with hope and determination to advance economic and social progress in the country.",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-31T12:20:43Z",
-      "url": "https://allafrica.com/stories/202612310398.html"
-    },
-    {
       "id": "94811336542531bd",
       "title": "Somalia: Trump Signs Order Banning Money Transfers to Somalia From the U.S.",
       "snippet": "[Shabelle] Washington -- President Donald Trump signed an executive order Wednesday prohibiting money transfers to Somalia from or through the United States, escalating his repeated attacks on…",
@@ -2963,18 +3181,6 @@
       ],
       "published_at": "2026-12-31T12:12:48Z",
       "url": "https://allafrica.com/stories/202612310396.html"
-    },
-    {
-      "id": "2c8d7cd16bca2202",
-      "title": "Africa: Refugee and Migrant Deaths At Sea Rise Despite Fewer Crossings",
-      "snippet": "[UN News] At least 4,400 refugees and migrants were reported dead or missing across six major maritime routes this year, equivalent to almost 90 people a week, the UN refugee agency, UNHCR, said in a…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-31T12:05:19Z",
-      "url": "https://allafrica.com/stories/202612310382.html"
     },
     {
       "id": "d232b4033c258003",
@@ -3184,18 +3390,6 @@
       "url": "https://reliefweb.int/report/senegal/wfp-senegal-country-brief-november-2026"
     },
     {
-      "id": "c11f37efc4267ce1",
-      "title": "Kenyan company gives recycled newspapers a new life",
-      "snippet": "Green Pencils uses them to make pencils with capsules at the end that contain seeds of trees, vegetables, herbs, and spices that can be planted.",
-      "source": "Africanews",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-31T10:28:07Z",
-      "url": "http://www.africanews.com/2026/12/31/kenyan-company-gives-recycled-newspapers-a-new-life"
-    },
-    {
       "id": "4b11ea14a046ac84",
       "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
       "snippet": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
@@ -3206,19 +3400,6 @@
       ],
       "published_at": "2026-12-31T10:26:02Z",
       "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko"
-    },
-    {
-      "id": "27d4d9ba594fb41d",
-      "title": "Africa: Floods, Fires and Record Heat Mark a Year of Extremes From Africa to Europe",
-      "snippet": "[RFI] From devastating floods in Africa to record heat and wildfires in Europe, 2026 has been a year of weather extremes. Findings published this week by the World Weather Attribution, drawing on…",
-      "source": "allAfrica",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe",
-        "Africa"
-      ],
-      "published_at": "2026-12-31T10:25:19Z",
-      "url": "https://allafrica.com/stories/202612310263.html"
     },
     {
       "id": "d2b470348b1f2b8f",
@@ -3806,18 +3987,6 @@
       "url": "https://www.madamasr.com/en/2026/12/30/news/u/court-to-rule-on-appeal-against-mada-masrs-closure-on-january-27"
     },
     {
-      "id": "2d415d5c40a69307",
-      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
-      "snippet": "After five years of drought, water is returning now, and families and their water buffalo have started to return as well. Migratory birds and local fish will take longer.",
-      "source": "NPR World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-30T17:31:40Z",
-      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
-    },
-    {
       "id": "89541ff2f3a8b389",
       "title": "Schumer Taps Notoriously Pro-Israel Fetterman for Foreign Relations Committee",
       "snippet": "“You’ve given the Republicans a Democratic seat,” said Matt Duss, former foreign policy adviser to Sen. Bernie Sanders.",
@@ -3914,18 +4083,6 @@
       ],
       "published_at": "2026-12-30T16:27:31Z",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo"
-    },
-    {
-      "id": "5de84ffff17fbff3",
-      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-      "snippet": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-      "source": "BBC World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-30T16:12:12Z",
-      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko"
     },
     {
       "id": "b21982bda5e60d26",
@@ -4154,18 +4311,6 @@
       "url": "https://www.dw.com/en/pakistan-s-music-finds-listeners-beyond-political-borders/a-80320484?maca=en-rss-en-world-4025-rdf"
     },
     {
-      "id": "d85ea1cce0c1f18c",
-      "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-      "snippet": "Lawmakers are questioning whether Cuba posed an imminent threat to the U.S. And, a lawsuit could block federal approval of Trump's construction projects in D.C.",
-      "source": "NPR World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-30T12:46:19Z",
-      "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
-    },
-    {
       "id": "d2a6fa090cbc31e8",
       "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
       "snippet": "The co-pilot is accused of planning to crash the plane, which was flying to Israel with more than 170 people on board.",
@@ -4176,18 +4321,6 @@
       ],
       "published_at": "2026-12-30T12:21:22Z",
       "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo"
-    },
-    {
-      "id": "f661262361243b70",
-      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-      "snippet": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
-      "source": "NPR World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-30T12:19:32Z",
-      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
     },
     {
       "id": "c8ca7f27e77aeb92",
@@ -4323,18 +4456,6 @@
       "url": "https://insideclimatenews.org/news/30122026/bipartisan-american-affordability-weakens-water-protection"
     },
     {
-      "id": "187c8466caa2157c",
-      "title": "How has 20 years in the EU changed Bulgaria and Romania?",
-      "snippet": "January 1 marks 20 years since Bulgaria and Romania joined the European Union, only 17 years after abandoning communism. How have the neighbors fared over the past two decades, and what has EU…",
-      "source": "DW World",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-30T08:28:00Z",
-      "url": "https://www.dw.com/en/how-has-20-years-in-the-eu-changed-bulgaria-and-romania/a-80264754?maca=en-rss-en-world-4025-rdf"
-    },
-    {
       "id": "0a54a4b3d11fd4ed",
       "title": "New UK-funded French task force to target small boat crossings from remote spots",
       "snippet": "The unit has been created to stop boats in remote areas amid fears that gangs will move operations.",
@@ -4372,6 +4493,18 @@
       "url": "https://e360.yale.edu/digest/nasa-satellite-images-2026"
     },
     {
+      "id": "7754b00901c161e5",
+      "title": "Resident suspected of causing deliberate blast in fatal building collapse",
+      "snippet": "German police suspect a resident deliberately caused a blast that brought down an apartment building - killing at least eight people.",
+      "source": "Sky News World",
+      "category": "Conflict, Wars & Crises",
+      "regions": [
+        "Europe"
+      ],
+      "published_at": "2026-12-30T07:04:00Z",
+      "url": "https://news.sky.com/story/resident-suspected-of-causing-deliberate-blast-in-german-building-collapse-killing-at-least-eight-people-13628576"
+    },
+    {
       "id": "aae0b74149e8e15f",
       "title": "Homes evacuated on Hawaii as fast-moving fire threatens neighbourhoods",
       "snippet": "Evacuation orders were given on Hawaii after a fast-moving brush fire burned more than 1,000 acres.",
@@ -4406,18 +4539,6 @@
       ],
       "published_at": "2026-12-30T02:23:33Z",
       "url": "https://www.advocate.com/opinion/vanity-fair-democrat-portraits-backlash"
-    },
-    {
-      "id": "3bd08bbf2733a355",
-      "title": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862",
-      "snippet": "The Dakota 38 were among 303 people initially sentenced to death in military trials that historians have described as a farce, with some taking as little as five minutes. The post In the cold dark…",
-      "source": "ICT (Indigenous news)",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-30T01:00:00Z",
-      "url": "https://ictnews.org/news/in-the-cold-dark-after-christmas-runners-honor-38-dakota-men-executed-in-1862"
     },
     {
       "id": "5a9854573acebff6",
@@ -4656,18 +4777,6 @@
       "url": "https://www.eff.org/deeplinks/2026/12/meeting-moment-how-eff-defended-right-speak-out-online"
     },
     {
-      "id": "f56b940f8b41e9bd",
-      "title": "‘No better feeling’",
-      "snippet": "Riders arrive at the Wounded Knee Memorial site on the Pine Ridge Indian Reservation to honor ancestors The post ‘No better feeling’ appeared first on ICT .",
-      "source": "ICT (Indigenous news)",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Asia-Pacific"
-      ],
-      "published_at": "2026-12-29T17:13:43Z",
-      "url": "https://ictnews.org/news/no-better-feeling"
-    },
-    {
       "id": "0f8809cd5e5a7bd8",
       "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
       "snippet": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
@@ -4816,103 +4925,6 @@
       "published_at": "2026-12-29T13:14:39Z",
       "url": "http://www.democracynow.org/2026/12/29/report_from_havana_daniel_montero",
       "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "5cab518ca43f8ec2",
-      "title": "Headlines for December 29, 2026",
-      "snippet": "Cuba Suspends Diplomatic Relations with U.S. Following Trump’s Strikes on Havana, U.N. Security Council to Hold Emergency Talks on Cuba Amid Growing Condemnation of U.S. Attacks, Speaker-Designate…",
-      "source": "Democracy Now",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-29T13:00:00Z",
-      "url": "http://www.democracynow.org/2026/12/29/headlines",
-      "editorial_label": "Editorial perspective"
-    },
-    {
-      "id": "178a16ffc9b7faf2",
-      "title": "How Gavin Newsom reshaped California’s relationship with tribes — and where he drew the line",
-      "snippet": "Gov. Gavin Newsom apologized for the state’s genocide of Native Americans and helped return land to tribes. But he vetoed bills that would have given tribes a say in state water and sacred-site…",
-      "source": "ICT (Indigenous news)",
-      "category": "Intersectionality: LGBTQ+, Race, Gender, Disability, Indigenous",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-29T13:00:00Z",
-      "url": "https://ictnews.org/news/pacific-bureau/how-gavin-newsom-reshaped-californias-relationship-with-tribes-and-where-he-drew-the-line"
-    },
-    {
-      "id": "22bb43a25b89b594",
-      "title": "Security officials promise to seek residents’ input on Warraq residential development plan, island movement says",
-      "snippet": "A plan to develop Warraq island’s residential block is being drawn up by the state and will be put to residents for discussion once complete, according to a Monday statement released by the Staying…",
-      "source": "Mada Masr",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-29T12:12:37Z",
-      "url": "https://www.madamasr.com/en/2026/12/29/news/u/security-officials-promise-to-seek-residents-input-on-warraq-residential-development-plan-island-movement-says"
-    },
-    {
-      "id": "5dfe900b76adc3bd",
-      "title": "World News in Brief: More people displaced in Yemen, ‘dire’ conditions in rain-hit Gaza, WHO reports funding crisis",
-      "snippet": "The number of people displaced across Yemen since the beginning of August has risen to more than 450,000, an increase of over 53,000 in the past three weeks, according to the UN migration agency…",
-      "source": "UN News - Humanitarian Aid",
-      "category": "Humanitarian, Famine & Health",
-      "regions": [
-        "Middle East"
-      ],
-      "published_at": "2026-12-29T12:00:00Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169087"
-    },
-    {
-      "id": "d8dd890f2af1ba3b",
-      "title": "Sudan: WFP reaches fewer people as funding falls short",
-      "snippet": "Funding shortfalls forced the UN World Food Programme (WFP) to slash assistance to 900,000 people in wartorn Sudan last month, including in areas at risk of famine, it said on Tuesday.",
-      "source": "UN News - Humanitarian Aid",
-      "category": "Humanitarian, Famine & Health",
-      "regions": [
-        "Africa"
-      ],
-      "published_at": "2026-12-29T12:00:00Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169086"
-    },
-    {
-      "id": "2af467eb67dd63db",
-      "title": "Security Council LIVE: US attack on Cuba",
-      "snippet": "The “force of law must prevail over the law of force.” That’s what the UN Secretary-General António Guterres told the Security Council on Tuesday as it held an emergency debate on the missile attack…",
-      "source": "UN News - Peace and Security",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-29T12:00:00Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169085"
-    },
-    {
-      "id": "e643e46680192e54",
-      "title": "Haitians want ‘future with hope’: UN deputy chief",
-      "snippet": "The United Nations Deputy Secretary-General has reaffirmed UN solidarity with Haiti and called for stability following a visit to the Caribbean country which continues to face a compounding security…",
-      "source": "UN News - Peace and Security",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Americas"
-      ],
-      "published_at": "2026-12-29T12:00:00Z",
-      "url": "https://news.un.org/feed/view/en/story/2026/12/1169084"
-    },
-    {
-      "id": "d2d435ecc0db4fdd",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "snippet": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "source": "BBC Europe",
-      "category": "Conflict, Wars & Crises",
-      "regions": [
-        "Europe"
-      ],
-      "published_at": "2026-12-29T11:19:52Z",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o"
     }
   ]
 }
